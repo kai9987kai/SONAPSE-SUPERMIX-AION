@@ -1,0 +1,35 @@
+{
+  "backprop_free_pipeline_audit": "BackpropFreeTwoLayerNet uses NumPy-only forward evaluation and closed-form top-layer softmax residual; zero torch.autograd calls exist in Q-Labs Dust, ES, or Reward-Hebbian paths.",
+  "classification": "Internally measured",
+  "comparison_table": [
+    {
+      "activation": "relu",
+      "adamw_backprop_acc": 0.8125,
+      "classification": "Internally measured",
+      "name": "Activation_relu",
+      "parameter_es_backprop_free_acc": 0.6312,
+      "qlabs_dust_100pct_backprop_free_acc": 0.7125,
+      "reward_hebbian_local_acc": 0.2375
+    },
+    {
+      "activation": "step",
+      "adamw_backprop_acc": 0.5437,
+      "classification": "Internally measured",
+      "name": "Activation_step",
+      "parameter_es_backprop_free_acc": 0.5375,
+      "qlabs_dust_100pct_backprop_free_acc": 0.6188,
+      "reward_hebbian_local_acc": 0.2188
+    },
+    {
+      "activation": "quant4",
+      "adamw_backprop_acc": 0.6438,
+      "classification": "Internally measured",
+      "name": "Activation_quant4",
+      "parameter_es_backprop_free_acc": 0.7188,
+      "qlabs_dust_100pct_backprop_free_acc": 0.7438,
+      "reward_hebbian_local_acc": 0.1938
+    }
+  ],
+  "experiment_id": "E10",
+  "title": "Training Mechanisms: AdamW Backprop vs 100% Backprop-Free Q-Labs Dust vs ES vs Reward-Hebbian"
+}

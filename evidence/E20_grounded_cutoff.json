@@ -1,0 +1,239 @@
+{
+  "by_seed": {
+    "23101": {
+      "always_reconcile": {
+        "cutoff_verdict_correct": 128,
+        "exact_amount_correct": 128,
+        "secondary_fetches": 128,
+        "secondary_rows_examined": 1792,
+        "selector_dense_macs": 0
+      },
+      "frozen_aion": {
+        "cutoff_verdict_correct": 114,
+        "exact_amount_correct": 82,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 270336
+      },
+      "ocr_only": {
+        "cutoff_verdict_correct": 114,
+        "exact_amount_correct": 82,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "random_matched_fetches": {
+        "cutoff_verdict_correct": 114,
+        "exact_amount_correct": 82,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "visible_flag_or_near_boundary": {
+        "cutoff_verdict_correct": 123,
+        "exact_amount_correct": 111,
+        "secondary_fetches": 89,
+        "secondary_rows_examined": 1241,
+        "selector_dense_macs": 0
+      }
+    },
+    "23113": {
+      "always_reconcile": {
+        "cutoff_verdict_correct": 128,
+        "exact_amount_correct": 128,
+        "secondary_fetches": 128,
+        "secondary_rows_examined": 1792,
+        "selector_dense_macs": 0
+      },
+      "frozen_aion": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 83,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 270336
+      },
+      "ocr_only": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 83,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "random_matched_fetches": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 83,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "visible_flag_or_near_boundary": {
+        "cutoff_verdict_correct": 122,
+        "exact_amount_correct": 114,
+        "secondary_fetches": 85,
+        "secondary_rows_examined": 1137,
+        "selector_dense_macs": 0
+      }
+    },
+    "23119": {
+      "always_reconcile": {
+        "cutoff_verdict_correct": 128,
+        "exact_amount_correct": 128,
+        "secondary_fetches": 128,
+        "secondary_rows_examined": 1792,
+        "selector_dense_macs": 0
+      },
+      "frozen_aion": {
+        "cutoff_verdict_correct": 109,
+        "exact_amount_correct": 83,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 270336
+      },
+      "ocr_only": {
+        "cutoff_verdict_correct": 109,
+        "exact_amount_correct": 83,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "random_matched_fetches": {
+        "cutoff_verdict_correct": 109,
+        "exact_amount_correct": 83,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "visible_flag_or_near_boundary": {
+        "cutoff_verdict_correct": 122,
+        "exact_amount_correct": 109,
+        "secondary_fetches": 85,
+        "secondary_rows_examined": 1169,
+        "selector_dense_macs": 0
+      }
+    },
+    "23131": {
+      "always_reconcile": {
+        "cutoff_verdict_correct": 128,
+        "exact_amount_correct": 128,
+        "secondary_fetches": 128,
+        "secondary_rows_examined": 1792,
+        "selector_dense_macs": 0
+      },
+      "frozen_aion": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 80,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 270336
+      },
+      "ocr_only": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 80,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "random_matched_fetches": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 80,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "visible_flag_or_near_boundary": {
+        "cutoff_verdict_correct": 126,
+        "exact_amount_correct": 116,
+        "secondary_fetches": 90,
+        "secondary_rows_examined": 1246,
+        "selector_dense_macs": 0
+      }
+    },
+    "23143": {
+      "always_reconcile": {
+        "cutoff_verdict_correct": 128,
+        "exact_amount_correct": 128,
+        "secondary_fetches": 128,
+        "secondary_rows_examined": 1792,
+        "selector_dense_macs": 0
+      },
+      "frozen_aion": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 77,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 270336
+      },
+      "ocr_only": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 77,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "random_matched_fetches": {
+        "cutoff_verdict_correct": 112,
+        "exact_amount_correct": 77,
+        "secondary_fetches": 0,
+        "secondary_rows_examined": 0,
+        "selector_dense_macs": 0
+      },
+      "visible_flag_or_near_boundary": {
+        "cutoff_verdict_correct": 126,
+        "exact_amount_correct": 112,
+        "secondary_fetches": 88,
+        "secondary_rows_examined": 1264,
+        "selector_dense_macs": 0
+      }
+    }
+  },
+  "cases": 640,
+  "cases_per_seed": 128,
+  "checkpoint_sha256": "acc710a35650063156d2d757f99435d915bc6e4ed8dfe732f1edf38798f575b7",
+  "classification": "Internally measured",
+  "experiment_id": "E20",
+  "metrics": {
+    "always_reconcile": {
+      "cutoff_verdict_correct": 640,
+      "exact_amount_correct": 640,
+      "secondary_fetches": 640,
+      "secondary_rows_examined": 8960,
+      "selector_dense_macs": 0
+    },
+    "frozen_aion": {
+      "cutoff_verdict_correct": 559,
+      "exact_amount_correct": 405,
+      "secondary_fetches": 0,
+      "secondary_rows_examined": 0,
+      "selector_dense_macs": 1351680
+    },
+    "ocr_only": {
+      "cutoff_verdict_correct": 559,
+      "exact_amount_correct": 405,
+      "secondary_fetches": 0,
+      "secondary_rows_examined": 0,
+      "selector_dense_macs": 0
+    },
+    "random_matched_fetches": {
+      "cutoff_verdict_correct": 559,
+      "exact_amount_correct": 405,
+      "secondary_fetches": 0,
+      "secondary_rows_examined": 0,
+      "selector_dense_macs": 0
+    },
+    "visible_flag_or_near_boundary": {
+      "cutoff_verdict_correct": 619,
+      "exact_amount_correct": 562,
+      "secondary_fetches": 437,
+      "secondary_rows_examined": 6057,
+      "selector_dense_macs": 0
+    }
+  },
+  "scope": "Exploratory synthetic integer-ledger task. No real customer records, no estimated end-to-end MACs, no general transfer claim.",
+  "seeds": [
+    23101,
+    23113,
+    23119,
+    23131,
+    23143
+  ]
+}

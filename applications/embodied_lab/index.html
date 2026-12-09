@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>AION Embodied & Connectome Lab — SONAPSE-SUPERMIX-AION</title>
+  <style>
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+:root {
+  --bg-light: #f5f7fb;
+  --bg-dark: #0c111b;
+  --surface-light: #ffffff;
+  --surface-dark: #141c2b;
+  --surface-alt-light: #edf1f8;
+  --surface-alt-dark: #1b2538;
+  --text-light: #111827;
+  --text-dark: #e6edf7;
+  --muted-light: #4b5563;
+  --muted-dark: #97a6ba;
+  --border-light: #d0d8e6;
+  --border-dark: #2a3954;
+  --accent-light: #0057b8;
+  --accent-dark: #4cc2ff;
+  --ok-light: #0e7a46;
+  --ok-dark: #3dd68c;
+  --warn-light: #9a5b00;
+  --warn-dark: #f5b942;
+  --bad-light: #b42318;
+  --bad-dark: #ff6b6b;
+  --scroll-track-light: #e6ebf4;
+  --scroll-track-dark: #121927;
+  --scroll-thumb-light: #69778c;
+  --scroll-thumb-dark: #7d8fa8;
+
+  --bg: var(--bg-light);
+  --surface: var(--surface-light);
+  --surface-alt: var(--surface-alt-light);
+  --text: var(--text-light);
+  --muted: var(--muted-light);
+  --border: var(--border-light);
+  --accent: var(--accent-light);
+  --ok: var(--ok-light);
+  --warn: var(--warn-light);
+  --bad: var(--bad-light);
+  --scroll-track: var(--scroll-track-light);
+  --scroll-thumb: var(--scroll-thumb-light);
+
+  color-scheme: light dark;
+  accent-color: var(--accent);
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: var(--bg-dark);
+    --surface: var(--surface-dark);
+    --surface-alt: var(--surface-alt-dark);
+    --text: var(--text-dark);
+    --muted: var(--muted-dark);
+    --border: var(--border-dark);
+    --accent: var(--accent-dark);
+    --ok: var(--ok-dark);
+    --warn: var(--warn-dark);
+    --bad: var(--bad-dark);
+    --scroll-track: var(--scroll-track-dark);
+    --scroll-thumb: var(--scroll-thumb-dark);
+  }
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --bg: light-dark(var(--bg-light), var(--bg-dark));
+    --surface: light-dark(var(--surface-light), var(--surface-dark));
+    --surface-alt: light-dark(var(--surface-alt-light), var(--surface-alt-dark));
+    --text: light-dark(var(--text-light), var(--text-dark));
+    --muted: light-dark(var(--muted-light), var(--muted-dark));
+    --border: light-dark(var(--border-light), var(--border-dark));
+    --accent: light-dark(var(--accent-light), var(--accent-dark));
+    --ok: light-dark(var(--ok-light), var(--ok-dark));
+    --warn: light-dark(var(--warn-light), var(--warn-dark));
+    --bad: light-dark(var(--bad-light), var(--bad-dark));
+    --scroll-track: light-dark(var(--scroll-track-light), var(--scroll-track-dark));
+    --scroll-thumb: light-dark(var(--scroll-thumb-light), var(--scroll-thumb-dark));
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.48;
+}
+header.topbar {
+  background: var(--surface);
+  border-block-end: 1px solid var(--border);
+  padding: 0.9rem 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.brand-title { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.01em; margin: 0; }
+.brand-sub { font-size: 0.82rem; color: var(--muted); margin: 0.1rem 0 0; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+.badge.online { color: var(--ok); border-color: var(--ok); }
+.badge.offline { color: var(--warn); border-color: var(--warn); }
+
+main.shell {
+  max-inline-size: 1440px;
+  margin-inline: auto;
+  padding: 1rem 1.25rem 2.5rem;
+}
+
+/* Single-row accessible scrolling tablist with scroll-driven edge masks */
+.tablist.scroller {
+  display: flex;
+  overflow-x: auto;
+  border-block-end: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 0.6rem 0.6rem 0 0;
+  scroll-snap-type: inline proximity;
+  --fade-size: 2.5rem;
+  scroll-padding-inline: var(--fade-size);
+  --fade-dir: right;
+  --fade-start-pos: 0;
+  --fade-end-pos: 100%;
+  mask:
+    linear-gradient(black, black) no-clip subtract,
+    linear-gradient(to var(--fade-dir), black, transparent) var(--fade-start-pos) 0 / var(--fade-start) 100% no-repeat no-clip,
+    linear-gradient(to var(--fade-dir), transparent, black) var(--fade-end-pos) 0 / var(--fade-end) 100% no-repeat no-clip;
+  animation: reveal-fade-start linear both, hide-fade-end linear both;
+  animation-timeline: scroll(self inline);
+  animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+}
+@keyframes reveal-fade-start { to { --fade-start: var(--fade-size); } }
+@keyframes hide-fade-end { from { --fade-end: var(--fade-size); } }
+.tablist.scroller.more-start { --fade-start: var(--fade-size); }
+.tablist.scroller.more-end { --fade-end: var(--fade-size); }
+
+[role="tab"] {
+  position: relative;
+  flex: none;
+  scroll-snap-align: start;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.8rem 1.05rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+[role="tab"]:hover { color: var(--text); }
+[role="tab"]:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+[role="tab"][aria-selected="true"] {
+  color: var(--accent);
+}
+[role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--accent);
+}
+
+/* Panels container: zero gap and zero padding/border on [role="tabpanel"] itself (hidden="until-found" rule) */
+.panels-stack { display: block; }
+[role="tabpanel"] { margin: 0; padding: 0; border: 0; background: none; }
+.panel-inner {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-block-start: 0;
+  border-radius: 0 0 0.6rem 0.6rem;
+  padding: 1.25rem;
+}
+
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 1rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.card {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 0.55rem;
+  padding: 1rem;
+}
+.card h3 { margin: 0 0 0.55rem; font-size: 0.98rem; }
+.stat-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-block-end: 0.9rem; }
+.kpi {
+  flex: 1 1 155px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.65rem 0.85rem;
+}
+.kpi .label { font-size: 0.76rem; color: var(--muted); display: block; }
+.kpi .val { font-size: 1.18rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+button.btn {
+  background: var(--accent);
+  color: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 0.42rem;
+  padding: 0.45rem 0.85rem;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+@media (prefers-color-scheme: dark) {
+  button.btn { color: #06121e; }
+}
+button.btn.secondary {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+button.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+label.ctrl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.82rem;
+  margin-block-end: 0.6rem;
+}
+input[type="number"], input[type="text"], select {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
+  padding: 0.35rem 0.5rem;
+  font: inherit;
+}
+pre.mono, code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+}
+pre.mono {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.45rem;
+  padding: 0.75rem;
+  overflow-x: auto;
+  margin: 0.5rem 0 0;
+}
+canvas.viz {
+  background: #0a0f18;
+  border: 1px solid var(--border);
+  border-radius: 0.45rem;
+  image-rendering: pixelated;
+  max-inline-size: 100%;
+}
+
+/* Container-query responsive sticky data tables */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(500px, 78vh);
+  container-type: inline-size;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+}
+table.data-table {
+  inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.83rem;
+  font-variant-numeric: tabular-nums;
+}
+table.data-table caption {
+  text-align: start;
+  font-weight: 700;
+  padding: 0.6rem 0.8rem;
+  background: var(--surface-alt);
+  border-block-end: 1px solid var(--border);
+}
+table.data-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+table.data-table thead th {
+  background: var(--surface-alt);
+  color: var(--text);
+  text-align: start;
+  padding: 0.55rem 0.75rem;
+  border-block-end: 1px solid var(--border);
+  white-space: nowrap;
+}
+table.data-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--surface);
+  text-align: start;
+  padding: 0.5rem 0.75rem;
+  border-block-end: 1px solid var(--border);
+  font-weight: 600;
+  white-space: nowrap;
+}
+table.data-table tbody td {
+  padding: 0.5rem 0.75rem;
+  border-block-end: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+@container (width < 600px) {
+  table.data-table, table.data-table thead, table.data-table tbody,
+  table.data-table tr, table.data-table th, table.data-table td {
+    display: block;
+  }
+  table.data-table thead {
+    display: none;
+  }
+  table.data-table tr {
+    margin-block-end: 0.85rem;
+    border: 1px solid var(--border);
+  }
+  table.data-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background: var(--surface-alt);
+  }
+  table.data-table td:nth-child(2)::before { content: var(--label-2, "Col 2") ": "; font-weight: 600; }
+  table.data-table td:nth-child(3)::before { content: var(--label-3, "Col 3") ": "; font-weight: 600; }
+  table.data-table td:nth-child(4)::before { content: var(--label-4, "Col 4") ": "; font-weight: 600; }
+  table.data-table td:nth-child(5)::before { content: var(--label-5, "Col 5") ": "; font-weight: 600; }
+  table.data-table td:nth-child(6)::before { content: var(--label-6, "Col 6") ": "; font-weight: 600; }
+  table.data-table td:nth-child(7)::before { content: var(--label-7, "Col 7") ": "; font-weight: 600; }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1 class="brand-title">AION Embodied & Connectome Lab</h1>
+      <p class="brand-sub">AION-SENTINEL v3 Multi-Hypothesis Perception + 28-Population Drosophila LIF Connectome</p>
+    </div>
+    <a href="../observatory/index.html#tab-embodied" class="btn" style="text-decoration:none;">Open Unified Observatory Workbench</a>
+  </header>
+  <main class="shell">
+    <div class="card">
+      <h3>AION Embodied & Connectome Lab</h3>
+      <p>Dedicated entrypoint for partially observable multimodal navigation, noise/dropout/lag controls, virtual optogenetics, and state-cloned counterfactual rollouts.</p>
+      <p>Launch the full interactive offline/online workbench directly in <a href="../observatory/index.html" style="color:var(--accent);font-weight:600;">applications/observatory/index.html</a> or serve live with <code>python -m aion serve</code>.</p>
+    </div>
+  </main>
+</body>
+</html>

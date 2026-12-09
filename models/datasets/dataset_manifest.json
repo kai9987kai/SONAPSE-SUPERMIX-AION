@@ -1,0 +1,20 @@
+{
+  "contextual_copy_qa": {
+    "license": "CC0-1.0",
+    "path": "contextual_copy_qa.jsonl",
+    "rows": 96,
+    "sha256": "08c2f5739a133ca6762668cab89f7495f193e16f9e6659817c8b455aad9a4ece"
+  },
+  "exact_compositional": {
+    "license": "CC0-1.0",
+    "path": "exact_compositional.jsonl",
+    "rows": 220,
+    "sha256": "18b95d5f73c2ac865c67e0da77bc3ea214f7fe7a20550c0ee778a4d5e195ba24"
+  },
+  "lexical_controlled": {
+    "license": "CC0-1.0",
+    "path": "lexical_controlled.jsonl",
+    "rows": 14,
+    "sha256": "6ca424e56f93d5662c658011e7f1f9897a2dfc6013d2c12722bfd63cc7829820"
+  }
+}

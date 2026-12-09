@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "SONAPSE-SUPERMIX-AION: Adaptive Intelligence through Online Neural Reorganisation"
+message: "If you use this software or its experimental receipts, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Piper
+    given-names: Kai William
+    alias: kai9987kai / GentleSnipe
+license: MIT
+version: 0.1.0
+date-released: "2026-12-09"
+repository-code: "https://github.com/kai9987kai/SONAPSE-SUPERMIX-AION"
+keywords:
+  - adaptive-computation
+  - counterfactual-metacontrol
+  - cross-layer-kv-routing
+  - ultra-compact-neural-networks
+  - multimodal-consensus
+  - connectome-controls

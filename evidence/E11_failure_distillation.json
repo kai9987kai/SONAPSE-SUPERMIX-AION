@@ -1,0 +1,26 @@
+{
+  "classification": "Internally measured",
+  "experiment_id": "E11",
+  "failure_guided_counterfactual_kd_h24": {
+    "val_collection_rate": 0.2775,
+    "val_success_rate": 0.0125
+  },
+  "mined_disagreement_states": 1693,
+  "standard_logit_kd_h24": {
+    "val_collection_rate": 0.385,
+    "val_success_rate": 0.0375
+  },
+  "teacher_registry": [
+    {
+      "id": "SONAPSE-PICO-1",
+      "license": "MIT",
+      "params": 241412,
+      "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5"
+    },
+    {
+      "id": "BFS_Counterfactual_Oracle",
+      "kind": "deterministic_exact_teacher"
+    }
+  ],
+  "title": "Failure-Guided Counterfactual Multi-Teacher Distillation vs Standard Logit KD"
+}

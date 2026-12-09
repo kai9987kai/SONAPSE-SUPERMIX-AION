@@ -1,0 +1,1800 @@
+{
+  "classification": "Internally measured",
+  "compute_savings_vs_static_ensemble_pct": 56.16,
+  "episodes_per_seed_mixed": 32,
+  "experiment_id": "E01",
+  "paired_statistical_tests": {
+    "AION_LearnedValue_vs_B1_GRU": {
+      "ci_high": 0.140625,
+      "ci_low": -0.109375,
+      "mean_a": 0.265625,
+      "mean_b": 0.25,
+      "mean_diff": 0.015625,
+      "n": 64,
+      "p_holm": 1.0,
+      "p_raw": 1.0,
+      "std_diff": 0.5192237032034015
+    },
+    "AION_LearnedValue_vs_B2_Transformer": {
+      "ci_high": -0.078125,
+      "ci_low": -0.34375,
+      "mean_a": 0.265625,
+      "mean_b": 0.484375,
+      "mean_diff": -0.21875,
+      "n": 64,
+      "p_holm": 0.015746,
+      "p_raw": 0.002249,
+      "std_diff": 0.5185067081043468
+    },
+    "AION_LearnedValue_vs_B3_StaticEnsemble": {
+      "ci_high": -0.46875,
+      "ci_low": -0.734375,
+      "mean_a": 0.265625,
+      "mean_b": 0.875,
+      "mean_diff": -0.609375,
+      "n": 64,
+      "p_holm": 0.002,
+      "p_raw": 0.00025,
+      "std_diff": 0.5230310774098494
+    },
+    "AION_LearnedValue_vs_B4_LearnedMoE": {
+      "ci_high": 0.203125,
+      "ci_low": -0.03125,
+      "mean_a": 0.265625,
+      "mean_b": 0.1875,
+      "mean_diff": 0.078125,
+      "n": 64,
+      "p_holm": 0.91927,
+      "p_raw": 0.306423,
+      "std_diff": 0.48155460881383044
+    },
+    "AION_LearnedValue_vs_B5_HandAdaptive": {
+      "ci_high": 0.171875,
+      "ci_low": -0.09414062499999998,
+      "mean_a": 0.265625,
+      "mean_b": 0.234375,
+      "mean_diff": 0.03125,
+      "n": 64,
+      "p_holm": 1.0,
+      "p_raw": 0.818795,
+      "std_diff": 0.5625551119386029
+    },
+    "AION_LearnedValue_vs_B6_ParticleFilter": {
+      "ci_high": 0.234375,
+      "ci_low": -0.015625,
+      "mean_a": 0.265625,
+      "mean_b": 0.15625,
+      "mean_diff": 0.109375,
+      "n": 64,
+      "p_holm": 0.771057,
+      "p_raw": 0.154211,
+      "std_diff": 0.5076302710275383
+    },
+    "AION_LearnedValue_vs_B7_WhiteMatterNoMeta": {
+      "ci_high": 0.015625,
+      "ci_low": -0.1875,
+      "mean_a": 0.265625,
+      "mean_b": 0.34375,
+      "mean_diff": -0.078125,
+      "n": 64,
+      "p_holm": 0.913772,
+      "p_raw": 0.228443,
+      "std_diff": 0.4103690750748377
+    },
+    "AION_LearnedValue_vs_B8_ASCENT_c548": {
+      "ci_high": 0.3125,
+      "ci_low": 0.078125,
+      "mean_a": 0.265625,
+      "mean_b": 0.078125,
+      "mean_diff": 0.1875,
+      "n": 64,
+      "p_holm": 0.037491,
+      "p_raw": 0.006248,
+      "std_diff": 0.46717659215115676
+    }
+  },
+  "pareto_frontier": [
+    "B0_ExactSoftwareBFS",
+    "B3_StaticEnsemble",
+    "B4_LearnedMoE",
+    "B7_WhiteMatterNoMeta",
+    "AION_ZeroExtraCompute"
+  ],
+  "profile": "smoke",
+  "seed_runs": [
+    {
+      "hindsight_oracle_reference": {
+        "episodes": 32,
+        "mean_reward": 1.8272,
+        "non_deployable_oracle": true,
+        "success_rate": 0.5625
+      },
+      "seed": 11,
+      "systems": {
+        "AION_CostRL": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 525.802,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 334
+            },
+            "mean_collection_ratio": 0.875,
+            "mean_hazard_hits": 0.125,
+            "mean_macs_per_episode": 389861.5,
+            "mean_reward": 2.1137,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1543.45,
+            "p95_step_us": 1779.34,
+            "p99_step_us": 2150.93,
+            "regime": "clean",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.75
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 845.605,
+            "episodes": 32,
+            "intervention_counts": {
+              "activate_specialist": 895,
+              "increase_axon_channels": 139,
+              "retrieve_semantic_knowledge": 2
+            },
+            "mean_collection_ratio": 0.7812,
+            "mean_hazard_hits": 2.4688,
+            "mean_macs_per_episode": 611435.5,
+            "mean_reward": -0.1553,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1575.8,
+            "p95_step_us": 2648.42,
+            "p99_step_us": 3031.74,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.5938,
+            "success_rate": 0.1875
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 818.693,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 438,
+              "increase_axon_channels": 64
+            },
+            "mean_collection_ratio": 0.8542,
+            "mean_hazard_hits": 0.4375,
+            "mean_macs_per_episode": 592359.5,
+            "mean_reward": 1.6069,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1580.5,
+            "p95_step_us": 2646.16,
+            "p99_step_us": 3079.73,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.625,
+            "success_rate": 0.375
+          }
+        },
+        "AION_LearnedValue": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 514.867,
+            "episodes": 16,
+            "intervention_counts": {
+              "increase_axon_channels": 240,
+              "retrieve_episodic_memory": 11,
+              "retrieve_semantic_knowledge": 11
+            },
+            "mean_collection_ratio": 0.9583,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 350111.8,
+            "mean_reward": 2.5612,
+            "metacontroller_macs_per_episode": 33132.0,
+            "p50_step_us": 2835.0,
+            "p95_step_us": 3334.15,
+            "p99_step_us": 3592.6,
+            "regime": "clean",
+            "resource_completion_rate": 0.9375,
+            "success_rate": 0.9375
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 840.141,
+            "episodes": 32,
+            "intervention_counts": {
+              "increase_axon_channels": 808,
+              "retrieve_episodic_memory": 4,
+              "retrieve_semantic_knowledge": 4
+            },
+            "mean_collection_ratio": 0.8854,
+            "mean_hazard_hits": 1.5938,
+            "mean_macs_per_episode": 567895.5,
+            "mean_reward": 0.9534,
+            "metacontroller_macs_per_episode": 53592.0,
+            "p50_step_us": 2853.1,
+            "p95_step_us": 3404.25,
+            "p99_step_us": 4344.08,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.6562,
+            "success_rate": 0.4375
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 716.06,
+            "episodes": 16,
+            "intervention_counts": {
+              "increase_axon_channels": 341,
+              "retrieve_episodic_memory": 6,
+              "retrieve_semantic_knowledge": 6
+            },
+            "mean_collection_ratio": 0.9167,
+            "mean_hazard_hits": 1.75,
+            "mean_macs_per_episode": 484939.8,
+            "mean_reward": 1.0038,
+            "metacontroller_macs_per_episode": 45804.0,
+            "p50_step_us": 2857.5,
+            "p95_step_us": 4182.31,
+            "p99_step_us": 5278.25,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.625
+          }
+        },
+        "AION_LinUCB": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 615.408,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_shadow_graft": 2,
+              "exact_algorithmic_reasoning": 22,
+              "extra_recurrent_cycle": 27,
+              "increase_axon_channels": 153,
+              "reconstruct_corrupted": 11,
+              "request_active_sensor": 1,
+              "retrieve_episodic_memory": 7,
+              "retrieve_semantic_knowledge": 6
+            },
+            "mean_collection_ratio": 1.0,
+            "mean_hazard_hits": 0.0625,
+            "mean_macs_per_episode": 323525.2,
+            "mean_reward": 2.6669,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2570.8,
+            "p95_step_us": 3005.78,
+            "p99_step_us": 4049.06,
+            "regime": "clean",
+            "resource_completion_rate": 1.0,
+            "success_rate": 0.9375
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 1275.749,
+            "episodes": 32,
+            "intervention_counts": {
+              "abstain_or_defer": 39,
+              "activate_shadow_graft": 90,
+              "activate_specialist": 2,
+              "exact_algorithmic_reasoning": 71,
+              "extra_recurrent_cycle": 48,
+              "increase_axon_channels": 355,
+              "predictive_rollout": 16,
+              "reconstruct_corrupted": 53,
+              "request_active_sensor": 132,
+              "respond_current": 17,
+              "retrieve_episodic_memory": 29,
+              "retrieve_semantic_knowledge": 5
+            },
+            "mean_collection_ratio": 0.8542,
+            "mean_hazard_hits": 1.25,
+            "mean_macs_per_episode": 632322.7,
+            "mean_reward": 1.0894,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2490.9,
+            "p95_step_us": 3376.52,
+            "p99_step_us": 8166.43,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.6562,
+            "success_rate": 0.3438
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 1397.131,
+            "episodes": 16,
+            "intervention_counts": {
+              "abstain_or_defer": 14,
+              "activate_shadow_graft": 50,
+              "activate_specialist": 1,
+              "exact_algorithmic_reasoning": 27,
+              "extra_recurrent_cycle": 21,
+              "increase_axon_channels": 206,
+              "increase_precision": 1,
+              "predictive_rollout": 5,
+              "reconstruct_corrupted": 46,
+              "request_active_sensor": 75,
+              "respond_current": 2,
+              "retrieve_episodic_memory": 21,
+              "retrieve_semantic_knowledge": 1
+            },
+            "mean_collection_ratio": 0.8542,
+            "mean_hazard_hits": 0.8125,
+            "mean_macs_per_episode": 693065.0,
+            "mean_reward": 1.3656,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2539.95,
+            "p95_step_us": 3140.23,
+            "p99_step_us": 6309.7,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.625,
+            "success_rate": 0.375
+          }
+        },
+        "AION_ZeroExtraCompute": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 128.212,
+            "episodes": 16,
+            "intervention_counts": {
+              "respond_current": 383
+            },
+            "mean_collection_ratio": 0.8333,
+            "mean_hazard_hits": 0.25,
+            "mean_macs_per_episode": 346519.2,
+            "mean_reward": 1.8337,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 973.6,
+            "p95_step_us": 1393.14,
+            "p99_step_us": 2031.02,
+            "regime": "clean",
+            "resource_completion_rate": 0.75,
+            "success_rate": 0.625
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 189.64,
+            "episodes": 32,
+            "intervention_counts": {
+              "respond_current": 1133
+            },
+            "mean_collection_ratio": 0.6875,
+            "mean_hazard_hits": 2.0625,
+            "mean_macs_per_episode": 512540.9,
+            "mean_reward": -0.1925,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 991.3,
+            "p95_step_us": 1381.38,
+            "p99_step_us": 1842.25,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4688,
+            "success_rate": 0.25
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 211.567,
+            "episodes": 16,
+            "intervention_counts": {
+              "respond_current": 632
+            },
+            "mean_collection_ratio": 0.5417,
+            "mean_hazard_hits": 1.875,
+            "mean_macs_per_episode": 571802.0,
+            "mean_reward": -0.5712,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 997.2,
+            "p95_step_us": 1318.61,
+            "p99_step_us": 1536.08,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.1875,
+            "success_rate": 0.125
+          }
+        },
+        "B0_ExactSoftwareBFS": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 239.749,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.9375,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 49237.5,
+            "mean_reward": 2.4337,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1241.7,
+            "p95_step_us": 2604.04,
+            "p99_step_us": 3041.56,
+            "regime": "clean",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.8125
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 359.623,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.875,
+            "mean_hazard_hits": 2.0938,
+            "mean_macs_per_episode": 73856.2,
+            "mean_reward": 0.4866,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 798.6,
+            "p95_step_us": 2262.44,
+            "p99_step_us": 3259.36,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.6875,
+            "success_rate": 0.125
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 401.955,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.7917,
+            "mean_hazard_hits": 2.625,
+            "mean_macs_per_episode": 82550.0,
+            "mean_reward": -0.2287,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1009.55,
+            "p95_step_us": 2222.96,
+            "p99_step_us": 2750.14,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.625,
+            "success_rate": 0.125
+          }
+        },
+        "B1_GRU": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 3401.838,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.8542,
+            "mean_hazard_hits": 0.125,
+            "mean_macs_per_episode": 515430.0,
+            "mean_reward": 1.9512,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 443.9,
+            "p95_step_us": 756.77,
+            "p99_step_us": 941.91,
+            "regime": "clean",
+            "resource_completion_rate": 0.6875,
+            "success_rate": 0.625
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 4478.265,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.7292,
+            "mean_hazard_hits": 2.75,
+            "mean_macs_per_episode": 678525.0,
+            "mean_reward": -0.5562,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 450.15,
+            "p95_step_us": 671.16,
+            "p99_step_us": 920.04,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4688,
+            "success_rate": 0.2188
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 4404.312,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.75,
+            "mean_hazard_hits": 3.25,
+            "mean_macs_per_episode": 667320.0,
+            "mean_reward": -0.8575,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 445.7,
+            "p95_step_us": 624.75,
+            "p99_step_us": 869.27,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.5,
+            "success_rate": 0.3125
+          }
+        },
+        "B2_Transformer": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 7979.418,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 1.0,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 1424896.0,
+            "mean_reward": 2.7412,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 3907.2,
+            "p95_step_us": 4403.19,
+            "p99_step_us": 5931.62,
+            "regime": "clean",
+            "resource_completion_rate": 1.0,
+            "success_rate": 1.0
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 19489.792,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.875,
+            "mean_hazard_hits": 1.3125,
+            "mean_macs_per_episode": 3480320.0,
+            "mean_reward": 1.1106,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 4029.5,
+            "p95_step_us": 4516.01,
+            "p99_step_us": 5511.0,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.6562,
+            "success_rate": 0.4688
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 17527.194,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.9167,
+            "mean_hazard_hits": 2.0,
+            "mean_macs_per_episode": 3129856.0,
+            "mean_reward": 0.7663,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 4005.5,
+            "p95_step_us": 4187.42,
+            "p99_step_us": 4437.33,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.6875
+          }
+        },
+        "B3_StaticEnsemble": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 8195.039,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 299,
+              "evaluate_delay_hypotheses": 299,
+              "exact_algorithmic_reasoning": 299,
+              "increase_axon_channels": 299,
+              "predictive_rollout": 299,
+              "request_active_sensor": 299,
+              "retrieve_episodic_memory": 299,
+              "retrieve_semantic_knowledge": 299
+            },
+            "mean_collection_ratio": 0.9375,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 2019371.2,
+            "mean_reward": 2.4387,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 13849.7,
+            "p95_step_us": 16407.68,
+            "p99_step_us": 20759.74,
+            "regime": "clean",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.8125
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 8359.488,
+            "episodes": 32,
+            "intervention_counts": {
+              "activate_specialist": 610,
+              "evaluate_delay_hypotheses": 610,
+              "exact_algorithmic_reasoning": 610,
+              "increase_axon_channels": 610,
+              "predictive_rollout": 610,
+              "request_active_sensor": 610,
+              "retrieve_episodic_memory": 610,
+              "retrieve_semantic_knowledge": 610
+            },
+            "mean_collection_ratio": 0.9688,
+            "mean_hazard_hits": 0.0312,
+            "mean_macs_per_episode": 2059893.8,
+            "mean_reward": 2.5016,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 13611.75,
+            "p95_step_us": 15915.7,
+            "p99_step_us": 18727.4,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.9062,
+            "success_rate": 0.875
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 10223.243,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 373,
+              "evaluate_delay_hypotheses": 373,
+              "exact_algorithmic_reasoning": 373,
+              "increase_axon_channels": 373,
+              "predictive_rollout": 373,
+              "request_active_sensor": 373,
+              "retrieve_episodic_memory": 373,
+              "retrieve_semantic_knowledge": 373
+            },
+            "mean_collection_ratio": 0.8542,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 2519148.8,
+            "mean_reward": 2.0962,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 13835.9,
+            "p95_step_us": 16454.94,
+            "p99_step_us": 19796.02,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.75,
+            "success_rate": 0.75
+          }
+        },
+        "B4_LearnedMoE": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 2210.373,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.8333,
+            "mean_hazard_hits": 0.125,
+            "mean_macs_per_episode": 334905.0,
+            "mean_reward": 1.8875,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 855.4,
+            "p95_step_us": 1251.98,
+            "p99_step_us": 1548.46,
+            "regime": "clean",
+            "resource_completion_rate": 0.625,
+            "success_rate": 0.5625
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 2998.651,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.6979,
+            "mean_hazard_hits": 2.3125,
+            "mean_macs_per_episode": 454341.0,
+            "mean_reward": -0.3444,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 888.95,
+            "p95_step_us": 1258.48,
+            "p99_step_us": 1648.65,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.5,
+            "success_rate": 0.1562
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 3105.175,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.625,
+            "mean_hazard_hits": 3.5,
+            "mean_macs_per_episode": 470481.0,
+            "mean_reward": -1.4787,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 872.9,
+            "p95_step_us": 1117.16,
+            "p99_step_us": 1440.98,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.375,
+            "success_rate": 0.1875
+          }
+        },
+        "B5_HandAdaptive": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 128.212,
+            "episodes": 16,
+            "intervention_counts": {
+              "respond_current": 383
+            },
+            "mean_collection_ratio": 0.8333,
+            "mean_hazard_hits": 0.25,
+            "mean_macs_per_episode": 346519.2,
+            "mean_reward": 1.8337,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 974.3,
+            "p95_step_us": 1425.65,
+            "p99_step_us": 1691.17,
+            "regime": "clean",
+            "resource_completion_rate": 0.75,
+            "success_rate": 0.625
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 1184.378,
+            "episodes": 32,
+            "intervention_counts": {
+              "activate_specialist": 162,
+              "reconstruct_corrupted": 419,
+              "respond_current": 512
+            },
+            "mean_collection_ratio": 0.75,
+            "mean_hazard_hits": 1.375,
+            "mean_macs_per_episode": 710805.2,
+            "mean_reward": 0.5356,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1362.4,
+            "p95_step_us": 2307.1,
+            "p99_step_us": 3044.09,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.5312,
+            "success_rate": 0.25
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 1111.502,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 76,
+              "reconstruct_corrupted": 191,
+              "respond_current": 318
+            },
+            "mean_collection_ratio": 0.6458,
+            "mean_hazard_hits": 2.0625,
+            "mean_macs_per_episode": 727097.5,
+            "mean_reward": -0.3406,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1178.0,
+            "p95_step_us": 2291.74,
+            "p99_step_us": 2796.73,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.375,
+            "success_rate": 0.25
+          }
+        },
+        "B6_ParticleFilter": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 1875.738,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.8333,
+            "mean_hazard_hits": 0.25,
+            "mean_macs_per_episode": 396221.2,
+            "mean_reward": 1.7937,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1954.2,
+            "p95_step_us": 2216.35,
+            "p99_step_us": 2853.71,
+            "regime": "clean",
+            "resource_completion_rate": 0.6875,
+            "success_rate": 0.5625
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 2508.517,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.6875,
+            "mean_hazard_hits": 1.125,
+            "mean_macs_per_episode": 529886.2,
+            "mean_reward": 0.525,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1909.05,
+            "p95_step_us": 2239.77,
+            "p99_step_us": 2910.78,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4375,
+            "success_rate": 0.1875
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 2838.466,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.6042,
+            "mean_hazard_hits": 1.3125,
+            "mean_macs_per_episode": 599583.0,
+            "mean_reward": 0.0431,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1936.65,
+            "p95_step_us": 2357.94,
+            "p99_step_us": 3055.6,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.25,
+            "success_rate": 0.125
+          }
+        },
+        "B7_WhiteMatterNoMeta": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 506.583,
+            "episodes": 16,
+            "intervention_counts": {
+              "increase_axon_channels": 251
+            },
+            "mean_collection_ratio": 0.9583,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 318079.8,
+            "mean_reward": 2.5612,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2303.0,
+            "p95_step_us": 2796.45,
+            "p99_step_us": 3781.65,
+            "regime": "clean",
+            "resource_completion_rate": 0.9375,
+            "success_rate": 0.9375
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 823.449,
+            "episodes": 32,
+            "intervention_counts": {
+              "increase_axon_channels": 816
+            },
+            "mean_collection_ratio": 0.8854,
+            "mean_hazard_hits": 1.6562,
+            "mean_macs_per_episode": 517038.0,
+            "mean_reward": 0.9041,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2312.05,
+            "p95_step_us": 2614.07,
+            "p99_step_us": 3343.73,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.6562,
+            "success_rate": 0.4062
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 700.335,
+            "episodes": 16,
+            "intervention_counts": {
+              "increase_axon_channels": 347
+            },
+            "mean_collection_ratio": 0.9167,
+            "mean_hazard_hits": 1.75,
+            "mean_macs_per_episode": 439735.8,
+            "mean_reward": 1.0038,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2308.2,
+            "p95_step_us": 2608.89,
+            "p99_step_us": 3361.59,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.625
+          }
+        },
+        "B8_ASCENT_c548": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 65.786,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.9167,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 130611.2,
+            "mean_reward": 2.3812,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 474.8,
+            "p95_step_us": 602.77,
+            "p99_step_us": 730.87,
+            "regime": "clean",
+            "resource_completion_rate": 0.875,
+            "success_rate": 0.875
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 124.214,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.8229,
+            "mean_hazard_hits": 2.5,
+            "mean_macs_per_episode": 246611.8,
+            "mean_reward": -0.1025,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 562.3,
+            "p95_step_us": 683.52,
+            "p99_step_us": 893.72,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.5625,
+            "success_rate": 0.0938
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 130.012,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.6875,
+            "mean_hazard_hits": 2.5625,
+            "mean_macs_per_episode": 258123.2,
+            "mean_reward": -0.5881,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 558.6,
+            "p95_step_us": 688.18,
+            "p99_step_us": 880.79,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.4375,
+            "success_rate": 0.0625
+          }
+        }
+      },
+      "train_stats": {
+        "counterfactual_decision_points": 86,
+        "metacontroller_final_loss": 0.1196,
+        "metacontroller_params": 2192,
+        "total_cloned_rollouts": 1376,
+        "trunk_final_loss": 1.473,
+        "trunk_params": 23796,
+        "trunk_samples": 2090
+      }
+    },
+    {
+      "hindsight_oracle_reference": {
+        "episodes": 32,
+        "mean_reward": 1.7434,
+        "non_deployable_oracle": true,
+        "success_rate": 0.5625
+      },
+      "seed": 23,
+      "systems": {
+        "AION_CostRL": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 511.634,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 325
+            },
+            "mean_collection_ratio": 0.9167,
+            "mean_hazard_hits": 0.25,
+            "mean_macs_per_episode": 379356.2,
+            "mean_reward": 2.1562,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1585.6,
+            "p95_step_us": 5080.0,
+            "p99_step_us": 14448.41,
+            "regime": "clean",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.625
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 953.213,
+            "episodes": 32,
+            "intervention_counts": {
+              "activate_specialist": 1211
+            },
+            "mean_collection_ratio": 0.6875,
+            "mean_hazard_hits": 2.3125,
+            "mean_macs_per_episode": 706769.9,
+            "mean_reward": -0.4287,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1562.1,
+            "p95_step_us": 2087.65,
+            "p99_step_us": 2788.43,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.375,
+            "success_rate": 0.25
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 973.335,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 617,
+              "increase_axon_channels": 1
+            },
+            "mean_collection_ratio": 0.5833,
+            "mean_hazard_hits": 1.3125,
+            "mean_macs_per_episode": 721460.5,
+            "mean_reward": -0.0069,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1561.7,
+            "p95_step_us": 2026.14,
+            "p99_step_us": 2800.7,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.25,
+            "success_rate": 0.0625
+          }
+        },
+        "AION_LearnedValue": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 1470.172,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 4,
+              "exact_algorithmic_reasoning": 279
+            },
+            "mean_collection_ratio": 0.8958,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 587400.2,
+            "mean_reward": 2.3337,
+            "metacontroller_macs_per_episode": 37356.0,
+            "p50_step_us": 3178.4,
+            "p95_step_us": 4182.74,
+            "p99_step_us": 4664.28,
+            "regime": "clean",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.8125
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 2998.203,
+            "episodes": 32,
+            "intervention_counts": {
+              "activate_shadow_graft": 1,
+              "activate_specialist": 132,
+              "evaluate_delay_hypotheses": 139,
+              "exact_algorithmic_reasoning": 957,
+              "extra_recurrent_cycle": 5,
+              "increase_axon_channels": 21,
+              "increase_precision": 1,
+              "request_active_sensor": 2,
+              "respond_current": 32,
+              "retrieve_episodic_memory": 3,
+              "retrieve_semantic_knowledge": 8
+            },
+            "mean_collection_ratio": 0.7396,
+            "mean_hazard_hits": 3.4375,
+            "mean_macs_per_episode": 1199711.6,
+            "mean_reward": -1.0844,
+            "metacontroller_macs_per_episode": 75966.0,
+            "p50_step_us": 2601.25,
+            "p95_step_us": 4315.82,
+            "p99_step_us": 5936.89,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4062,
+            "success_rate": 0.0938
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 2789.493,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 51,
+              "evaluate_delay_hypotheses": 50,
+              "exact_algorithmic_reasoning": 461,
+              "extra_recurrent_cycle": 2,
+              "increase_axon_channels": 10,
+              "request_active_sensor": 2,
+              "respond_current": 11,
+              "retrieve_episodic_memory": 4,
+              "retrieve_semantic_knowledge": 2
+            },
+            "mean_collection_ratio": 0.75,
+            "mean_hazard_hits": 1.5625,
+            "mean_macs_per_episode": 1117842.8,
+            "mean_reward": 0.4019,
+            "metacontroller_macs_per_episode": 71148.0,
+            "p50_step_us": 2696.8,
+            "p95_step_us": 3972.3,
+            "p99_step_us": 4422.46,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.4375,
+            "success_rate": 0.125
+          }
+        },
+        "AION_LinUCB": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 1216.669,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 2,
+              "exact_algorithmic_reasoning": 226,
+              "extra_recurrent_cycle": 1,
+              "increase_axon_channels": 1,
+              "retrieve_semantic_knowledge": 38,
+              "switch_geometry": 1
+            },
+            "mean_collection_ratio": 0.9792,
+            "mean_hazard_hits": 0.25,
+            "mean_macs_per_episode": 486865.2,
+            "mean_reward": 2.4138,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2148.5,
+            "p95_step_us": 3581.72,
+            "p99_step_us": 4022.73,
+            "regime": "clean",
+            "resource_completion_rate": 0.9375,
+            "success_rate": 0.75
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 1622.211,
+            "episodes": 32,
+            "intervention_counts": {
+              "abstain_or_defer": 48,
+              "activate_shadow_graft": 180,
+              "activate_specialist": 43,
+              "exact_algorithmic_reasoning": 296,
+              "extra_recurrent_cycle": 6,
+              "increase_axon_channels": 257,
+              "reconstruct_corrupted": 8,
+              "request_active_sensor": 126,
+              "retrieve_episodic_memory": 46,
+              "retrieve_semantic_knowledge": 70,
+              "switch_geometry": 90
+            },
+            "mean_collection_ratio": 0.7396,
+            "mean_hazard_hits": 1.9062,
+            "mean_macs_per_episode": 837116.2,
+            "mean_reward": 0.0578,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2268.4,
+            "p95_step_us": 3508.47,
+            "p99_step_us": 4055.25,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.375,
+            "success_rate": 0.1562
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 1624.7,
+            "episodes": 16,
+            "intervention_counts": {
+              "abstain_or_defer": 39,
+              "activate_shadow_graft": 67,
+              "activate_specialist": 25,
+              "exact_algorithmic_reasoning": 166,
+              "increase_axon_channels": 121,
+              "reconstruct_corrupted": 2,
+              "request_active_sensor": 53,
+              "retrieve_episodic_memory": 25,
+              "retrieve_semantic_knowledge": 43,
+              "switch_geometry": 46
+            },
+            "mean_collection_ratio": 0.7708,
+            "mean_hazard_hits": 1.8125,
+            "mean_macs_per_episode": 839322.6,
+            "mean_reward": 0.2194,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2273.5,
+            "p95_step_us": 3405.02,
+            "p99_step_us": 4720.12,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.4375,
+            "success_rate": 0.1875
+          }
+        },
+        "AION_ZeroExtraCompute": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 133.568,
+            "episodes": 16,
+            "intervention_counts": {
+              "respond_current": 399
+            },
+            "mean_collection_ratio": 0.8542,
+            "mean_hazard_hits": 0.3125,
+            "mean_macs_per_episode": 360995.2,
+            "mean_reward": 1.8294,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 954.6,
+            "p95_step_us": 1133.27,
+            "p99_step_us": 1453.68,
+            "regime": "clean",
+            "resource_completion_rate": 0.625,
+            "success_rate": 0.375
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 204.369,
+            "episodes": 32,
+            "intervention_counts": {
+              "respond_current": 1221
+            },
+            "mean_collection_ratio": 0.6667,
+            "mean_hazard_hits": 2.2812,
+            "mean_macs_per_episode": 552349.9,
+            "mean_reward": -0.4741,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 978.1,
+            "p95_step_us": 1349.7,
+            "p99_step_us": 1970.58,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4062,
+            "success_rate": 0.2188
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 231.987,
+            "episodes": 16,
+            "intervention_counts": {
+              "respond_current": 693
+            },
+            "mean_collection_ratio": 0.4167,
+            "mean_hazard_hits": 1.8125,
+            "mean_macs_per_episode": 626991.8,
+            "mean_reward": -0.9756,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 974.4,
+            "p95_step_us": 1226.88,
+            "p99_step_us": 1537.57,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.0625,
+            "success_rate": 0.0625
+          }
+        },
+        "B0_ExactSoftwareBFS": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 219.968,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.8958,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 45175.0,
+            "mean_reward": 2.34,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1484.2,
+            "p95_step_us": 2397.83,
+            "p99_step_us": 2778.84,
+            "regime": "clean",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.8125
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 426.088,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.7708,
+            "mean_hazard_hits": 3.9062,
+            "mean_macs_per_episode": 87506.2,
+            "mean_reward": -1.2903,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 943.8,
+            "p95_step_us": 2484.58,
+            "p99_step_us": 3154.72,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4688,
+            "success_rate": 0.0625
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 439.935,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.75,
+            "mean_hazard_hits": 1.6875,
+            "mean_macs_per_episode": 90350.0,
+            "mean_reward": 0.2894,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1101.25,
+            "p95_step_us": 2086.95,
+            "p99_step_us": 2409.49,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.5,
+            "success_rate": 0.125
+          }
+        },
+        "B1_GRU": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 2843.082,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.875,
+            "mean_hazard_hits": 0.1875,
+            "mean_macs_per_episode": 430770.0,
+            "mean_reward": 2.0519,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 434.55,
+            "p95_step_us": 685.15,
+            "p99_step_us": 864.97,
+            "regime": "clean",
+            "resource_completion_rate": 0.75,
+            "success_rate": 0.625
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 4683.69,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.7083,
+            "mean_hazard_hits": 2.4688,
+            "mean_macs_per_episode": 709650.0,
+            "mean_reward": -0.4391,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 447.5,
+            "p95_step_us": 585.31,
+            "p99_step_us": 861.49,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4062,
+            "success_rate": 0.2812
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 4897.332,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.5208,
+            "mean_hazard_hits": 1.5,
+            "mean_macs_per_episode": 742020.0,
+            "mean_reward": -0.3075,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 448.65,
+            "p95_step_us": 729.07,
+            "p99_step_us": 940.83,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.25,
+            "success_rate": 0.1875
+          }
+        },
+        "B2_Transformer": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 7144.301,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 1.0,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 1275768.0,
+            "mean_reward": 2.7612,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 3903.6,
+            "p95_step_us": 4196.95,
+            "p99_step_us": 4323.52,
+            "regime": "clean",
+            "resource_completion_rate": 1.0,
+            "success_rate": 1.0
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 20447.963,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.8958,
+            "mean_hazard_hits": 1.3438,
+            "mean_macs_per_episode": 3651422.0,
+            "mean_reward": 1.1272,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 4023.85,
+            "p95_step_us": 4469.85,
+            "p99_step_us": 6059.48,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.7188,
+            "success_rate": 0.5
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 22354.125,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.8333,
+            "mean_hazard_hits": 1.1875,
+            "mean_macs_per_episode": 3991808.0,
+            "mean_reward": 1.0119,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 4016.2,
+            "p95_step_us": 4282.74,
+            "p99_step_us": 4748.42,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.5625,
+            "success_rate": 0.375
+          }
+        },
+        "B3_StaticEnsemble": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 7619.468,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 278,
+              "evaluate_delay_hypotheses": 278,
+              "exact_algorithmic_reasoning": 278,
+              "increase_axon_channels": 278,
+              "predictive_rollout": 278,
+              "request_active_sensor": 278,
+              "retrieve_episodic_memory": 278,
+              "retrieve_semantic_knowledge": 278
+            },
+            "mean_collection_ratio": 0.8958,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 1877542.5,
+            "mean_reward": 2.34,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 13698.35,
+            "p95_step_us": 15823.31,
+            "p99_step_us": 36979.37,
+            "regime": "clean",
+            "resource_completion_rate": 0.8125,
+            "success_rate": 0.8125
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 8003.182,
+            "episodes": 32,
+            "intervention_counts": {
+              "activate_specialist": 584,
+              "evaluate_delay_hypotheses": 584,
+              "exact_algorithmic_reasoning": 584,
+              "increase_axon_channels": 584,
+              "predictive_rollout": 584,
+              "request_active_sensor": 584,
+              "retrieve_episodic_memory": 584,
+              "retrieve_semantic_knowledge": 584
+            },
+            "mean_collection_ratio": 0.9583,
+            "mean_hazard_hits": 0.0938,
+            "mean_macs_per_episode": 1972095.0,
+            "mean_reward": 2.4397,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 13234.3,
+            "p95_step_us": 15496.18,
+            "p99_step_us": 18146.07,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.9062,
+            "success_rate": 0.875
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 12635.161,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 461,
+              "evaluate_delay_hypotheses": 461,
+              "exact_algorithmic_reasoning": 461,
+              "increase_axon_channels": 461,
+              "predictive_rollout": 461,
+              "request_active_sensor": 461,
+              "retrieve_episodic_memory": 461,
+              "retrieve_semantic_knowledge": 461
+            },
+            "mean_collection_ratio": 0.8542,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 3113478.8,
+            "mean_reward": 1.9862,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 13817.9,
+            "p95_step_us": 16695.6,
+            "p99_step_us": 22466.62,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.625,
+            "success_rate": 0.625
+          }
+        },
+        "B4_LearnedMoE": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 2391.464,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.7292,
+            "mean_hazard_hits": 0.1875,
+            "mean_macs_per_episode": 362343.0,
+            "mean_reward": 1.4856,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 862.1,
+            "p95_step_us": 1371.06,
+            "p99_step_us": 5402.75,
+            "regime": "clean",
+            "resource_completion_rate": 0.5,
+            "success_rate": 0.4375
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 3238.33,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.6979,
+            "mean_hazard_hits": 1.8125,
+            "mean_macs_per_episode": 490656.0,
+            "mean_reward": -0.0256,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 876.4,
+            "p95_step_us": 1272.53,
+            "p99_step_us": 1837.91,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4062,
+            "success_rate": 0.2188
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 3515.292,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.5833,
+            "mean_hazard_hits": 3.625,
+            "mean_macs_per_episode": 532620.0,
+            "mean_reward": -1.7937,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 909.1,
+            "p95_step_us": 2094.92,
+            "p99_step_us": 4070.83,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.25,
+            "success_rate": 0.0625
+          }
+        },
+        "B5_HandAdaptive": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 133.568,
+            "episodes": 16,
+            "intervention_counts": {
+              "respond_current": 399
+            },
+            "mean_collection_ratio": 0.8542,
+            "mean_hazard_hits": 0.3125,
+            "mean_macs_per_episode": 360995.2,
+            "mean_reward": 1.8294,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 969.1,
+            "p95_step_us": 1278.56,
+            "p99_step_us": 1727.05,
+            "regime": "clean",
+            "resource_completion_rate": 0.625,
+            "success_rate": 0.375
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 1328.715,
+            "episodes": 32,
+            "intervention_counts": {
+              "activate_specialist": 195,
+              "reconstruct_corrupted": 464,
+              "respond_current": 596
+            },
+            "mean_collection_ratio": 0.6354,
+            "mean_hazard_hits": 3.2188,
+            "mean_macs_per_episode": 809374.4,
+            "mean_reward": -1.2922,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1219.4,
+            "p95_step_us": 2580.18,
+            "p99_step_us": 3577.09,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.3125,
+            "success_rate": 0.2188
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 1164.794,
+            "episodes": 16,
+            "intervention_counts": {
+              "activate_specialist": 110,
+              "reconstruct_corrupted": 189,
+              "respond_current": 345
+            },
+            "mean_collection_ratio": 0.5208,
+            "mean_hazard_hits": 1.625,
+            "mean_macs_per_episode": 787540.2,
+            "mean_reward": -0.4612,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1195.35,
+            "p95_step_us": 2260.36,
+            "p99_step_us": 2541.83,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.125,
+            "success_rate": 0.0625
+          }
+        },
+        "B6_ParticleFilter": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 2029.413,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.7708,
+            "mean_hazard_hits": 0.375,
+            "mean_macs_per_episode": 428682.8,
+            "mean_reward": 1.47,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1948.0,
+            "p95_step_us": 2321.14,
+            "p99_step_us": 2959.09,
+            "regime": "clean",
+            "resource_completion_rate": 0.5,
+            "success_rate": 0.375
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 2779.708,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.6458,
+            "mean_hazard_hits": 2.5,
+            "mean_macs_per_episode": 587171.2,
+            "mean_reward": -0.7062,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1920.5,
+            "p95_step_us": 2436.72,
+            "p99_step_us": 5472.89,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.2812,
+            "success_rate": 0.125
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 2585.354,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.6458,
+            "mean_hazard_hits": 0.375,
+            "mean_macs_per_episode": 546117.0,
+            "mean_reward": 0.9412,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 1907.3,
+            "p95_step_us": 2251.14,
+            "p99_step_us": 3117.88,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.375,
+            "success_rate": 0.1875
+          }
+        },
+        "B7_WhiteMatterNoMeta": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 548.966,
+            "episodes": 16,
+            "intervention_counts": {
+              "increase_axon_channels": 272
+            },
+            "mean_collection_ratio": 0.9583,
+            "mean_hazard_hits": 0.25,
+            "mean_macs_per_episode": 344692.0,
+            "mean_reward": 2.3475,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2268.9,
+            "p95_step_us": 2692.7,
+            "p99_step_us": 3013.73,
+            "regime": "clean",
+            "resource_completion_rate": 0.875,
+            "success_rate": 0.6875
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 1175.635,
+            "episodes": 32,
+            "intervention_counts": {
+              "increase_axon_channels": 1165
+            },
+            "mean_collection_ratio": 0.7083,
+            "mean_hazard_hits": 1.8125,
+            "mean_macs_per_episode": 738173.1,
+            "mean_reward": 0.0375,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2287.3,
+            "p95_step_us": 3081.82,
+            "p99_step_us": 3913.36,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4062,
+            "success_rate": 0.2812
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 1059.585,
+            "episodes": 16,
+            "intervention_counts": {
+              "increase_axon_channels": 525
+            },
+            "mean_collection_ratio": 0.75,
+            "mean_hazard_hits": 1.4375,
+            "mean_macs_per_episode": 665306.2,
+            "mean_reward": 0.5156,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 2300.6,
+            "p95_step_us": 2913.5,
+            "p99_step_us": 3597.35,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.5,
+            "success_rate": 0.25
+          }
+        },
+        "B8_ASCENT_c548": {
+          "clean": {
+            "energy_proxy_nj_per_episode": 57.312,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 1.0,
+            "mean_hazard_hits": 0.0,
+            "mean_macs_per_episode": 113786.8,
+            "mean_reward": 2.6787,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 469.8,
+            "p95_step_us": 563.1,
+            "p99_step_us": 728.46,
+            "regime": "clean",
+            "resource_completion_rate": 1.0,
+            "success_rate": 1.0
+          },
+          "mixed_corruption": {
+            "energy_proxy_nj_per_episode": 128.228,
+            "episodes": 32,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.7396,
+            "mean_hazard_hits": 2.6875,
+            "mean_macs_per_episode": 254581.2,
+            "mean_reward": -0.5156,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 565.2,
+            "p95_step_us": 798.27,
+            "p99_step_us": 1642.27,
+            "regime": "mixed_corruption",
+            "resource_completion_rate": 0.4062,
+            "success_rate": 0.0625
+          },
+          "ood_four_rooms": {
+            "energy_proxy_nj_per_episode": 124.214,
+            "episodes": 16,
+            "intervention_counts": {},
+            "mean_collection_ratio": 0.7917,
+            "mean_hazard_hits": 2.25,
+            "mean_macs_per_episode": 246611.8,
+            "mean_reward": -0.0088,
+            "metacontroller_macs_per_episode": 0.0,
+            "p50_step_us": 415.8,
+            "p95_step_us": 614.96,
+            "p99_step_us": 808.97,
+            "regime": "ood_four_rooms",
+            "resource_completion_rate": 0.5625,
+            "success_rate": 0.0625
+          }
+        }
+      },
+      "train_stats": {
+        "counterfactual_decision_points": 94,
+        "metacontroller_final_loss": 0.0348,
+        "metacontroller_params": 2192,
+        "total_cloned_rollouts": 1504,
+        "trunk_final_loss": 1.5289,
+        "trunk_params": 23796,
+        "trunk_samples": 2639
+      }
+    }
+  ],
+  "seeds": [
+    11,
+    23
+  ],
+  "summary_table": [
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.8125,
+      "mean_macs_per_episode": 80681.2,
+      "mixed_success_mean": 0.0938,
+      "mixed_success_std": 0.0442,
+      "name": "B0_ExactSoftwareBFS",
+      "ood_four_rooms_mean": 0.125,
+      "p50_step_us": 871.2
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.625,
+      "mean_macs_per_episode": 694087.5,
+      "mixed_success_mean": 0.25,
+      "mixed_success_std": 0.0441,
+      "name": "B1_GRU",
+      "ood_four_rooms_mean": 0.25,
+      "p50_step_us": 448.82
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 1.0,
+      "mean_macs_per_episode": 3565871.0,
+      "mixed_success_mean": 0.4844,
+      "mixed_success_std": 0.0221,
+      "name": "B2_Transformer",
+      "ood_four_rooms_mean": 0.5312,
+      "p50_step_us": 4026.68
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.8125,
+      "mean_macs_per_episode": 2015994.4,
+      "mixed_success_mean": 0.875,
+      "mixed_success_std": 0.0,
+      "name": "B3_StaticEnsemble",
+      "ood_four_rooms_mean": 0.6875,
+      "p50_step_us": 13423.02
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.5,
+      "mean_macs_per_episode": 472498.5,
+      "mixed_success_mean": 0.1875,
+      "mixed_success_std": 0.0443,
+      "name": "B4_LearnedMoE",
+      "ood_four_rooms_mean": 0.125,
+      "p50_step_us": 882.67
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.5,
+      "mean_macs_per_episode": 760089.8,
+      "mixed_success_mean": 0.2344,
+      "mixed_success_std": 0.0221,
+      "name": "B5_HandAdaptive",
+      "ood_four_rooms_mean": 0.1562,
+      "p50_step_us": 1290.9
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.4688,
+      "mean_macs_per_episode": 558528.7,
+      "mixed_success_mean": 0.1562,
+      "mixed_success_std": 0.0442,
+      "name": "B6_ParticleFilter",
+      "ood_four_rooms_mean": 0.1562,
+      "p50_step_us": 1914.78
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.8125,
+      "mean_macs_per_episode": 627605.6,
+      "mixed_success_mean": 0.3437,
+      "mixed_success_std": 0.0884,
+      "name": "B7_WhiteMatterNoMeta",
+      "ood_four_rooms_mean": 0.4375,
+      "p50_step_us": 2299.68
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.9375,
+      "mean_macs_per_episode": 250596.5,
+      "mixed_success_mean": 0.0781,
+      "mixed_success_std": 0.0221,
+      "name": "B8_ASCENT_c548",
+      "ood_four_rooms_mean": 0.0625,
+      "p50_step_us": 563.75
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.5,
+      "mean_macs_per_episode": 532445.4,
+      "mixed_success_mean": 0.2344,
+      "mixed_success_std": 0.0221,
+      "name": "AION_ZeroExtraCompute",
+      "ood_four_rooms_mean": 0.0938,
+      "p50_step_us": 984.7
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.8438,
+      "mean_macs_per_episode": 734719.4,
+      "mixed_success_mean": 0.25,
+      "mixed_success_std": 0.1327,
+      "name": "AION_LinUCB",
+      "ood_four_rooms_mean": 0.2812,
+      "p50_step_us": 2379.65
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.6875,
+      "mean_macs_per_episode": 659102.7,
+      "mixed_success_mean": 0.2188,
+      "mixed_success_std": 0.0442,
+      "name": "AION_CostRL",
+      "ood_four_rooms_mean": 0.2188,
+      "p50_step_us": 1568.95
+    },
+    {
+      "classification": "Internally measured",
+      "clean_success_mean": 0.875,
+      "mean_macs_per_episode": 883803.6,
+      "mixed_success_mean": 0.2656,
+      "mixed_success_std": 0.243,
+      "name": "AION_LearnedValue",
+      "ood_four_rooms_mean": 0.375,
+      "p50_step_us": 2727.18
+    }
+  ],
+  "title": "Counterfactual Adaptive Neural Resource Allocation"
+}

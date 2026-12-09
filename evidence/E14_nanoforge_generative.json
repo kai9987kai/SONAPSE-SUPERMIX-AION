@@ -1,0 +1,68 @@
+{
+  "classification": "Internally measured",
+  "compact_sign_vae_4_64_320": {
+    "format_distortion_audit": {
+      "matrix_INT4": {
+        "gaussian_mae_255": 2.5783,
+        "gaussian_p95_255": 7.2584,
+        "gaussian_p99_255": 10.6457,
+        "packed_payload_bytes": 11912,
+        "slider_grid_mae_255": 3.6995,
+        "slider_grid_max_255": 37.7267
+      },
+      "row_INT4": {
+        "gaussian_mae_255": 1.6961,
+        "gaussian_p95_255": 4.8719,
+        "gaussian_p99_255": 7.4511,
+        "packed_payload_bytes": 13440,
+        "slider_grid_mae_255": 2.273,
+        "slider_grid_max_255": 27.1686
+      },
+      "row_INT8": {
+        "gaussian_mae_255": 0.0873,
+        "gaussian_p95_255": 0.2511,
+        "gaussian_p99_255": 0.3686,
+        "packed_payload_bytes": 23808,
+        "slider_grid_mae_255": 0.1213,
+        "slider_grid_max_255": 1.1826
+      }
+    },
+    "sample_pixel_diversity_std": 0.2041,
+    "train_mean_pixel_baseline_bce": 0.5068,
+    "vae_holdout_bce": 0.4237
+  },
+  "conditional_spade_unet": {
+    "holdout_target_mae_255": 14.859,
+    "holdout_target_psnr_db": 21.02,
+    "params": 47303,
+    "quantisation_image_quality_audit": {
+      "matrix_INT4": {
+        "image_mae_vs_fp32_255": 6.995,
+        "image_psnr_vs_fp32_db": 27.07
+      },
+      "row_INT4": {
+        "image_mae_vs_fp32_255": 5.9145,
+        "image_psnr_vs_fp32_db": 27.84
+      },
+      "row_INT8": {
+        "image_mae_vs_fp32_255": 0.228,
+        "image_psnr_vs_fp32_db": 56.69
+      }
+    }
+  },
+  "experiment_id": "E14",
+  "mesh_3d_exports": {
+    "gltf_bytes": 10879,
+    "gltf_sha256": "b6bc644a414cc018dcb964000394cfb703a24e48da24bc3c3eb2e167814a8f22",
+    "obj_bytes": 16184,
+    "obj_sha256": "d9f4873a5908e7e4b22f18644c5db009c464e0cccc18489545de8e5f9c43a4c5",
+    "triangles": 570,
+    "vertices": 320
+  },
+  "model_authenticity": "All three models (CompactSignVAE, CompactConditionalSPADEGenerator, CompactRectifiedFlowWorldModel) are genuinely gradient-trained neural networks, not procedural renderers.",
+  "rectified_flow_world_model": {
+    "identity_persistence_baseline_mse": 0.6115,
+    "rectified_flow_8step_euler_test_mse": 0.163
+  },
+  "title": "AION-NANOFORGE Compact Sign VAE, Conditional SPADE/U-Net, Rectified Flow World Model & 3D OBJ/glTF Export"
+}

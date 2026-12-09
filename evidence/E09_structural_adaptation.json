@@ -1,0 +1,45 @@
+{
+  "acute_45pct_synaptic_lesion": {
+    "homeostatic_consolidated_fitness": 0.3583,
+    "intact_fitness": 0.4806,
+    "mdn_optogenetic_reversal_fitness": 0.4271,
+    "post_lesion_fitness": 0.3583,
+    "synapses_ablated": 25
+  },
+  "classification": "Internally measured",
+  "destructive_graft_shadow_gate": {
+    "accepted": false,
+    "genome_id": "AION-CORRUPT-DESTRUCTIVE-GRAFT",
+    "host_acc_before": 1.0,
+    "host_acc_with_graft": 0.2417,
+    "host_drop": 0.7583,
+    "new_task_acc_before": 0.275,
+    "new_task_acc_with_graft": 0.3417,
+    "new_task_gain": 0.0667
+  },
+  "experiment_id": "E09",
+  "exported_genome": {
+    "bytes": 1690,
+    "path": "<LOCAL_USER_ROOT>\\AppData\\Local\\Temp\\aion-continue-cac1a8788d494a3988fe3510c3b57306\\exports\\aion_skill_fourroom_r8.genome.npz",
+    "sha256": "8050bbe6a3f2dd568bb22f910ea5928c4ac9e937faf31da78a7cff47d901b504"
+  },
+  "orthogonal_skill_genome_shadow_gate": {
+    "accepted": false,
+    "genome_id": "AION-SKILL-FOURROOM-ORTH-R8",
+    "host_acc_before": 1.0,
+    "host_acc_with_graft": 0.5667,
+    "host_drop": 0.4333,
+    "new_task_acc_before": 0.275,
+    "new_task_acc_with_graft": 0.9417,
+    "new_task_gain": 0.6667
+  },
+  "rollback_max_weight_drift": 0.0,
+  "title": "Shadow-Mode Skill Genomes, Destructive Graft Rejection, Zero-Drift Rollback & Acute Lesion Recovery",
+  "upstream_genome_verified_tensors": [
+    "meta_json",
+    "lora_down",
+    "lora_up",
+    "head_weight",
+    "head_bias"
+  ]
+}

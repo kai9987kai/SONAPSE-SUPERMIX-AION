@@ -1,0 +1,55 @@
+{
+  "schema": "aion.research.novelty_matrix.v1",
+  "generated_at": "2026-12-08T23:50:33.110251+00:00",
+  "entries": [
+    {
+      "mechanism": "Cross-layer signed KV source mixing & strict-past cyclic/Jacobi prefill",
+      "category": "adapted_external",
+      "prior_art": "WhiteMatter (arXiv:2608.18486, Cy-47/White-Matter); LCKV; Feedback Transformer; GQA/MLA",
+      "aion_extension": "Miniature CPU evaluation (E03) + heterogeneous cross-specialist AXON channel bank with dynamic metacontrolled active channel rank (E04)",
+      "required_evidence": "Perplexity/task parity vs exact AR, zero future-token leakage, KV cache byte savings vs standard Transformer"
+    },
+    {
+      "mechanism": "Invariant-gated EgoConsensus spatial-temporal filtering",
+      "category": "adapted_ai_village_and_sonapse",
+      "prior_art": "SONAPSE-PICO-ASCENT c100/c292/c548; Gemini 4 Argon EgoConsensus v1/v2",
+      "aion_extension": "EgoConsensus v3 (AION-SENTINEL): Bayesian multi-hypothesis posterior over lag {0,1,2,var} & corruption state with confidence decay and reversible unlatching (fixing permanent flag latching)",
+      "required_evidence": "Clean parity (<= 1pp loss) + recovery on non-stationary burst noise -> clean recovery and variable lag"
+    },
+    {
+      "mechanism": "Ordered three-ray metric-tree fold & contextual pointer gate",
+      "category": "adapted_ai_village",
+      "prior_art": "GPT-6.2 Astra Roots/Echo (moon-line@e6ea616); Pointer-Sentinel Mixture Models (Merity et al.)",
+      "aion_extension": "Multi-ray k-branch generalisation under strictly parameter-matched Euclidean/ternary controls, integrated with metacontrolled episodic retrieval",
+      "required_evidence": "Separate forced-choice vs free-generation accuracy on novel entities & counterfactual facts"
+    },
+    {
+      "mechanism": "Orthogonal & rank-k Procrustes cross-modal alignment",
+      "category": "reused_sonapse_supermix",
+      "prior_art": "Sch\u00f6nemann (1966); Platonic Representation Hypothesis; SONAPSE-PLATONIC; PROMETHEUS-PRIME",
+      "aion_extension": "Calibrated confidence-weighted predictive multimodal consensus z_fused under cross-modal contradiction and missing modalities",
+      "required_evidence": "Frozen-readout transfer separated from trained readouts; gains over unimodal & unweighted fusion under held-out modality conflict"
+    },
+    {
+      "mechanism": "Packed PICO v1 / PIC2 v2 / PROMPK01 memory-mapped inference",
+      "category": "reused_and_extended",
+      "prior_art": "SONAPSE-PICO; SONAPSE-PICO-ASCENT v0.3; Gemini 4 Neon sonapse-pico-c99 v1.5.0; PROMETHEUS-PRIME PROMPK01; Alizadeh et al. (LLM in a Flash)",
+      "aion_extension": "Unified Windows CreateFileMappingW/MapViewOfFile + POSIX mmap + WASM packed S1-S10 runtime supporting both ASCENT and legacy PIC2 plus state-gated residual precision W_low + g(s)*dW_res",
+      "required_evidence": "100% greedy action parity, <1e-5 logit error, separate file/resident/KV/state byte accounting"
+    },
+    {
+      "mechanism": "Drosophila LIF sensorimotor circuit & Maslov-Sneppen controls",
+      "category": "adapted_external_and_sonapse",
+      "prior_art": "FlyWire (Dorkenwald et al. & Shiu et al., Nature 2024); Maslov & Sneppen (2002); Gemini 4 Carbon 28-pop Arena; Gemini 4 Argon 60-neuron lab; SONAPSE R-CNS-006",
+      "aion_extension": "100-null Maslov-Sneppen, sign-preserving, weight-permuted, and parameter-matched GRU comparisons across chemotaxis/looming & morphology shifts",
+      "required_evidence": "Honest preservation of null findings where shuffled graphs match biological adjacency"
+    },
+    {
+      "mechanism": "Joint Counterfactual Intervention Utility Metacontroller (AION-CORE)",
+      "category": "proposed_new_extension",
+      "prior_art": "Rational metareasoning (Russell & Wefald, 1991); Adaptive Computation Time (Graves, 2016); Contextual bandits / cost-sensitive RL",
+      "aion_extension": "State-cloned counterfactual rollouts across 16 heterogeneous interventions spanning perception lag/denoising, AXON channel rank, episodic/semantic retrieval, residual precision, AXIOM exact solvers, shadow grafts, and abstention under explicit V(i,s) = E[dU] - lt*dT - lm*dM - le*dE - lr*dR accounting (including controller overhead)",
+      "required_evidence": "Confirmatory multi-seed Pareto superiority over static ensembles, MoE, hand-engineered rules, and always-on compute without oracle leakage"
+    }
+  ]
+}

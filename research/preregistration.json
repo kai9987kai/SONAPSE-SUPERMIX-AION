@@ -1,0 +1,59 @@
+{
+  "schema": "aion.research.preregistration.v1",
+  "registered_at": "2026-12-08T23:50:33.109226+00:00",
+  "locked_test_seed_offset": 2000000,
+  "validation_seed_offset": 1000000,
+  "train_seed_offset": 0,
+  "confirmatory_targets": {
+    "robust_task_success_gain_pp": 10.0,
+    "max_clean_degradation_pp": 1.0,
+    "compute_savings_at_matched_perf_pct": 30.0,
+    "pilot_min_seeds": 5,
+    "confirmatory_min_seeds": 10,
+    "principal_final_unseen_episodes": 4096,
+    "c99_wasm_python_logit_tol": 1e-05,
+    "c99_wasm_python_greedy_action_parity": 1.0
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Learned counterfactual intervention selection improves robust task success over strong matched neural and hand-engineered baselines under mixed corruption.",
+      "falsification": "Falsified if AION mean robust task success across confirmatory seeds fails to exceed the strongest matched neural baseline (B1-B4, B7, B8) with paired bootstrap 95% CI lower bound > 0, or degrades clean success by > 1.0 pp."
+    },
+    {
+      "id": "H2",
+      "statement": "Adaptive computation reduces mean inference cost (MACs / wall-clock latency) at matched task performance compared with always-on full specialist/high-precision execution.",
+      "falsification": "Falsified if AION fails to achieve >= 30% reduction in mean intervention compute cost over always-on specialist execution at within 1.0 pp task success."
+    },
+    {
+      "id": "H3",
+      "statement": "Predictive confidence-weighted cross-modal consensus improves performance under unseen combinations of noise, delay, dropout, and conflicting modalities.",
+      "falsification": "Falsified if confidence-weighted fusion fails to outperform both unimodal baselines and uniform unweighted averaging on held-out conflict/missing-modality combinations."
+    },
+    {
+      "id": "H4",
+      "statement": "Shared WhiteMatter-inspired AXON cross-layer/cross-specialist KV channels improve capability per KV-cache byte over standard per-layer KV caches at miniature CPU scale.",
+      "falsification": "Falsified if rank-k shared AXON channels degrade held-out perplexity / task accuracy faster than a matched-cache smaller-width standard Transformer."
+    },
+    {
+      "id": "H5",
+      "statement": "Reversible shadow-gated neural structural adaptation (skill-genome grafting) improves low-data transfer or acute lesion recovery without host regression.",
+      "falsification": "Falsified if shadow-gated grafting either causes > 0.0 pp unrolled host regression or fails to beat scratch head fine-tuning on few-shot transfer."
+    },
+    {
+      "id": "H6",
+      "statement": "Gradient/task-sensitive adaptive precision allocation (W_low + g(s)*dW_res) improves the measured accuracy-memory-latency Pareto frontier over weight-error mixed precision and matrix-INT4.",
+      "falsification": "Falsified if adaptive residual precision fails to dominate matrix-INT4 and weight-error allocation at matched total package bytes (counting all residual tensors)."
+    },
+    {
+      "id": "H7",
+      "statement": "Biological circuit structure provides a measurable benefit in a sensorimotor chemotaxis/looming task after >= 100 degree-preserving Maslov-Sneppen and sign-preserving topology controls.",
+      "falsification": "Falsified (confirming R-CNS-006) if biological connectivity fails to beat the 95th percentile or paired mean (p < 0.05 Holm-adjusted) of 100 degree-preserving Maslov-Sneppen null graphs."
+    },
+    {
+      "id": "H8",
+      "statement": "Ordered metric-tree representations or learned contextual pointer copying improve associative/novel-entity recall under matched parameter budgets, with forced-choice and free-generation measured separately.",
+      "falsification": "Falsified if contextual copying or metric-tree geometry shows gains only on unscreened forced-choice lexical tasks while failing on spelling-controlled or free-generation novel-entity recall."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "tiers": {
+    "AION-SEED": {"ceiling_bytes": 1024, "purpose": "Extremely constrained reactive & recurrent PIC2 intelligence"},
+    "AION-NANO": {"ceiling_bytes": 5120, "purpose": "Compact recurrent embodied intelligence with bounded perception"},
+    "AION-MICRO": {"ceiling_bytes": 102400, "purpose": "Multiple specialised capabilities, contextual memory and adaptive routing"},
+    "AION-CORE": {"ceiling_bytes": 1048576, "purpose": "Limited multimodal reasoning, AXON shared communication, and counterfactual metacontrol"},
+    "AION-PRIME": {"ceiling_bytes": 5242880, "purpose": "Flagship CPU-first multimodal adaptive intelligence with generative & exact specialists"},
+    "AION-ATLAS": {"ceiling_bytes": 33554432, "purpose": "Disk-backed PROMPK01 specialist bank with bounded LRU active residency"}
+  }
+}

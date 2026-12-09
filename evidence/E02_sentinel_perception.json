@@ -1,0 +1,450 @@
+{
+  "classification": "Internally measured",
+  "episodes_per_regime": 100,
+  "experiment_id": "E02",
+  "paired_corrupted_comparison": {
+    "v3_vs_v1": {
+      "ci_high": 0.1390909090909091,
+      "ci_low": 0.07727272727272727,
+      "mean_a": 0.5390909090909091,
+      "mean_b": 0.4318181818181818,
+      "mean_diff": 0.10727272727272727,
+      "n": 1100,
+      "std_diff": 0.5271015550166944
+    },
+    "v3_vs_v2": {
+      "ci_high": 0.07093181818181805,
+      "ci_low": 0.01090909090909091,
+      "mean_a": 0.5390909090909091,
+      "mean_b": 0.49818181818181817,
+      "mean_diff": 0.04090909090909091,
+      "n": 1100,
+      "std_diff": 0.509383372617762
+    }
+  },
+  "regimes": {
+    "burst_corruption": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.888,
+        "success_rate": 0.64,
+        "unlatched_clean_end_rate": 0.31
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.836,
+        "success_rate": 0.46,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.906,
+        "success_rate": 0.62,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.906,
+        "success_rate": 0.62,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.91,
+        "success_rate": 0.68,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.668,
+        "success_rate": 0.19,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "clean_lag0": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.972,
+        "success_rate": 0.87,
+        "unlatched_clean_end_rate": 1.0
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.972,
+        "success_rate": 0.87,
+        "unlatched_clean_end_rate": 1.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.972,
+        "success_rate": 0.87,
+        "unlatched_clean_end_rate": 1.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.972,
+        "success_rate": 0.87,
+        "unlatched_clean_end_rate": 1.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.972,
+        "success_rate": 0.87,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.972,
+        "success_rate": 0.87,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "correlated_spatial_patch": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.91,
+        "success_rate": 0.68,
+        "unlatched_clean_end_rate": 0.68
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.916,
+        "success_rate": 0.66,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.926,
+        "success_rate": 0.71,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.926,
+        "success_rate": 0.71,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.944,
+        "success_rate": 0.78,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.688,
+        "success_rate": 0.27,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "delay_lag1": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.87,
+        "success_rate": 0.57,
+        "unlatched_clean_end_rate": 0.06
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.658,
+        "success_rate": 0.19,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.596,
+        "success_rate": 0.08,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.912,
+        "success_rate": 0.69,
+        "unlatched_clean_end_rate": 1.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.906,
+        "success_rate": 0.69,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.642,
+        "success_rate": 0.28,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "delay_lag2": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.666,
+        "success_rate": 0.19,
+        "unlatched_clean_end_rate": 0.05
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.542,
+        "success_rate": 0.08,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.468,
+        "success_rate": 0.03,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.612,
+        "success_rate": 0.11,
+        "unlatched_clean_end_rate": 1.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.646,
+        "success_rate": 0.15,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.482,
+        "success_rate": 0.07,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "frame_dropout_25pct": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.942,
+        "success_rate": 0.74,
+        "unlatched_clean_end_rate": 0.69
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.948,
+        "success_rate": 0.77,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.872,
+        "success_rate": 0.62,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.896,
+        "success_rate": 0.68,
+        "unlatched_clean_end_rate": 0.98
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.946,
+        "success_rate": 0.76,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.902,
+        "success_rate": 0.66,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "iid_bit_flip_10pct": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.844,
+        "success_rate": 0.49,
+        "unlatched_clean_end_rate": 0.01
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.782,
+        "success_rate": 0.43,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.858,
+        "success_rate": 0.5,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.858,
+        "success_rate": 0.5,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.83,
+        "success_rate": 0.48,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.442,
+        "success_rate": 0.03,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "iid_bit_flip_5pct": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.902,
+        "success_rate": 0.7,
+        "unlatched_clean_end_rate": 0.07
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.91,
+        "success_rate": 0.63,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.924,
+        "success_rate": 0.73,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.924,
+        "success_rate": 0.73,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.902,
+        "success_rate": 0.64,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.582,
+        "success_rate": 0.13,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "moving_obstacles_2": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.902,
+        "success_rate": 0.62,
+        "unlatched_clean_end_rate": 0.06
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.922,
+        "success_rate": 0.69,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.888,
+        "success_rate": 0.6,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.888,
+        "success_rate": 0.6,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.908,
+        "success_rate": 0.68,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.724,
+        "success_rate": 0.27,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "simultaneous_noise_dropout_lag1": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.622,
+        "success_rate": 0.09,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.572,
+        "success_rate": 0.09,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.546,
+        "success_rate": 0.03,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.548,
+        "success_rate": 0.07,
+        "unlatched_clean_end_rate": 0.03
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.81,
+        "success_rate": 0.48,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.49,
+        "success_rate": 0.02,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "transient_burst_recovery": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.902,
+        "success_rate": 0.67,
+        "unlatched_clean_end_rate": 0.86
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.86,
+        "success_rate": 0.57,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.894,
+        "success_rate": 0.65,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.894,
+        "success_rate": 0.65,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.918,
+        "success_rate": 0.72,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.914,
+        "success_rate": 0.69,
+        "unlatched_clean_end_rate": 0.0
+      }
+    },
+    "variable_latency_0_to_2": {
+      "AION_SENTINEL_v3": {
+        "collection_rate": 0.86,
+        "success_rate": 0.54,
+        "unlatched_clean_end_rate": 0.33
+      },
+      "ASCENT_Toroidal_c548": {
+        "collection_rate": 0.716,
+        "success_rate": 0.28,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v1": {
+        "collection_rate": 0.684,
+        "success_rate": 0.18,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "EgoConsensus_v2_Argon": {
+        "collection_rate": 0.504,
+        "success_rate": 0.12,
+        "unlatched_clean_end_rate": 0.89
+      },
+      "ParticleFilter_K16": {
+        "collection_rate": 0.72,
+        "success_rate": 0.24,
+        "unlatched_clean_end_rate": 0.0
+      },
+      "Raw_Unfiltered": {
+        "collection_rate": 0.798,
+        "success_rate": 0.37,
+        "unlatched_clean_end_rate": 0.0
+      }
+    }
+  },
+  "separate_runtime_memory_accounting_bytes": {
+    "AION_SENTINEL_v3": {
+      "map_bytes": 21504,
+      "metadata_bytes": 392,
+      "state_bytes": 112,
+      "working_bytes": 320
+    },
+    "ASCENT_Toroidal_c548": {
+      "map_bytes": 512,
+      "metadata_bytes": 0,
+      "state_bytes": 36,
+      "working_bytes": 200
+    },
+    "EgoConsensus_v1": {
+      "map_bytes": 69632,
+      "metadata_bytes": 32,
+      "state_bytes": 9,
+      "working_bytes": 220
+    },
+    "EgoConsensus_v2_Argon": {
+      "map_bytes": 278528,
+      "metadata_bytes": 40,
+      "state_bytes": 10,
+      "working_bytes": 240
+    },
+    "ParticleFilter_K16": {
+      "map_bytes": 17408,
+      "metadata_bytes": 32,
+      "state_bytes": 448,
+      "working_bytes": 256
+    },
+    "Raw_Unfiltered": {
+      "map_bytes": 0,
+      "metadata_bytes": 0,
+      "state_bytes": 0,
+      "working_bytes": 0
+    }
+  },
+  "title": "AION-SENTINEL Multi-Hypothesis Temporal Perception vs EgoConsensus v1/v2/c548/ParticleFilter"
+}

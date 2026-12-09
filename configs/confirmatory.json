@@ -1,0 +1,13 @@
+{
+  "profile": "confirmatory",
+  "version": "1.0.0",
+  "seeds": [7, 19, 31, 43, 59, 71, 83, 97, 109, 127],
+  "train_episodes": 400,
+  "val_episodes": 256,
+  "locked_final_episodes": 4096,
+  "epochs": 14,
+  "axon_seq_len": 128,
+  "axon_steps": 180,
+  "null_graphs": 100,
+  "resource_lambdas": {"time": 0.03, "memory": 0.015, "energy": 0.015, "risk": 0.12}
+}

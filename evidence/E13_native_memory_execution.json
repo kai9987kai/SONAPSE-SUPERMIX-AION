@@ -1,0 +1,349 @@
+{
+  "S8_prompk01_specialist_paging": {
+    "active_resident_ram_bytes_lru2": 147456,
+    "cache_hits": 2,
+    "cold_first_touch_sha256_load_us": 996.0,
+    "evictions": 4,
+    "total_disk_package_bytes": 61888,
+    "warm_lru_hit_us": 421.1
+  },
+  "c99_executable_bytes": 164703,
+  "classification": "Internally measured",
+  "experiment_id": "E13",
+  "models_audited": {
+    "PIC2_v2_Core28_INT3": {
+      "S5_python_numpy_reference": {
+        "dequantised_fp32_weight_ram_bytes": 29024,
+        "p50_us": 98.8,
+        "p95_us": 104.7,
+        "p99_us": 138.834
+      },
+      "S6_webassembly_packed": {
+        "action_matches": 150,
+        "init_us": 1542.8,
+        "max_logit_err": 2.86e-06,
+        "p50_us": 72,
+        "p95_us": 118.1,
+        "p99_us": 307.4,
+        "state_plus_scratch_bytes": 784,
+        "steps": 150,
+        "strategy": "S6_WASM_PACKED_ZEROCOPY",
+        "wasm_binary_bytes": 19670,
+        "wasm_linear_memory_bytes": 4849664,
+        "weight_heap_bytes": 0
+      },
+      "c99_strategies_S1_S2_S3_S4_S7": {
+        "process_peak_rss_bytes": 11268096,
+        "steps": 150,
+        "strategies": {
+          "S1_FP32": {
+            "action_matches": 150,
+            "file_bytes": 3405,
+            "is_os_mapped": 0,
+            "load_us": 716.7,
+            "max_logit_err": 5.72e-06,
+            "p50_us": 9.4,
+            "p95_us": 9.9,
+            "p99_us": 17.5,
+            "resident_weight_heap_bytes": 29024,
+            "s7_8agent_shared_ram_bytes": 35296,
+            "state_plus_scratch_bytes": 784
+          },
+          "S2_PACKED_CACHED_BIAS": {
+            "action_matches": 150,
+            "file_bytes": 3405,
+            "is_os_mapped": 0,
+            "load_us": 195.4,
+            "max_logit_err": 2.86e-06,
+            "p50_us": 76.8,
+            "p95_us": 80.1,
+            "p99_us": 116.4,
+            "resident_weight_heap_bytes": 4033,
+            "s7_8agent_shared_ram_bytes": 10305,
+            "state_plus_scratch_bytes": 784
+          },
+          "S3_PACKED_STREAM_BIAS": {
+            "action_matches": 150,
+            "file_bytes": 3405,
+            "is_os_mapped": 0,
+            "load_us": 389.8,
+            "max_logit_err": 2.86e-06,
+            "p50_us": 77.0,
+            "p95_us": 80.2,
+            "p99_us": 104.0,
+            "resident_weight_heap_bytes": 3689,
+            "s7_8agent_shared_ram_bytes": 9961,
+            "state_plus_scratch_bytes": 784
+          },
+          "S4_ZERO_COPY_MMAP": {
+            "action_matches": 150,
+            "file_bytes": 3405,
+            "is_os_mapped": 1,
+            "load_us": 299.1,
+            "max_logit_err": 2.86e-06,
+            "p50_us": 78.3,
+            "p95_us": 81.5,
+            "p99_us": 94.2,
+            "resident_weight_heap_bytes": 0,
+            "s7_8agent_shared_ram_bytes": 6272,
+            "state_plus_scratch_bytes": 784
+          }
+        }
+      },
+      "model_bytes": 3405,
+      "model_sha256": "0b21a4832851f8a68806716bd8f024fd50288e705c5ab3ec045e50fb2af363e9",
+      "trace_steps": 150
+    },
+    "PICO_v1_ASCENT_Core28": {
+      "S5_python_numpy_reference": {
+        "dequantised_fp32_weight_ram_bytes": 29024,
+        "p50_us": 99.4,
+        "p95_us": 104.43,
+        "p99_us": 174.222
+      },
+      "S6_webassembly_packed": {
+        "action_matches": 150,
+        "init_us": 1888.6,
+        "max_logit_err": 5.01e-06,
+        "p50_us": 63.6,
+        "p95_us": 70.1,
+        "p99_us": 147.1,
+        "state_plus_scratch_bytes": 784,
+        "steps": 150,
+        "strategy": "S6_WASM_PACKED_ZEROCOPY",
+        "wasm_binary_bytes": 19670,
+        "wasm_linear_memory_bytes": 4849664,
+        "weight_heap_bytes": 0
+      },
+      "c99_strategies_S1_S2_S3_S4_S7": {
+        "process_peak_rss_bytes": 11243520,
+        "steps": 150,
+        "strategies": {
+          "S1_FP32": {
+            "action_matches": 150,
+            "file_bytes": 4888,
+            "is_os_mapped": 0,
+            "load_us": 738.9,
+            "max_logit_err": 6.2e-06,
+            "p50_us": 9.3,
+            "p95_us": 9.8,
+            "p99_us": 15.8,
+            "resident_weight_heap_bytes": 29024,
+            "s7_8agent_shared_ram_bytes": 35296,
+            "state_plus_scratch_bytes": 784
+          },
+          "S2_PACKED_CACHED_BIAS": {
+            "action_matches": 150,
+            "file_bytes": 4888,
+            "is_os_mapped": 0,
+            "load_us": 226.2,
+            "max_logit_err": 5.01e-06,
+            "p50_us": 30.2,
+            "p95_us": 30.8,
+            "p99_us": 56.7,
+            "resident_weight_heap_bytes": 4918,
+            "s7_8agent_shared_ram_bytes": 11190,
+            "state_plus_scratch_bytes": 784
+          },
+          "S3_PACKED_STREAM_BIAS": {
+            "action_matches": 150,
+            "file_bytes": 4888,
+            "is_os_mapped": 0,
+            "load_us": 392.1,
+            "max_logit_err": 5.01e-06,
+            "p50_us": 30.9,
+            "p95_us": 31.4,
+            "p99_us": 34.7,
+            "resident_weight_heap_bytes": 4574,
+            "s7_8agent_shared_ram_bytes": 10846,
+            "state_plus_scratch_bytes": 784
+          },
+          "S4_ZERO_COPY_MMAP": {
+            "action_matches": 150,
+            "file_bytes": 4888,
+            "is_os_mapped": 1,
+            "load_us": 413.5,
+            "max_logit_err": 5.01e-06,
+            "p50_us": 31.9,
+            "p95_us": 32.3,
+            "p99_us": 35.4,
+            "resident_weight_heap_bytes": 0,
+            "s7_8agent_shared_ram_bytes": 6272,
+            "state_plus_scratch_bytes": 784
+          }
+        }
+      },
+      "model_bytes": 4888,
+      "model_sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+      "trace_steps": 150
+    },
+    "PICO_v1_Connectome_Mixed": {
+      "S5_python_numpy_reference": {
+        "dequantised_fp32_weight_ram_bytes": 5616,
+        "p50_us": 170.05,
+        "p95_us": 347.805,
+        "p99_us": 496.041
+      },
+      "S6_webassembly_packed": {
+        "action_matches": 150,
+        "init_us": 1794.7,
+        "max_logit_err": 3.6e-07,
+        "p50_us": 18.8,
+        "p95_us": 24.5,
+        "p99_us": 94.8,
+        "state_plus_scratch_bytes": 560,
+        "steps": 150,
+        "strategy": "S6_WASM_PACKED_ZEROCOPY",
+        "wasm_binary_bytes": 19670,
+        "wasm_linear_memory_bytes": 4849664,
+        "weight_heap_bytes": 0
+      },
+      "c99_strategies_S1_S2_S3_S4_S7": {
+        "process_peak_rss_bytes": 11280384,
+        "steps": 150,
+        "strategies": {
+          "S1_FP32": {
+            "action_matches": 150,
+            "file_bytes": 2564,
+            "is_os_mapped": 0,
+            "load_us": 885.8,
+            "max_logit_err": 3.6e-07,
+            "p50_us": 3.6,
+            "p95_us": 3.8,
+            "p99_us": 5.2,
+            "resident_weight_heap_bytes": 5616,
+            "s7_8agent_shared_ram_bytes": 10096,
+            "state_plus_scratch_bytes": 560
+          },
+          "S2_PACKED_CACHED_BIAS": {
+            "action_matches": 150,
+            "file_bytes": 2564,
+            "is_os_mapped": 0,
+            "load_us": 189.1,
+            "max_logit_err": 3.6e-07,
+            "p50_us": 8.1,
+            "p95_us": 8.3,
+            "p99_us": 8.5,
+            "resident_weight_heap_bytes": 1661,
+            "s7_8agent_shared_ram_bytes": 6141,
+            "state_plus_scratch_bytes": 560
+          },
+          "S3_PACKED_STREAM_BIAS": {
+            "action_matches": 150,
+            "file_bytes": 2564,
+            "is_os_mapped": 0,
+            "load_us": 162.0,
+            "max_logit_err": 3.6e-07,
+            "p50_us": 8.1,
+            "p95_us": 8.3,
+            "p99_us": 8.4,
+            "resident_weight_heap_bytes": 1661,
+            "s7_8agent_shared_ram_bytes": 6141,
+            "state_plus_scratch_bytes": 560
+          },
+          "S4_ZERO_COPY_MMAP": {
+            "action_matches": 150,
+            "file_bytes": 2564,
+            "is_os_mapped": 1,
+            "load_us": 219.0,
+            "max_logit_err": 3.6e-07,
+            "p50_us": 6.5,
+            "p95_us": 9.2,
+            "p99_us": 9.4,
+            "resident_weight_heap_bytes": 0,
+            "s7_8agent_shared_ram_bytes": 4480,
+            "state_plus_scratch_bytes": 560
+          }
+        }
+      },
+      "model_bytes": 2564,
+      "model_sha256": "6a422679f9ff9dba12ed80eb5308228eb7c56d9f898149c0ebb377e104fe4511",
+      "trace_steps": 150
+    },
+    "PICO_v1_Teacher_241k": {
+      "S5_python_numpy_reference": {
+        "dequantised_fp32_weight_ram_bytes": 965648,
+        "p50_us": 181.5,
+        "p95_us": 196.48,
+        "p99_us": 288.924
+      },
+      "S6_webassembly_packed": {
+        "action_matches": 150,
+        "init_us": 5754.5,
+        "max_logit_err": 7.63e-06,
+        "p50_us": 459.5,
+        "p95_us": 529.8,
+        "p99_us": 2029.1,
+        "state_plus_scratch_bytes": 7168,
+        "steps": 150,
+        "strategy": "S6_WASM_PACKED_ZEROCOPY",
+        "wasm_binary_bytes": 19670,
+        "wasm_linear_memory_bytes": 4849664,
+        "weight_heap_bytes": 0
+      },
+      "c99_strategies_S1_S2_S3_S4_S7": {
+        "process_peak_rss_bytes": 12259328,
+        "steps": 150,
+        "strategies": {
+          "S1_FP32": {
+            "action_matches": 150,
+            "file_bytes": 129896,
+            "is_os_mapped": 0,
+            "load_us": 7619.9,
+            "max_logit_err": 1.144e-05,
+            "p50_us": 355.0,
+            "p95_us": 401.8,
+            "p99_us": 685.0,
+            "resident_weight_heap_bytes": 965648,
+            "s7_8agent_shared_ram_bytes": 1022992,
+            "state_plus_scratch_bytes": 7168
+          },
+          "S2_PACKED_CACHED_BIAS": {
+            "action_matches": 150,
+            "file_bytes": 129896,
+            "is_os_mapped": 0,
+            "load_us": 2060.0,
+            "max_logit_err": 7.63e-06,
+            "p50_us": 446.5,
+            "p95_us": 481.3,
+            "p99_us": 504.3,
+            "resident_weight_heap_bytes": 132256,
+            "s7_8agent_shared_ram_bytes": 189600,
+            "state_plus_scratch_bytes": 7168
+          },
+          "S3_PACKED_STREAM_BIAS": {
+            "action_matches": 150,
+            "file_bytes": 129896,
+            "is_os_mapped": 0,
+            "load_us": 1621.3,
+            "max_logit_err": 7.63e-06,
+            "p50_us": 441.4,
+            "p95_us": 447.1,
+            "p99_us": 531.7,
+            "resident_weight_heap_bytes": 132256,
+            "s7_8agent_shared_ram_bytes": 189600,
+            "state_plus_scratch_bytes": 7168
+          },
+          "S4_ZERO_COPY_MMAP": {
+            "action_matches": 150,
+            "file_bytes": 129896,
+            "is_os_mapped": 1,
+            "load_us": 2212.1,
+            "max_logit_err": 7.63e-06,
+            "p50_us": 445.7,
+            "p95_us": 456.0,
+            "p99_us": 588.4,
+            "resident_weight_heap_bytes": 0,
+            "s7_8agent_shared_ram_bytes": 57344,
+            "state_plus_scratch_bytes": 7168
+          }
+        }
+      },
+      "model_bytes": 129896,
+      "model_sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+      "trace_steps": 150
+    }
+  },
+  "title": "Native C99, Windows CreateFileMappingW Zero-Copy S4, WebAssembly S6 & PROMPK01 S8 Execution Audit",
+  "wasm_binary_bytes": 19670
+}

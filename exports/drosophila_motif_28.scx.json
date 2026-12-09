@@ -1,0 +1,317 @@
+{
+  "edges": [
+    {
+      "dst": 2,
+      "src": 0,
+      "weight": 0.85
+    },
+    {
+      "dst": 3,
+      "src": 1,
+      "weight": 0.85
+    },
+    {
+      "dst": 4,
+      "src": 0,
+      "weight": 1.35
+    },
+    {
+      "dst": 4,
+      "src": 3,
+      "weight": -0.65
+    },
+    {
+      "dst": 5,
+      "src": 1,
+      "weight": 1.35
+    },
+    {
+      "dst": 5,
+      "src": 2,
+      "weight": -0.65
+    },
+    {
+      "dst": 6,
+      "src": 4,
+      "weight": 1.2
+    },
+    {
+      "dst": 7,
+      "src": 5,
+      "weight": 1.2
+    },
+    {
+      "dst": 8,
+      "src": 11,
+      "weight": 1.15
+    },
+    {
+      "dst": 9,
+      "src": 11,
+      "weight": 1.15
+    },
+    {
+      "dst": 14,
+      "src": 12,
+      "weight": 1.35
+    },
+    {
+      "dst": 14,
+      "src": 13,
+      "weight": 1.35
+    },
+    {
+      "dst": 17,
+      "src": 15,
+      "weight": 1.1
+    },
+    {
+      "dst": 17,
+      "src": 16,
+      "weight": 1.1
+    },
+    {
+      "dst": 18,
+      "src": 6,
+      "weight": 1.3
+    },
+    {
+      "dst": 18,
+      "src": 13,
+      "weight": 1.25
+    },
+    {
+      "dst": 19,
+      "src": 7,
+      "weight": 1.3
+    },
+    {
+      "dst": 19,
+      "src": 12,
+      "weight": 1.25
+    },
+    {
+      "dst": 20,
+      "src": 11,
+      "weight": 1.45
+    },
+    {
+      "dst": 20,
+      "src": 14,
+      "weight": 1.3
+    },
+    {
+      "dst": 21,
+      "src": 6,
+      "weight": 0.75
+    },
+    {
+      "dst": 21,
+      "src": 7,
+      "weight": 0.75
+    },
+    {
+      "dst": 21,
+      "src": 10,
+      "weight": 0.9
+    },
+    {
+      "dst": 21,
+      "src": 17,
+      "weight": -0.95
+    },
+    {
+      "dst": 21,
+      "src": 20,
+      "weight": -1.3
+    },
+    {
+      "dst": 22,
+      "src": 20,
+      "weight": 0.65
+    },
+    {
+      "dst": 22,
+      "src": 21,
+      "weight": 0.95
+    },
+    {
+      "dst": 22,
+      "src": 23,
+      "weight": -0.55
+    },
+    {
+      "dst": 22,
+      "src": 24,
+      "weight": -0.55
+    },
+    {
+      "dst": 22,
+      "src": 27,
+      "weight": -0.55
+    },
+    {
+      "dst": 23,
+      "src": 20,
+      "weight": 0.65
+    },
+    {
+      "dst": 23,
+      "src": 21,
+      "weight": 0.95
+    },
+    {
+      "dst": 23,
+      "src": 22,
+      "weight": -0.55
+    },
+    {
+      "dst": 23,
+      "src": 25,
+      "weight": -0.55
+    },
+    {
+      "dst": 23,
+      "src": 26,
+      "weight": -0.55
+    },
+    {
+      "dst": 24,
+      "src": 20,
+      "weight": 0.65
+    },
+    {
+      "dst": 24,
+      "src": 21,
+      "weight": 0.95
+    },
+    {
+      "dst": 24,
+      "src": 22,
+      "weight": -0.55
+    },
+    {
+      "dst": 24,
+      "src": 25,
+      "weight": -0.55
+    },
+    {
+      "dst": 24,
+      "src": 26,
+      "weight": -0.55
+    },
+    {
+      "dst": 25,
+      "src": 20,
+      "weight": 0.65
+    },
+    {
+      "dst": 25,
+      "src": 21,
+      "weight": 0.95
+    },
+    {
+      "dst": 25,
+      "src": 23,
+      "weight": -0.55
+    },
+    {
+      "dst": 25,
+      "src": 24,
+      "weight": -0.55
+    },
+    {
+      "dst": 25,
+      "src": 27,
+      "weight": -0.55
+    },
+    {
+      "dst": 26,
+      "src": 20,
+      "weight": 0.65
+    },
+    {
+      "dst": 26,
+      "src": 21,
+      "weight": 0.95
+    },
+    {
+      "dst": 26,
+      "src": 23,
+      "weight": -0.55
+    },
+    {
+      "dst": 26,
+      "src": 24,
+      "weight": -0.55
+    },
+    {
+      "dst": 26,
+      "src": 27,
+      "weight": -0.55
+    },
+    {
+      "dst": 27,
+      "src": 20,
+      "weight": 0.65
+    },
+    {
+      "dst": 27,
+      "src": 21,
+      "weight": 0.95
+    },
+    {
+      "dst": 27,
+      "src": 22,
+      "weight": -0.55
+    },
+    {
+      "dst": 27,
+      "src": 25,
+      "weight": -0.55
+    },
+    {
+      "dst": 27,
+      "src": 26,
+      "weight": -0.55
+    }
+  ],
+  "metadata": {
+    "educational_motif_only": true,
+    "not_full_flywire_em": true
+  },
+  "neuron_kind": "alif",
+  "num_neurons": 28,
+  "num_synapses": 55,
+  "populations": [
+    "ORN_L",
+    "ORN_R",
+    "LN_L",
+    "LN_R",
+    "PN_L",
+    "PN_R",
+    "MB_App_L",
+    "MB_App_R",
+    "LH_Av_L",
+    "LH_Av_R",
+    "GRN_Sweet",
+    "GRN_Bitter",
+    "LC4_L",
+    "LC4_R",
+    "GF_Escape",
+    "JO_L",
+    "JO_R",
+    "aDN_Groom",
+    "DNa01_L",
+    "DNa02_R",
+    "MDN_Back",
+    "Fwd_Drive",
+    "CPG_L1",
+    "CPG_R1",
+    "CPG_L2",
+    "CPG_R2",
+    "CPG_L3",
+    "CPG_R3"
+  ],
+  "schema": "sonapse.scx.v1"
+}

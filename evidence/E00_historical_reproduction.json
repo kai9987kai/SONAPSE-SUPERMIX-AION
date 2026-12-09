@@ -1,0 +1,205 @@
+{
+  "ascent_core28_matrix_vs_row_int4": {
+    "delta_pp": -23.0,
+    "file_bytes": 4888,
+    "matrix_scaled_int4_clean": {
+      "collection_rate": 0.724,
+      "episodes": 100,
+      "success_rate": 0.41,
+      "wins": 41
+    },
+    "row_scaled_int4_clean": {
+      "collection_rate": 0.882,
+      "episodes": 100,
+      "success_rate": 0.64,
+      "wins": 64
+    },
+    "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453"
+  },
+  "classification": "Independently reproduced",
+  "experiment_id": "E00",
+  "filter_runtime_memory_bytes": {
+    "aion_sentinel_v3_32x32": {
+      "map_bytes": 21504,
+      "metadata_bytes": 392,
+      "state_bytes": 112,
+      "working_bytes": 320
+    },
+    "ascent_c548_16x16": {
+      "map_bytes": 512,
+      "metadata_bytes": 0,
+      "state_bytes": 36,
+      "working_bytes": 200
+    },
+    "ego_v1_64x64": {
+      "map_bytes": 69632,
+      "metadata_bytes": 32,
+      "state_bytes": 9,
+      "working_bytes": 220
+    },
+    "ego_v2_128x128": {
+      "map_bytes": 278528,
+      "metadata_bytes": 40,
+      "state_bytes": 10,
+      "working_bytes": 240
+    }
+  },
+  "pico1_benchmarks": {
+    "clean_ego_v1": {
+      "collection_rate": 0.954,
+      "episodes": 200,
+      "success_rate": 0.83,
+      "wins": 166
+    },
+    "clean_raw": {
+      "collection_rate": 0.954,
+      "episodes": 200,
+      "success_rate": 0.83,
+      "wins": 166
+    },
+    "clean_sentinel_v3": {
+      "collection_rate": 0.954,
+      "episodes": 200,
+      "success_rate": 0.83,
+      "wins": 166
+    },
+    "delay_1step_raw": {
+      "collection_rate": 0.642,
+      "episodes": 100,
+      "success_rate": 0.28,
+      "wins": 28
+    },
+    "delay_1step_sentinel_v3": {
+      "collection_rate": 0.87,
+      "episodes": 100,
+      "success_rate": 0.57,
+      "wins": 57
+    },
+    "delay_1step_v1_nr_prom_001": {
+      "collection_rate": 0.596,
+      "episodes": 100,
+      "success_rate": 0.08,
+      "wins": 8
+    },
+    "delay_1step_v2": {
+      "collection_rate": 0.912,
+      "episodes": 100,
+      "success_rate": 0.69,
+      "wins": 69
+    },
+    "delay_2step_sentinel_v3": {
+      "collection_rate": 0.666,
+      "episodes": 100,
+      "success_rate": 0.19,
+      "wins": 19
+    },
+    "delay_2step_v2": {
+      "collection_rate": 0.612,
+      "episodes": 100,
+      "success_rate": 0.11,
+      "wins": 11
+    },
+    "dropout_20pct_raw": {
+      "collection_rate": 0.814,
+      "episodes": 100,
+      "success_rate": 0.44,
+      "wins": 44
+    },
+    "dropout_20pct_sentinel_v3": {
+      "collection_rate": 0.94,
+      "episodes": 100,
+      "success_rate": 0.75,
+      "wins": 75
+    },
+    "dropout_20pct_v1": {
+      "collection_rate": 0.894,
+      "episodes": 100,
+      "success_rate": 0.62,
+      "wins": 62
+    },
+    "dropout_20pct_v2": {
+      "collection_rate": 0.902,
+      "episodes": 100,
+      "success_rate": 0.67,
+      "wins": 67
+    },
+    "official_5pct_noise_raw": {
+      "collection_rate": 0.581,
+      "episodes": 200,
+      "success_rate": 0.085,
+      "wins": 17
+    },
+    "official_5pct_noise_v2": {
+      "collection_rate": 0.938,
+      "episodes": 200,
+      "success_rate": 0.735,
+      "wins": 147
+    },
+    "paired_5pct_noise_c548": {
+      "collection_rate": 0.908,
+      "episodes": 200,
+      "success_rate": 0.64,
+      "wins": 128
+    },
+    "paired_5pct_noise_raw": {
+      "collection_rate": 0.567,
+      "episodes": 200,
+      "success_rate": 0.1,
+      "wins": 20
+    },
+    "paired_5pct_noise_sentinel_v3": {
+      "collection_rate": 0.902,
+      "episodes": 200,
+      "success_rate": 0.68,
+      "wins": 136
+    },
+    "paired_5pct_noise_v1": {
+      "collection_rate": 0.913,
+      "episodes": 200,
+      "success_rate": 0.69,
+      "wins": 138
+    },
+    "paired_5pct_noise_v2": {
+      "collection_rate": 0.913,
+      "episodes": 200,
+      "success_rate": 0.69,
+      "wins": 138
+    }
+  },
+  "pico1_teacher_audit": {
+    "external_misreported_parameters": 219092,
+    "file_bytes": 129896,
+    "parameter_discrepancy_verified": true,
+    "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+    "verified_tensor_parameters": 241412
+  },
+  "quick_mode": false,
+  "rebuilt_genuine_four_model_benchmark": {
+    "balanced_ternary_ste": {
+      "measured_zero_weight_sparsity": 0.3082,
+      "median_batch400_ms": 0.4721,
+      "params": 1474,
+      "test_accuracy": 1.0,
+      "test_loss": 0.0003
+    },
+    "fp32_two_spiral_mlp": {
+      "median_batch400_ms": 0.2271,
+      "params": 1474,
+      "test_accuracy": 1.0,
+      "test_loss": 0.0001
+    },
+    "rectified_euler_flow4": {
+      "median_batch400_ms": 0.5998,
+      "params": 1538,
+      "test_accuracy": 1.0,
+      "test_loss": 0.0
+    },
+    "row_int4_recurrent_gru": {
+      "median_batch400_ms": 0.7894,
+      "params": 2642,
+      "test_accuracy": 1.0,
+      "test_loss": 0.0003
+    }
+  },
+  "title": "Historical Reproduction & Critical Evidence Corrections"
+}

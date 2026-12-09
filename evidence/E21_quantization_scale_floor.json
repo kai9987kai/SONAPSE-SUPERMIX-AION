@@ -1,0 +1,62 @@
+{
+  "classification": "Internally measured",
+  "experiment_id": "E21",
+  "rebuild_runtime_warnings_treated_as_errors": true,
+  "same_input_regression_checks": {
+    "AION-NANO": {
+      "action_matches": 64,
+      "cases": 64,
+      "max_abs_logit_difference": 0.0
+    },
+    "AION-SEED": {
+      "action_matches": 64,
+      "cases": 64,
+      "max_abs_logit_difference": 0.0
+    }
+  },
+  "seed": 21001,
+  "tier_artifacts": {
+    "AION-ATLAS": {
+      "artifact": "exports/family_scale_floor/AION-ATLAS.prompk",
+      "bytes": 2042112,
+      "ceiling_bytes": 33554432,
+      "pre_fix_sha256": "f51769ef47bc94b92a5fec6a3a8f48e3eafdeef6535827156e29a5e137bcf3d3",
+      "sha256": "f51769ef47bc94b92a5fec6a3a8f48e3eafdeef6535827156e29a5e137bcf3d3"
+    },
+    "AION-CORE": {
+      "artifact": "exports/family_scale_floor/AION-CORE.prompk",
+      "bytes": 224256,
+      "ceiling_bytes": 1048576,
+      "pre_fix_sha256": "ac537ba3082959cd37e9a282046f5a262fdf3f2d93b98fae0bd64bba77d07b27",
+      "sha256": "47140cc79a36707dbe7fbd6e85398732cce779ab62d2299a31b8bdec589feb32"
+    },
+    "AION-MICRO": {
+      "artifact": "exports/family_scale_floor/AION-MICRO.prompk",
+      "bytes": 19712,
+      "ceiling_bytes": 102400,
+      "pre_fix_sha256": "5b3adc80fd82bc80a23a59abb3250569fc9c224c24737715076980d57d33c490",
+      "sha256": "5b3adc80fd82bc80a23a59abb3250569fc9c224c24737715076980d57d33c490"
+    },
+    "AION-NANO": {
+      "artifact": "exports/family_scale_floor/AION-NANO.pico",
+      "bytes": 4918,
+      "ceiling_bytes": 5120,
+      "pre_fix_sha256": "b10bd8a89a94d07456244f1acea788bb8249721b20c14a0e5779c7c3961d0f83",
+      "sha256": "b10bd8a89a94d07456244f1acea788bb8249721b20c14a0e5779c7c3961d0f83"
+    },
+    "AION-PRIME": {
+      "artifact": "exports/family_scale_floor/AION-PRIME.prompk",
+      "bytes": 719552,
+      "ceiling_bytes": 5242880,
+      "pre_fix_sha256": "fcf906f48f9631172c5cff100925a8b88fb36db81abf91d2feeb8e73174fafb1",
+      "sha256": "3da048327720bb10b91cdf24219421bfe897dddd5b5b59590331f11a14523d08"
+    },
+    "AION-SEED": {
+      "artifact": "exports/family_scale_floor/AION-SEED.pic2",
+      "bytes": 847,
+      "ceiling_bytes": 1024,
+      "pre_fix_sha256": "1f35227a542baa5f407adc171e58fd0972239232454a04f339aff9c1996f2ef6",
+      "sha256": "1f35227a542baa5f407adc171e58fd0972239232454a04f339aff9c1996f2ef6"
+    }
+  }
+}

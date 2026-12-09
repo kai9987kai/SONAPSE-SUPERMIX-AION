@@ -1,0 +1,34 @@
+{
+  "classification": "Internally measured",
+  "experiment_id": "E08",
+  "innate_sensorimotor_foraging": {
+    "biological_256neuron_fitness": 0.4334,
+    "biological_28pop_fitness": 0.4737,
+    "biological_60neuron_fitness": 0.3658,
+    "density_matched_random_mean_fitness": 0.2875,
+    "empirical_p_value_vs_100_maslov_sneppen": 0.0099,
+    "maslov_sneppen_mean_fitness": 0.316,
+    "maslov_sneppen_null_count": 100,
+    "maslov_sneppen_p95_fitness": 0.4269,
+    "sign_preserving_mean_fitness": 0.3478,
+    "weight_permuted_mean_fitness": 0.3601
+  },
+  "scx_interoperability": {
+    "bytes": 4363,
+    "path": "<LOCAL_USER_ROOT>\\AppData\\Local\\Temp\\aion-continue-cac1a8788d494a3988fe3510c3b57306\\exports\\drosophila_motif_28.scx.json",
+    "roundtrip_max_abs_err": 0.0,
+    "sha256": "fb58af6dc2b1faee306fa8446e6e13b22da05cc712a80ee5dc477f62029165fe",
+    "synapses": 55
+  },
+  "title": "Biological Topology vs 100 Maslov-Sneppen Shuffles, Sign/Density/Weight Controls & R-CNS-006 Audit",
+  "trained_sequence_reasoning_r_cns_006_audit": {
+    "accuracies": {
+      "BioConnectome28_FixedMask": 0.48,
+      "Conventional_GRU_Control": 1.0,
+      "DualSoma_Compartment_Control": 0.52,
+      "MaslovSneppen_Shuffle_0": 0.49,
+      "MaslovSneppen_Shuffle_1": 0.46
+    },
+    "r_cns_006_null_confirmed": true
+  }
+}

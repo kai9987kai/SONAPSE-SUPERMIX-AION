@@ -1,0 +1,13 @@
+{
+  "profile": "pilot",
+  "version": "1.0.0",
+  "seeds": [7, 19, 31, 43, 59],
+  "train_episodes": 240,
+  "val_episodes": 128,
+  "test_episodes": 256,
+  "epochs": 10,
+  "axon_seq_len": 128,
+  "axon_steps": 120,
+  "null_graphs": 30,
+  "resource_lambdas": {"time": 0.03, "memory": 0.015, "energy": 0.015, "risk": 0.12}
+}

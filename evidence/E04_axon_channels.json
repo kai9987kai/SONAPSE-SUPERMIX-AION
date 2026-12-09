@@ -1,0 +1,233 @@
+{
+  "adaptive_rank_and_cache_table": [
+    {
+      "active_cache_touched_bytes": 4096,
+      "active_channels": 1,
+      "active_compute_macs": 47104,
+      "allocated_cache_bytes": 24576,
+      "cache_bits": 32,
+      "classification": "Internally measured",
+      "name": "AXON_rank1_cache32b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.4688,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 1024,
+      "active_channels": 1,
+      "active_compute_macs": 47104,
+      "allocated_cache_bytes": 6144,
+      "cache_bits": 8,
+      "classification": "Internally measured",
+      "name": "AXON_rank1_cache8b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.4688,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 512,
+      "active_channels": 1,
+      "active_compute_macs": 47104,
+      "allocated_cache_bytes": 3072,
+      "cache_bits": 4,
+      "classification": "Internally measured",
+      "name": "AXON_rank1_cache4b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.4563,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 8192,
+      "active_channels": 2,
+      "active_compute_macs": 94208,
+      "allocated_cache_bytes": 24576,
+      "cache_bits": 32,
+      "classification": "Internally measured",
+      "name": "AXON_rank2_cache32b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.4812,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 2048,
+      "active_channels": 2,
+      "active_compute_macs": 94208,
+      "allocated_cache_bytes": 6144,
+      "cache_bits": 8,
+      "classification": "Internally measured",
+      "name": "AXON_rank2_cache8b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.4812,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 1024,
+      "active_channels": 2,
+      "active_compute_macs": 94208,
+      "allocated_cache_bytes": 3072,
+      "cache_bits": 4,
+      "classification": "Internally measured",
+      "name": "AXON_rank2_cache4b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.4812,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 16384,
+      "active_channels": 4,
+      "active_compute_macs": 188416,
+      "allocated_cache_bytes": 24576,
+      "cache_bits": 32,
+      "classification": "Internally measured",
+      "name": "AXON_rank4_cache32b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.7375,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 4096,
+      "active_channels": 4,
+      "active_compute_macs": 188416,
+      "allocated_cache_bytes": 6144,
+      "cache_bits": 8,
+      "classification": "Internally measured",
+      "name": "AXON_rank4_cache8b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.7375,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 2048,
+      "active_channels": 4,
+      "active_compute_macs": 188416,
+      "allocated_cache_bytes": 3072,
+      "cache_bits": 4,
+      "classification": "Internally measured",
+      "name": "AXON_rank4_cache4b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.7375,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 24576,
+      "active_channels": 6,
+      "active_compute_macs": 282624,
+      "allocated_cache_bytes": 24576,
+      "cache_bits": 32,
+      "classification": "Internally measured",
+      "name": "AXON_rank6_cache32b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.825,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 6144,
+      "active_channels": 6,
+      "active_compute_macs": 282624,
+      "allocated_cache_bytes": 6144,
+      "cache_bits": 8,
+      "classification": "Internally measured",
+      "name": "AXON_rank6_cache8b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.825,
+      "total_package_bytes": 261568
+    },
+    {
+      "active_cache_touched_bytes": 3072,
+      "active_channels": 6,
+      "active_compute_macs": 282624,
+      "allocated_cache_bytes": 3072,
+      "cache_bits": 4,
+      "classification": "Internally measured",
+      "name": "AXON_rank6_cache4b",
+      "stored_adapter_bytes": 7552,
+      "stored_all_channels_bytes": 49152,
+      "stored_readout_bytes": 149280,
+      "stored_router_bytes": 55584,
+      "test_accuracy": 0.825,
+      "total_package_bytes": 261568
+    }
+  ],
+  "baseline_comparisons": [
+    {
+      "classification": "Internally measured",
+      "name": "Concat_MLP_Control",
+      "package_bytes": 15904,
+      "test_accuracy": 0.3562
+    },
+    {
+      "classification": "Internally measured",
+      "name": "Dense_AllToAll_CrossAttn",
+      "package_bytes": 25504,
+      "test_accuracy": 0.9875
+    },
+    {
+      "classification": "Internally measured",
+      "name": "Conventional_Recurrent_MoE",
+      "package_bytes": 51504,
+      "test_accuracy": 0.6
+    }
+  ],
+  "classification": "Internally measured",
+  "communication_plasticity": {
+    "frozen": {
+      "bounded_stable": true,
+      "final_frobenius_norm": 2.5,
+      "final_shifted_accuracy": 0.2313,
+      "max_frobenius_norm": 2.5
+    },
+    "hebbian": {
+      "bounded_stable": true,
+      "final_frobenius_norm": 2.5,
+      "final_shifted_accuracy": 0.1937,
+      "max_frobenius_norm": 2.5
+    },
+    "oja": {
+      "bounded_stable": true,
+      "final_frobenius_norm": 2.5,
+      "final_shifted_accuracy": 0.1937,
+      "max_frobenius_norm": 2.5
+    },
+    "reward_hebbian": {
+      "bounded_stable": true,
+      "final_frobenius_norm": 1.92767,
+      "final_shifted_accuracy": 0.2375,
+      "max_frobenius_norm": 2.5
+    }
+  },
+  "experiment_id": "E04",
+  "title": "Adaptive AXON Cross-Specialist Communication, Dynamic Rank, Cache Quantisation & Plasticity"
+}

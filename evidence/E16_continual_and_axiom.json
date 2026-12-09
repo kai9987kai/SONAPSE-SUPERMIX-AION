@@ -1,0 +1,88 @@
+{
+  "axiom_neuro_symbolic_hybrid": {
+    "sensor_shifted_test": {
+      "aion_metacontrolled_hybrid_acc": 1.0,
+      "decoder_plus_compiled_neural_graph_acc": 0.6333,
+      "decoder_plus_software_interpreter_acc": 0.6333,
+      "episodes": 60,
+      "known_codebook_control_acc": 1.0,
+      "longer_than_train_3to5hop_aion_acc": 1.0,
+      "longer_than_train_3to5hop_e2e_acc": 0.5957,
+      "median_aion_metacontrolled_us": 275.1,
+      "median_compiled_neural_graph_us": 640.9,
+      "median_software_interpreter_us": 165.05,
+      "pure_e2e_gru_acc": 0.5333,
+      "software_speedup_over_compiled_graph_x": 3.88
+    },
+    "unshifted_test": {
+      "aion_metacontrolled_hybrid_acc": 0.9,
+      "decoder_plus_compiled_neural_graph_acc": 1.0,
+      "decoder_plus_software_interpreter_acc": 1.0,
+      "episodes": 60,
+      "known_codebook_control_acc": 1.0,
+      "longer_than_train_3to5hop_aion_acc": 0.9787,
+      "longer_than_train_3to5hop_e2e_acc": 0.6596,
+      "median_aion_metacontrolled_us": 148.65,
+      "median_compiled_neural_graph_us": 771.85,
+      "median_software_interpreter_us": 221.85,
+      "pure_e2e_gru_acc": 0.5833,
+      "software_speedup_over_compiled_graph_x": 3.48
+    }
+  },
+  "classification": "Internally measured",
+  "experiment_id": "E16",
+  "results": {
+    "ewc_diagonal_fisher": {
+      "final_mean_accuracy": 0.45,
+      "old_task_mean_forgetting": 0.3167,
+      "per_task_final_accuracy": [
+        0.46,
+        0.33,
+        0.47,
+        0.54
+      ]
+    },
+    "failure_guided_replay": {
+      "final_mean_accuracy": 0.37,
+      "old_task_mean_forgetting": 0.44,
+      "per_task_final_accuracy": [
+        0.31,
+        0.13,
+        0.44,
+        0.6
+      ]
+    },
+    "low_rank_adapters": {
+      "final_mean_accuracy": 0.5825,
+      "old_task_mean_forgetting": 0.0,
+      "per_task_final_accuracy": [
+        0.88,
+        0.56,
+        0.44,
+        0.45
+      ]
+    },
+    "naive_sequential": {
+      "final_mean_accuracy": 0.385,
+      "old_task_mean_forgetting": 0.5067,
+      "per_task_final_accuracy": [
+        0.27,
+        0.15,
+        0.42,
+        0.7
+      ]
+    },
+    "transactional_rollback_max_weight_drift": 0.0,
+    "uniform_replay": {
+      "final_mean_accuracy": 0.4125,
+      "old_task_mean_forgetting": 0.3533,
+      "per_task_final_accuracy": [
+        0.36,
+        0.25,
+        0.48,
+        0.56
+      ]
+    }
+  },
+  "title": "Four-Task Sequential Continual Learning & Zero-Drift Transactional Rollback"
+}

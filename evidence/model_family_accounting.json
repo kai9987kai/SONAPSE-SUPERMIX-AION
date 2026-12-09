@@ -1,0 +1,71 @@
+{
+  "separate_runtime_executable_accounting": {
+    "freestanding_wasm_runtime_bytes": 19670,
+    "native_c99_windows_cli_bytes": 164703,
+    "scope_disclaimer": "All 1 KiB - 32 MiB AION tiers are bounded domain & adaptive-routing specialists, NOT unrestricted general-purpose billion-parameter LLMs."
+  },
+  "tiers": {
+    "AION-ATLAS": {
+      "active_resident_ram_bytes_lru2": 1414672,
+      "artifact": "exports/family/AION-ATLAS.prompk",
+      "ceiling_bytes": 33554432,
+      "disk_to_resident_ratio_x": 1.44,
+      "format": "PROMPK01_DiskBacked_12Specialist_Bank",
+      "sha256": "f51769ef47bc94b92a5fec6a3a8f48e3eafdeef6535827156e29a5e137bcf3d3",
+      "total_package_bytes": 2042112,
+      "within_ceiling": true
+    },
+    "AION-CORE": {
+      "active_resident_ram_bytes": 104976,
+      "artifact": "exports/family/AION-CORE.prompk",
+      "ceiling_bytes": 1048576,
+      "format": "PROMPK01_INT8_Multimodal_AXON",
+      "sha256": "ac537ba3082959cd37e9a282046f5a262fdf3f2d93b98fae0bd64bba77d07b27",
+      "total_package_bytes": 224256,
+      "within_ceiling": true
+    },
+    "AION-MICRO": {
+      "active_resident_ram_bytes_lru1": 67872,
+      "artifact": "exports/family/AION-MICRO.prompk",
+      "ceiling_bytes": 102400,
+      "format": "PROMPK01_INT4_INT8",
+      "sha256": "5b3adc80fd82bc80a23a59abb3250569fc9c224c24737715076980d57d33c490",
+      "total_package_bytes": 19712,
+      "within_ceiling": true
+    },
+    "AION-NANO": {
+      "artifact": "exports/family/AION-NANO.pico",
+      "ceiling_bytes": 5120,
+      "format": "PICO_v1_RowINT4_FP16Bias",
+      "mutable_state_and_scratch_bytes": 784,
+      "optional_c548_filter_runtime_bytes_separate": 548,
+      "params": 7256,
+      "resident_weight_heap_s4_bytes": 0,
+      "sha256": "b10bd8a89a94d07456244f1acea788bb8249721b20c14a0e5779c7c3961d0f83",
+      "total_package_bytes": 4918,
+      "val_clean_success_rate": 0.6406,
+      "within_ceiling": true
+    },
+    "AION-PRIME": {
+      "active_resident_ram_bytes_lru2": 2308248,
+      "artifact": "exports/family/AION-PRIME.prompk",
+      "ceiling_bytes": 5242880,
+      "format": "PROMPK01_Flagship_Multimodal",
+      "sha256": "fcf906f48f9631172c5cff100925a8b88fb36db81abf91d2feeb8e73174fafb1",
+      "total_package_bytes": 719552,
+      "within_ceiling": true
+    },
+    "AION-SEED": {
+      "artifact": "exports/family/AION-SEED.pic2",
+      "ceiling_bytes": 1024,
+      "format": "PIC2_ASCENT_v2_INT3",
+      "mutable_state_and_scratch_bytes": 224,
+      "params": 1596,
+      "resident_weight_heap_s4_bytes": 0,
+      "sha256": "1f35227a542baa5f407adc171e58fd0972239232454a04f339aff9c1996f2ef6",
+      "total_package_bytes": 847,
+      "val_clean_success_rate": 0.1406,
+      "within_ceiling": true
+    }
+  }
+}

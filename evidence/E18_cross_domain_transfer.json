@@ -1,0 +1,23 @@
+{
+  "aion_zeroshot_transferred_metacontroller": {
+    "accuracy": 0.9,
+    "compute_savings_vs_always_heavy_pct": 47.47,
+    "mean_extra_macs_including_controller": 18912.0
+  },
+  "always_base_no_intervention": {
+    "accuracy": 0.4708,
+    "mean_extra_macs": 0.0
+  },
+  "always_heavy_static_pipeline": {
+    "accuracy": 0.9,
+    "mean_extra_macs": 36000.0
+  },
+  "cases": 240,
+  "classification": "Illustrative simulation",
+  "experiment_id": "E18",
+  "random_intervention_control": {
+    "accuracy": 0.6458,
+    "mean_extra_macs": 7800.0
+  },
+  "title": "Illustrative Cutoff-Audit Transfer Simulation (Preset Outcome Probabilities)"
+}

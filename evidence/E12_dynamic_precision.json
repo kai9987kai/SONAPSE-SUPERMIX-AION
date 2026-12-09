@@ -1,0 +1,123 @@
+{
+  "adaptive_residual_precision": {
+    "int3_only_success_rate": 0.21,
+    "low_precision_int3_bytes": 3345,
+    "residual_activation_rate": 0.2113,
+    "residual_head_int4_bytes": 64,
+    "state_gated_residual_success_rate": 0.24,
+    "total_counted_package_bytes": 3409
+  },
+  "classification": "Internally measured",
+  "experiment_id": "E12",
+  "format_comparison_table": [
+    {
+      "action_disagreement_rate": 0.0,
+      "classification": "Internally measured",
+      "logit_kl_divergence": -0.0,
+      "name": "FP32_Row",
+      "packed_tensor_plus_scale_bytes": 28680,
+      "squared_weight_error": 0.0,
+      "task_success_rate_2pct_noise": 0.32
+    },
+    {
+      "action_disagreement_rate": 0.0,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 0.0,
+      "name": "FP16_Row",
+      "packed_tensor_plus_scale_bytes": 14512,
+      "squared_weight_error": 0.0001,
+      "task_success_rate_2pct_noise": 0.32
+    },
+    {
+      "action_disagreement_rate": 0.0,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 2e-05,
+      "name": "BF16_Row",
+      "packed_tensor_plus_scale_bytes": 14512,
+      "squared_weight_error": 0.0205,
+      "task_success_rate_2pct_noise": 0.32
+    },
+    {
+      "action_disagreement_rate": 0.0,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 0.0001,
+      "name": "INT8_Row",
+      "packed_tensor_plus_scale_bytes": 7772,
+      "squared_weight_error": 0.0571,
+      "task_success_rate_2pct_noise": 0.33
+    },
+    {
+      "action_disagreement_rate": 0.0,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 0.00693,
+      "name": "INT5_Row_Packed",
+      "packed_tensor_plus_scale_bytes": 5116,
+      "squared_weight_error": 4.09,
+      "task_success_rate_2pct_noise": 0.33
+    },
+    {
+      "action_disagreement_rate": 0.0,
+      "classification": "Internally measured",
+      "logit_kl_divergence": -0.0,
+      "name": "INT4_Row_Packed",
+      "packed_tensor_plus_scale_bytes": 4230,
+      "squared_weight_error": 0.0,
+      "task_success_rate_2pct_noise": 0.32
+    },
+    {
+      "action_disagreement_rate": 0.0,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 0.00312,
+      "name": "INT4_Group16",
+      "packed_tensor_plus_scale_bytes": 4910,
+      "squared_weight_error": 5.3929,
+      "task_success_rate_2pct_noise": 0.33
+    },
+    {
+      "action_disagreement_rate": 0.1094,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 0.15216,
+      "name": "INT4_Matrix_NR_PROM_003",
+      "packed_tensor_plus_scale_bytes": 4230,
+      "squared_weight_error": 111.8743,
+      "task_success_rate_2pct_noise": 0.3
+    },
+    {
+      "action_disagreement_rate": 0.0625,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 0.09737,
+      "name": "INT3_PIC2_Packed",
+      "packed_tensor_plus_scale_bytes": 3345,
+      "squared_weight_error": 141.86,
+      "task_success_rate_2pct_noise": 0.21
+    },
+    {
+      "action_disagreement_rate": 0.2812,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 0.79747,
+      "name": "INT2_PIC2_Packed",
+      "packed_tensor_plus_scale_bytes": 2459,
+      "squared_weight_error": 920.1519,
+      "task_success_rate_2pct_noise": 0.06
+    },
+    {
+      "action_disagreement_rate": 0.3281,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 0.70725,
+      "name": "Balanced_Ternary_1p58b",
+      "packed_tensor_plus_scale_bytes": 2459,
+      "squared_weight_error": 703.6779,
+      "task_success_rate_2pct_noise": 0.05
+    },
+    {
+      "action_disagreement_rate": 0.7188,
+      "classification": "Internally measured",
+      "logit_kl_divergence": 5.50045,
+      "name": "Binary_1b_Control",
+      "packed_tensor_plus_scale_bytes": 1574,
+      "squared_weight_error": 959.8527,
+      "task_success_rate_2pct_noise": 0.0
+    }
+  ],
+  "title": "Quantisation Sensitivity, Row vs Matrix Scaling & State-Gated Residual Precision"
+}

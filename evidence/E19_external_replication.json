@@ -1,0 +1,94 @@
+{
+  "artifacts": {
+    "exports/aion_core28_int3_v2.pic2": {
+      "bytes": 3405,
+      "sha256": "0b21a4832851f8a68806716bd8f024fd50288e705c5ab3ec045e50fb2af363e9"
+    },
+    "exports/aion_s8_paging_bench.prompk": {
+      "bytes": 61888,
+      "sha256": "98d1950a080519a8bae791db5221a8ae04bb8b9101f76c98d52ee884f8087df5"
+    },
+    "exports/aion_skill_fourroom_r8.genome.npz": {
+      "bytes": 1690,
+      "sha256": "8050bbe6a3f2dd568bb22f910ea5928c4ac9e937faf31da78a7cff47d901b504"
+    },
+    "exports/drosophila_motif_28.scx.json": {
+      "bytes": 4363,
+      "sha256": "fb58af6dc2b1faee306fa8446e6e13b22da05cc712a80ee5dc477f62029165fe"
+    },
+    "exports/family/AION-ATLAS.prompk": {
+      "bytes": 2042112,
+      "sha256": "f51769ef47bc94b92a5fec6a3a8f48e3eafdeef6535827156e29a5e137bcf3d3"
+    },
+    "exports/family/AION-CORE.prompk": {
+      "bytes": 224256,
+      "sha256": "ac537ba3082959cd37e9a282046f5a262fdf3f2d93b98fae0bd64bba77d07b27"
+    },
+    "exports/family/AION-MICRO.prompk": {
+      "bytes": 19712,
+      "sha256": "5b3adc80fd82bc80a23a59abb3250569fc9c224c24737715076980d57d33c490"
+    },
+    "exports/family/AION-NANO.pico": {
+      "bytes": 4918,
+      "sha256": "b10bd8a89a94d07456244f1acea788bb8249721b20c14a0e5779c7c3961d0f83"
+    },
+    "exports/family/AION-PRIME.prompk": {
+      "bytes": 719552,
+      "sha256": "fcf906f48f9631172c5cff100925a8b88fb36db81abf91d2feeb8e73174fafb1"
+    },
+    "exports/family/AION-SEED.pic2": {
+      "bytes": 847,
+      "sha256": "1f35227a542baa5f407adc171e58fd0972239232454a04f339aff9c1996f2ef6"
+    },
+    "exports/nanoforge_neural_surface.gltf": {
+      "bytes": 10879,
+      "sha256": "b6bc644a414cc018dcb964000394cfb703a24e48da24bc3c3eb2e167814a8f22"
+    },
+    "exports/nanoforge_neural_surface.obj": {
+      "bytes": 16184,
+      "sha256": "d9f4873a5908e7e4b22f18644c5db009c464e0cccc18489545de8e5f9c43a4c5"
+    },
+    "exports/workbench/observatory_surface.gltf": {
+      "bytes": 10878,
+      "sha256": "2731ec9284de5de17df752dc6ebbe19351ee46c0f103ada6f06889733b520425"
+    },
+    "exports/workbench/observatory_surface.obj": {
+      "bytes": 16184,
+      "sha256": "80d520be1025384306d4135a5b434bce48e6c71ef1f26d5b2f6f82379c08cd1b"
+    },
+    "exports/workbench/probe_core28_int4_row.pic2": {
+      "bytes": 4290,
+      "sha256": "169d04038dd4705d11bd9dd1c1a318cb23f224e9eaf9ea5634b45f696cf74883"
+    },
+    "models/upstream_baselines/ascent_core28_5k.pico": {
+      "bytes": 4888,
+      "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453"
+    },
+    "models/upstream_baselines/connectome_mixed.pico": {
+      "bytes": 2564,
+      "sha256": "6a422679f9ff9dba12ed80eb5308228eb7c56d9f898149c0ebb377e104fe4511"
+    },
+    "models/upstream_baselines/pico1_teacher.pico": {
+      "bytes": 129896,
+      "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5"
+    },
+    "models/upstream_baselines/skill_keydoor_r8.genome.npz": {
+      "bytes": 4089,
+      "sha256": "5200a044d69f63a38e0dad5d0d21fad1b1e51a364417b455d30022e2766359fe"
+    },
+    "runtimes/wasm/aion_pico.wasm": {
+      "bytes": 19670,
+      "sha256": "69131d25260908f50c8a254c9bd18bb849b3621a6517800665e65decf854c7a0"
+    },
+    "runtimes/windows/aion_pico_cli_verified.exe": {
+      "bytes": 164703,
+      "sha256": "5bc7b82db58596a939a12282779c07706928e45e6ab45d93c5aeab4cedc20932"
+    }
+  },
+  "classification": "Internally measured",
+  "discrepant_artifacts_excluded_verified": true,
+  "experiment_id": "E19",
+  "requires_paid_api_or_credentials": false,
+  "title": "Local Replication Package Manifest",
+  "verified_artifact_count": 21
+}

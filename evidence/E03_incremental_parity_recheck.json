@@ -1,0 +1,39 @@
+{
+  "classification": "Internally measured",
+  "experiment_id": "E03",
+  "historical_receipt_sha256": "d840897f7f8b113ee8962f94b024684dee1ac1ea038bfef164bdea5c036402f5",
+  "invariants": {
+    "all_strict_invariants_passed": true,
+    "cache_reset_real_length_zero": true,
+    "cyclic_g4_max_err_by_pass_1_to_8": [
+      1.1627054,
+      0.1253376,
+      0.0062094,
+      1.53e-05,
+      1.53e-05,
+      1.53e-05,
+      1.53e-05,
+      1.53e-05
+    ],
+    "future_leakage_ar": 0.0,
+    "future_leakage_cyclic": 0.0,
+    "future_leakage_jacobi": 0.0,
+    "incremental_decode_max_err_no_dummy": 0.0,
+    "incremental_decode_max_err_with_dummy": 0.0,
+    "jacobi_max_err_by_pass_1_to_8": [
+      2.0129814,
+      0.3042889,
+      0.043087,
+      0.0044336,
+      0.0005822,
+      2.86e-05,
+      1.91e-05,
+      1.53e-05
+    ],
+    "packed_document_isolation_max_err": 3.814697265625e-06,
+    "right_padding_prefix_max_err": 0.0
+  },
+  "runtime_source_sha256": "b3283fa76160040f6846b3f8ac5cd0e2d2d1ee97bf21c70f9556542a750b6bcd",
+  "seed": 1234,
+  "torch_version": "2.11.0+cpu"
+}

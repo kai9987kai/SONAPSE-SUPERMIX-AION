@@ -1,0 +1,105 @@
+{
+  "campaign": "aion-confirmatory-shards-v1",
+  "coordination_mode": "independent_offline_seed_shards_not_joint_gradient_training",
+  "local_host_probe": {
+    "architecture": "arm64",
+    "available_ram_gb": 3.53,
+    "c99_binary_ready": true,
+    "current_process_working_set_mb": 0.0,
+    "disk_free_gb": 15.97,
+    "inferred_worker_role": "surface",
+    "logical_cpus": 8,
+    "total_ram_gb": 15.61,
+    "wasm_binary_ready": true
+  },
+  "resource_guards": {
+    "disk_floor_satisfied": true,
+    "disk_space_floor_gb": 2.0,
+    "lease_ttl_seconds": 900,
+    "max_worker_ram_mb": 6144
+  },
+  "schema": "aion.distributed.twin_lab_plan.v1",
+  "shards": [
+    {
+      "assigned_worker": "surface",
+      "seed": 8901,
+      "shard_id": "shard-01",
+      "tasks": [
+        "E01_seed_eval",
+        "C99_WASM_parity",
+        "INT3_INT4_quant_audit"
+      ]
+    },
+    {
+      "assigned_worker": "chicken",
+      "seed": 8902,
+      "shard_id": "shard-02",
+      "tasks": [
+        "E01_seed_train",
+        "Connectome_null_shard",
+        "NanoForge_distill"
+      ]
+    },
+    {
+      "assigned_worker": "surface",
+      "seed": 8903,
+      "shard_id": "shard-03",
+      "tasks": [
+        "E01_seed_eval",
+        "C99_WASM_parity",
+        "INT3_INT4_quant_audit"
+      ]
+    },
+    {
+      "assigned_worker": "chicken",
+      "seed": 8904,
+      "shard_id": "shard-04",
+      "tasks": [
+        "E01_seed_train",
+        "Connectome_null_shard",
+        "NanoForge_distill"
+      ]
+    },
+    {
+      "assigned_worker": "surface",
+      "seed": 8905,
+      "shard_id": "shard-05",
+      "tasks": [
+        "E01_seed_eval",
+        "C99_WASM_parity",
+        "INT3_INT4_quant_audit"
+      ]
+    },
+    {
+      "assigned_worker": "chicken",
+      "seed": 8906,
+      "shard_id": "shard-06",
+      "tasks": [
+        "E01_seed_train",
+        "Connectome_null_shard",
+        "NanoForge_distill"
+      ]
+    },
+    {
+      "assigned_worker": "surface",
+      "seed": 8907,
+      "shard_id": "shard-07",
+      "tasks": [
+        "E01_seed_eval",
+        "C99_WASM_parity",
+        "INT3_INT4_quant_audit"
+      ]
+    },
+    {
+      "assigned_worker": "chicken",
+      "seed": 8908,
+      "shard_id": "shard-08",
+      "tasks": [
+        "E01_seed_train",
+        "Connectome_null_shard",
+        "NanoForge_distill"
+      ]
+    }
+  ],
+  "spec_sha256": "342319e06d61176a0209494cd5a2598abe9106213b157946d20a5bb9fd2e10b7"
+}

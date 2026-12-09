@@ -1,0 +1,2793 @@
+{
+  "schema": "aion.research.dependency_graph.v1",
+  "generated_at": "2026-12-08T23:50:33.077021+00:00",
+  "principal_investigator": "Kai William Piper (GentleSnipe / kai9987kai)",
+  "total_audited_sources": 53,
+  "critical_evidence_corrections": {
+    "pico1_teacher_actual_parameters": 241412,
+    "pico1_teacher_misreported_external_parameters": 219092,
+    "pico1_teacher_sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+    "model_sub5kb_actual_sha256": "823a94f96a8aa6f26f81dfc2895039419e1b7441d2fbb10fb0c413d3fe48399d",
+    "model_sub5kb_paper_sec9_1_conflicting_sha256": "0003711d11cf2563",
+    "model_sub5kb_redistributed": false,
+    "supermix_dataproject_github_v31_rows": 268202,
+    "supermix_dataproject_github_v31_configs": 38,
+    "supermix_dataproject_local_v22_rows": 197802,
+    "supermix_dataproject_local_v22_configs": 27,
+    "chimera_spade_v4_verified_params": 909551,
+    "chimera_spade_v4_bin_bytes": 1819114,
+    "chimera_spade_v4_bin_sha256": "210569f388e38859fda9d134163ee186d65dd5c0ed07d959bf538b91f14487ff",
+    "pic2_container_discrepancy_caught": "ASCENT canonical PIC2 sets byte 12 n_tensors=6 with <BBHH descriptors; PROMETHEUS-PRIME legacy PIC2 set byte 12=0 with <BBI descriptors. AION-STREAM-X supports reading both and exports canonical ASCENT PIC2.",
+    "carbon_argon_collection_4model_benchmark_hardcoded": true,
+    "sonapse_nexus_exact_slug_exists_on_github": false
+  },
+  "dependencies": [
+    {
+      "id": "gh:Cy-47/White-Matter",
+      "repository_url": "https://github.com/Cy-47/White-Matter",
+      "exists": true,
+      "commit_hash": "049743c74687885a354c262d1933383a19ffad42",
+      "author": "Cylius",
+      "licence": "MIT",
+      "research_contribution": "All-to-All Cross-Layer Connections via KV Source Mixing: signed content-dependent separate K/V routers, RMSNorm+gains, channel projections, strict-past attention, exact AR / cyclic / Jacobi schedules (arXiv:2608.18486)",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Published paper benchmarks target large GPU BF16 transformers; small-model CPU transfer must be tested empirically rather than assumed."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Exact AR vs Cyclic vs Jacobi convergence, strict-past causality, rank-k KV memory vs perplexity",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "6a59644fefa7db26c1749ad582d111b0487116fc2c0b92e791d3f675ff8dd078",
+          "size_bytes": 1076
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "01500609f8ddb701d88f23c0dce5e2c88bbd2797715846041408db750c1e5b03",
+          "size_bytes": 7277
+        },
+        {
+          "file_path": "docs/inference.md",
+          "sha256": "73e994678898665c555d85c44d9365c50390e6e313f1105db0ce939f90f0261e",
+          "size_bytes": 5435
+        },
+        {
+          "file_path": "recipes/paper/fusedkv.yaml",
+          "sha256": "ba4547af5d9df21d9105d38f9c43b83902995dd178cf3b1dae8c11fdefbb59b3",
+          "size_bytes": 735
+        },
+        {
+          "file_path": "recipes/paper/lckv_w13_1p3b.yaml",
+          "sha256": "45c3e41feb0f86c6178c8fbe2b3ddcfb5f7075e883415fc82f7494c0e09a41c0",
+          "size_bytes": 885
+        },
+        {
+          "file_path": "recipes/paper/lckv_w4.yaml",
+          "sha256": "b14ee68590baa97bb504cb1ffbcbdb860a9e4d85b0dbd9376687d0f407733ee9",
+          "size_bytes": 830
+        },
+        {
+          "file_path": "recipes/paper/lckv_w7.yaml",
+          "sha256": "5466c50a5fe6b28144f33a6a36eaf6bc033160ff0ad31e097a9f14abff9f5c1e",
+          "size_bytes": 830
+        },
+        {
+          "file_path": "recipes/paper/vanilla_16l.yaml",
+          "sha256": "7e292eb2cd9ba0214d49c26aaeb10a31d67debdf264b01902c2b93d1c642ed52",
+          "size_bytes": 739
+        },
+        {
+          "file_path": "recipes/paper/vanilla_1p3b.yaml",
+          "sha256": "4fdf7c718ea69fdf75f6fb690648aecf297c678e6542d6408951cc4a96a32181",
+          "size_bytes": 766
+        },
+        {
+          "file_path": "recipes/paper/vanilla_24l.yaml",
+          "sha256": "365541979678fb9ee1cc72c5f9e230bdf024ff8367d8b84d83d64a23dda25a33",
+          "size_bytes": 739
+        },
+        {
+          "file_path": "recipes/paper/white_matter_1p3b.yaml",
+          "sha256": "567a9b0b71c1ee812b25f4aec5567cbb2d3e4fb55e6691e7fe499e8d911aa4da",
+          "size_bytes": 979
+        },
+        {
+          "file_path": "recipes/paper/white_matter_k16.yaml",
+          "sha256": "07d8411baac2c2fe296bbc35fddceea2e6179318ad0198768cdfe7b0a7b8f4b1",
+          "size_bytes": 962
+        },
+        {
+          "file_path": "recipes/paper/white_matter_k8.yaml",
+          "sha256": "1e8802ab396fa68349cee1a18d4081f10130dc638448384e04023191abae415a",
+          "size_bytes": 950
+        },
+        {
+          "file_path": "recipes/paper_new/README.md",
+          "sha256": "c4de508900f732f026210069914bcce8b34d19c0791cff046f99836b8e99eddd",
+          "size_bytes": 5060
+        },
+        {
+          "file_path": "recipes/paper_new/fusedkv.yaml",
+          "sha256": "ba4547af5d9df21d9105d38f9c43b83902995dd178cf3b1dae8c11fdefbb59b3",
+          "size_bytes": 735
+        },
+        {
+          "file_path": "recipes/paper_new/lckv_w4.yaml",
+          "sha256": "b14ee68590baa97bb504cb1ffbcbdb860a9e4d85b0dbd9376687d0f407733ee9",
+          "size_bytes": 830
+        },
+        {
+          "file_path": "recipes/paper_new/lckv_w7.yaml",
+          "sha256": "5466c50a5fe6b28144f33a6a36eaf6bc033160ff0ad31e097a9f14abff9f5c1e",
+          "size_bytes": 830
+        },
+        {
+          "file_path": "recipes/paper_new/rank/k1.yaml",
+          "sha256": "a527786ad86b238603ff22a025870e490bbaef073f559eb0c01bf6c3724ae0b8",
+          "size_bytes": 959
+        },
+        {
+          "file_path": "recipes/paper_new/rank/k12.yaml",
+          "sha256": "030dde755569c9dace2d739cb106b66330a50b154ce284cd2a5df72067d5a56c",
+          "size_bytes": 964
+        },
+        {
+          "file_path": "recipes/paper_new/rank/k16.yaml",
+          "sha256": "cae42b3d6877881e95c89247cbd89b377da2ba2caf204c001024a1f00b8a35cc",
+          "size_bytes": 974
+        },
+        {
+          "file_path": "recipes/paper_new/rank/k16_depth_causal.yaml",
+          "sha256": "b667198771175225b6d23b0d2ab465c0b522e3bab47a4b921b9e67bdf2ade6f8",
+          "size_bytes": 1001
+        },
+        {
+          "file_path": "recipes/paper_new/rank/k16_static.yaml",
+          "sha256": "3e57b25b78371cef41139c307ebe0d26ac3c1f7cbca2ab04770f90c590d1349b",
+          "size_bytes": 1005
+        },
+        {
+          "file_path": "recipes/paper_new/rank/k1_static.yaml",
+          "sha256": "07fe4946a498425f3ce35402114f74a1867f65291e13c76a02520303c576795c",
+          "size_bytes": 990
+        },
+        {
+          "file_path": "src/white_matter/blocks/_execution/autoregressive.py",
+          "sha256": "a021953dfeb4780060f7bc195c5b138439bfbcd0d817ca3de98f4689d09cbe0b",
+          "size_bytes": 6292
+        },
+        {
+          "file_path": "src/white_matter/blocks/_execution/cyclic.py",
+          "sha256": "467e6767b099201821d7f78f2066762699bba1a80349be522f994f04447ac213",
+          "size_bytes": 22686
+        },
+        {
+          "file_path": "src/white_matter/blocks/_execution/jacobi.py",
+          "sha256": "278f1d12063657661497db085fe2fa8daf0c849fe60af45451e365495eae8335",
+          "size_bytes": 5790
+        },
+        {
+          "file_path": "src/white_matter/blocks/white_matter.py",
+          "sha256": "dd5e9c73d1dc01cac0c003363c6902945655f8f983c80e8e27e09344479b13cf",
+          "size_bytes": 12759
+        },
+        {
+          "file_path": "src/white_matter/modules/kv_pool.py",
+          "sha256": "453476ea1a8c2fbdf4269ee102fd90df01b5bb8fb22d0a4a515e6f1dff5f0ec4",
+          "size_bytes": 14049
+        },
+        {
+          "file_path": "src/white_matter/modules/routing.py",
+          "sha256": "7c8c42f0ef38b9905c9eedb0b82a0087de9dac1179ddaecf21d351308be532cd",
+          "size_bytes": 5677
+        },
+        {
+          "file_path": "src/white_matter/ops/strict_causal_attention.py",
+          "sha256": "837cb0196d5bb7c8898231d22f5ba54ecacc8e0f6435247790c4111a70143da4",
+          "size_bytes": 22681
+        },
+        {
+          "file_path": "studies/prefill_convergence/README.md",
+          "sha256": "4ccd117111cab8fc2e6a0649d6569164f252caa0cc853962ee1ee291320d8e2e",
+          "size_bytes": 6295
+        },
+        {
+          "file_path": "studies/prefill_convergence/__init__.py",
+          "sha256": "55ef0f23ef9461b0493e04e825bfdf3bcad0ec648056760cf5923b494dabf196",
+          "size_bytes": 83
+        },
+        {
+          "file_path": "studies/prefill_convergence/analyze.py",
+          "sha256": "3ac9e0ba43ec51b216c1df66af8a4e587ec160d46d005a00498ba13d3ccc60ae",
+          "size_bytes": 6187
+        },
+        {
+          "file_path": "studies/prefill_convergence/benchmark.py",
+          "sha256": "24523e19f6da873f8b12eacba206e85bba5cfd0beeae4f66a5c50a3e3c96d3fc",
+          "size_bytes": 6627
+        },
+        {
+          "file_path": "studies/prefill_convergence/contiguous.py",
+          "sha256": "62ad4633961f38a88b760c57502ff2d0b5761b1d6938860a97e74a25314f7bbb",
+          "size_bytes": 4143
+        },
+        {
+          "file_path": "studies/prefill_convergence/evaluate.py",
+          "sha256": "a44981b1eefbc05cda01c3d7b940fb65a44c04d422580af1d2a0aba5d8baddf4",
+          "size_bytes": 6245
+        },
+        {
+          "file_path": "studies/prefill_convergence/import_checkpoint.py",
+          "sha256": "67a1fc07d45a4b5c1c7b8be7f4bbd47ba5eee33d93ebadfadf573330c63afa73",
+          "size_bytes": 1476
+        },
+        {
+          "file_path": "studies/prefill_convergence/prepare_data.py",
+          "sha256": "9317e8ca7d418d7eb811ed19d2dc0196592c313466be8b142b49efaf4ce0de40",
+          "size_bytes": 2376
+        },
+        {
+          "file_path": "studies/prefill_convergence/protocol.py",
+          "sha256": "d65d2fecd4b990c3a394ac5c177034d2a5aca23dcf3813e9ae03b9d05fade581",
+          "size_bytes": 1702
+        },
+        {
+          "file_path": "studies/prefill_convergence/recipes/exact_ar_4l.yaml",
+          "sha256": "fb6bd4bd24f18ad640df2dbd9cfde7611f637e7b8788ce8de1af81496ba9103e",
+          "size_bytes": 933
+        },
+        {
+          "file_path": "studies/rank/README.md",
+          "sha256": "12966c7036ed12242645de5b897479421d894045e6bede9b823c12f98b5a8b3f",
+          "size_bytes": 1799
+        },
+        {
+          "file_path": "studies/rank/__init__.py",
+          "sha256": "c15cc2e61a26977315dcf8aa20217d952f3ba82c21bea405ac0fe569d0aefc55",
+          "size_bytes": 49
+        },
+        {
+          "file_path": "studies/rank/analyze.py",
+          "sha256": "2c7c6cbdf7e30dc9bb52a2c1091b30e437a4c41c3cf9bff287f591f7dc02d290",
+          "size_bytes": 3179
+        },
+        {
+          "file_path": "studies/rank/depth_causal.py",
+          "sha256": "f640963574fdcddf8ef793c3c9c92a798e47c6a21db73ebecf2fc42746bffc4a",
+          "size_bytes": 9498
+        },
+        {
+          "file_path": "studies/rank/evaluate.py",
+          "sha256": "98f53b3d9da67b3b457cddce970f12c3cb2e1eea4f9ed17efb55058bcf6038ca",
+          "size_bytes": 4301
+        },
+        {
+          "file_path": "studies/rank/protocol.py",
+          "sha256": "9f99309c9ffc4532c964bd528f55d109ae2710f65e847add04543a4f86c61531",
+          "size_bytes": 2544
+        },
+        {
+          "file_path": "studies/rank/recipes/k1.yaml",
+          "sha256": "14a935f91e0d2e4c043ff85acdab9b4a171813a8721e3ed0e620cf64bd0b6ff7",
+          "size_bytes": 959
+        },
+        {
+          "file_path": "studies/rank/recipes/k12.yaml",
+          "sha256": "e562e1e7d8865cd2436a2ccdea7466b26688170dcf9ac93b9c1a3e112c455543",
+          "size_bytes": 964
+        },
+        {
+          "file_path": "studies/rank/recipes/k16.yaml",
+          "sha256": "f1882331c21ee20ead86d85f48ca4b6b40e71d3cf3a0103ff808eb5b01e59c8b",
+          "size_bytes": 974
+        },
+        {
+          "file_path": "studies/rank/recipes/k16_depth_causal.yaml",
+          "sha256": "86aa361ff5f73b361cd883eb2243808035f8e481940bc38a68ca5cdc5797e89e",
+          "size_bytes": 1000
+        },
+        {
+          "file_path": "studies/schedules/README.md",
+          "sha256": "35d1ed631babd853108e97e77900bdc7e13de53b1d53ca70039d3fe35684241d",
+          "size_bytes": 3701
+        },
+        {
+          "file_path": "studies/schedules/__init__.py",
+          "sha256": "f3a25ffd23eafe3c5fce36f0bf1cc626004433b619e2c1eed12c41e5a4e4ca0d",
+          "size_bytes": 54
+        },
+        {
+          "file_path": "studies/schedules/analyze.py",
+          "sha256": "cb8819636fe3f6c961518045ef32f3bb7027fa528b0fd41007f189251af203ed",
+          "size_bytes": 6413
+        },
+        {
+          "file_path": "studies/schedules/evaluate.py",
+          "sha256": "e52803b91b414a8fc19baaf85569fe8be98410168cdfbdb3d15ed467d1b1f26b",
+          "size_bytes": 7977
+        },
+        {
+          "file_path": "studies/schedules/matrix.py",
+          "sha256": "a936bb9bd609744ecdb5238c7874434bf4411525b756018f263b06f5242651c3",
+          "size_bytes": 3633
+        },
+        {
+          "file_path": "studies/schedules/recipes/seed1337/ng0_g1_c16.yaml",
+          "sha256": "ee84f7229bbd7432cce242cfd4397cee292c3e217d652754d195656f80104685",
+          "size_bytes": 1010
+        },
+        {
+          "file_path": "studies/schedules/recipes/seed1337/ng0_g1_c4.yaml",
+          "sha256": "d7f2ec7522d67b961d00e265b7538060fa5935dea892a8115b108938fac23efe",
+          "size_bytes": 1008
+        },
+        {
+          "file_path": "studies/schedules/recipes/seed1337/ng0_g1_c8.yaml",
+          "sha256": "8dd140b80eabcbe5e4d3d34fe9afe3f0e9037da0a6f34136e2f75de38a04206e",
+          "size_bytes": 1008
+        },
+        {
+          "file_path": "studies/schedules/recipes/seed1337/ng0_g1_tp.yaml",
+          "sha256": "7caaed2a0176cfaad1e9b0c2a3f848f64da5f6f2cebee15e57df1ab4fc22f659",
+          "size_bytes": 1041
+        },
+        {
+          "file_path": "studies/schedules/recipes/seed1337/ng0_g2_c16.yaml",
+          "sha256": "e5f382e3950c97b16ed59fd4edc9ac887e8a64e128075848410d4d4757ba6aee",
+          "size_bytes": 1010
+        },
+        {
+          "file_path": "studies/shared_mixture/README.md",
+          "sha256": "cac3af365002bc869491d9c46bd4f397ab776a48e63c42c65c627896455e20e4",
+          "size_bytes": 2905
+        },
+        {
+          "file_path": "studies/shared_mixture/__init__.py",
+          "sha256": "4e4bf6e2fb2a558d7d9c08ed994e773c31c54233b201b4840212e63b2d3b9f56",
+          "size_bytes": 75
+        },
+        {
+          "file_path": "studies/shared_mixture/evaluate_heldout.py",
+          "sha256": "17f938736e15cf2189fe9f9d8eab0633cc75dcb99d18910368c258075dd09d75",
+          "size_bytes": 4700
+        },
+        {
+          "file_path": "studies/shared_mixture/evaluate_lm_eval.py",
+          "sha256": "17dd6935083377045c972361fe14bd1d7948632485d47b0600cf0979c1020d36",
+          "size_bytes": 288
+        },
+        {
+          "file_path": "studies/shared_mixture/model.py",
+          "sha256": "10ce5ea0ac7c76b9b4da103a5c3f8fb9961ad75031074ba49576afa12e7df6dc",
+          "size_bytes": 6011
+        },
+        {
+          "file_path": "studies/shared_mixture/recipes/shared_k16.yaml",
+          "sha256": "f13065962630a5126a8817dabdb8c5bb94058b4303fbe29817acc8acd80829a6",
+          "size_bytes": 990
+        },
+        {
+          "file_path": "studies/shared_mixture/recipes/shared_k16_8b.yaml",
+          "sha256": "06c686f2fe7f7fbe65eaf23c4c423ca6cb7fc24b37158da902ff59e82bc05ff0",
+          "size_bytes": 995
+        },
+        {
+          "file_path": "studies/shared_mixture/slurm/evaluate.sbatch",
+          "sha256": "f42af58f3ddb65edf34a97d603b7239370f7045928e043c53e91893a62dab073",
+          "size_bytes": 708
+        },
+        {
+          "file_path": "studies/shared_mixture/slurm/train.sbatch",
+          "sha256": "cc6ff0212a0ad51d77cbe38b7d66fe77b104e8b2d697c87b1522a8561c458adf",
+          "size_bytes": 1093
+        },
+        {
+          "file_path": "studies/shared_mixture/slurm/validate.sbatch",
+          "sha256": "07c074491ad2b3b7ac09390d55812986d855772507b19d54b47db66a55eb6be7",
+          "size_bytes": 798
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/Graft-brain",
+      "repository_url": "https://github.com/kai9987kai/Graft-brain",
+      "exists": true,
+      "commit_hash": "0c00b3c08f8389a4073a28238c4beaf4bca39e3c",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "EM connectome motif integration and grafted behavioral heads",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Connectome motif transfer",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "0da3cef7c185e49be365f28fa37b1b8bbb74838dc5e6d9e69aed8accdc62fcb5",
+          "size_bytes": 15008
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/NEUROGRAFT",
+      "repository_url": "https://github.com/kai9987kai/NEUROGRAFT",
+      "exists": true,
+      "commit_hash": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+      "author": "Kai Piper",
+      "licence": "NOASSERTION",
+      "research_contribution": "Provenance-preserving reversible neural module grafting",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Shadow-mode graft acceptance & rollback",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "README.md",
+          "sha256": "1149383eaa7dca9aed88542d26ea83a36afb86287d767c8cce7dfdd1f91065cc",
+          "size_bytes": 44461
+        },
+        {
+          "file_path": "reports/v11-draft-build-report-original.md",
+          "sha256": "9036ed5a6896338421ca75d47e3544caa6cb33b4f8578d5774b0710b56060001",
+          "size_bytes": 6519
+        },
+        {
+          "file_path": "reports/v11-draft-design-original.md",
+          "sha256": "f118f2b956b2cbf386ecc96b21c7570db95d36576ef7f99fcba0bd78cc75f94a",
+          "size_bytes": 5933
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/NEUROWEAVE-ANALOG",
+      "repository_url": "https://github.com/kai9987kai/NEUROWEAVE-ANALOG",
+      "exists": true,
+      "commit_hash": "2882133116cddbd6e03025d15833988a78e1d616",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Analogue electronic neuron circuit tolerances and bounded dynamics",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Bounded state drift",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "ab96822b4af1c3334c37965c2aa0fccab2059e35dee7eb636c12356ec0a5c67f",
+          "size_bytes": 4339
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/NEUROWEAVE-LAB",
+      "repository_url": "https://github.com/kai9987kai/NEUROWEAVE-LAB",
+      "exists": true,
+      "commit_hash": "65291a02245bd5c1b411232645d20c12cdd6738b",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Multi-soma dendritic/axonal synthetic neuron workbench",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Dual-soma vs GRU/LIF ablations",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "5a9e84dcd79018bc6e140cef14f0a90939a196d23674575868ea94fd9c69e2e2",
+          "size_bytes": 1084
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "dc1b1056b397d4de5281f267b47b14a69acb7c89b9002453580be132eec463fd",
+          "size_bytes": 19252
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/NEUROWEAVE-N1",
+      "repository_url": "https://github.com/kai9987kai/NEUROWEAVE-N1",
+      "exists": true,
+      "commit_hash": "1588d0ce0c910932bf74d4190251ce9957ad2ae8",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "4-dendrite, 6-soma-channel synthetic neuron specification",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Multi-compartment integration",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "18bbaa42a9e678ef805b47a64c724517ca6e8e3ba346e318228e3224b7439eaa",
+          "size_bytes": 1087
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "d9be7209b4cb50c4c51312ed772bf97ea018297070cceaca4eacc655453cbd00",
+          "size_bytes": 2301
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/Pico2-Prometheus",
+      "repository_url": "https://github.com/kai9987kai/Pico2-Prometheus",
+      "exists": true,
+      "commit_hash": "b517a506d51c2fc94a08afe6818781801c37b0d8",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Ultra-compact adaptive intelligence bridge between PICO2 and Prometheus",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Sub-10KB recurrent distillation",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "a13bd75b1190f672b98a551a5995f23c2b4cc5d9cd33e95ba465d3994358bdf2",
+          "size_bytes": 1079
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "8f80654a493af009c2b3b11f33bba5247eee8472e24b587d1c7878da3a113b2d",
+          "size_bytes": 3785
+        },
+        {
+          "file_path": "reports/PROMETHEUS_SCIENTIFIC_REPORT.md",
+          "sha256": "babaff55c12e2f9c8c2199209cc11db063d043edef89aff004f3008f929e4565",
+          "size_bytes": 21488
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-AEGIS",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-AEGIS",
+      "exists": true,
+      "commit_hash": "1c45c3831f07112b3fd235ad27727a761f17d5ef",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Adaptive Evidence-Gated Intelligence System governance and safety gates",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Preregistered shadow-to-active acceptance gates",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "f411e630ebd85e2d35882d433a764176591d9dc072e9f824c5965fb72aab9d6e",
+          "size_bytes": 2301
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "dc7a1d7bd997e7be6c1dc15e0111e23fd9a9b954f226aafdab226b0a4fb85d9e",
+          "size_bytes": 4611
+        },
+        {
+          "file_path": "reports/INTEGRATION_REPORT.md",
+          "sha256": "7239cde60ec95ec2a0e4195e8bea0f865fad73178742dbcfa3215e62266cd8e4",
+          "size_bytes": 2179
+        },
+        {
+          "file_path": "reports/LATENT_ALIGNMENT_REPORT.md",
+          "sha256": "b2d7e1ea5c4d36970dbfa1cc496b66e3f232184c29e8104482f0eeb8ce595cfa",
+          "size_bytes": 3550
+        },
+        {
+          "file_path": "reports/NEXT_STEPS.md",
+          "sha256": "5903efeecfd1fbd885b7df42aa8c5a5f04b356cab5a4eaa2ac15b1a8fbd7541a",
+          "size_bytes": 1483
+        },
+        {
+          "file_path": "reports/RESEARCH_LIMITATIONS.md",
+          "sha256": "10b3998f694775084b38002c3b0e49e5dd031237fd515a3291acb76a5cc51022",
+          "size_bytes": 1613
+        },
+        {
+          "file_path": "reports/SEMANTIC_REPORT.md",
+          "sha256": "8b887e906359105d918631528965eebb4e34aa10eff290cb8c24f888780b0566",
+          "size_bytes": 3448
+        },
+        {
+          "file_path": "reports/tables/ablations.md",
+          "sha256": "ab75976700573362c1fdc634757a27a17ff058a2dec26b834d5f6a1d2cdaf5d3",
+          "size_bytes": 20
+        },
+        {
+          "file_path": "reports/tables/alignment.md",
+          "sha256": "61e7942f7a6140b2c4352a94496934ca97e635d257fd0dbf33b2b83a66cd448e",
+          "size_bytes": 1602
+        },
+        {
+          "file_path": "reports/tables/hypotheses.md",
+          "sha256": "ab75976700573362c1fdc634757a27a17ff058a2dec26b834d5f6a1d2cdaf5d3",
+          "size_bytes": 20
+        },
+        {
+          "file_path": "reports/tables/mapper.md",
+          "sha256": "ab75976700573362c1fdc634757a27a17ff058a2dec26b834d5f6a1d2cdaf5d3",
+          "size_bytes": 20
+        },
+        {
+          "file_path": "reports/tables/memory.md",
+          "sha256": "ab75976700573362c1fdc634757a27a17ff058a2dec26b834d5f6a1d2cdaf5d3",
+          "size_bytes": 20
+        },
+        {
+          "file_path": "reports/tables/native.md",
+          "sha256": "ab75976700573362c1fdc634757a27a17ff058a2dec26b834d5f6a1d2cdaf5d3",
+          "size_bytes": 20
+        },
+        {
+          "file_path": "reports/tables/pairwise.md",
+          "sha256": "ab75976700573362c1fdc634757a27a17ff058a2dec26b834d5f6a1d2cdaf5d3",
+          "size_bytes": 20
+        },
+        {
+          "file_path": "reports/tables/replication.md",
+          "sha256": "e1f901ab051606e491871b55954b2716a75d4a12d2f15e0033a654fe10eb13d0",
+          "size_bytes": 1651
+        },
+        {
+          "file_path": "reports/tables/robustness.md",
+          "sha256": "ab75976700573362c1fdc634757a27a17ff058a2dec26b834d5f6a1d2cdaf5d3",
+          "size_bytes": 20
+        },
+        {
+          "file_path": "reports/tables/semantic.md",
+          "sha256": "0612e2961ec66386dd2429faf49345720c3e11c552e1c54795b0cd8843b93106",
+          "size_bytes": 1445
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-AXIOM",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-AXIOM",
+      "exists": true,
+      "commit_hash": "55ba38aed4ee82a7f2648b21d90d3994dc640687",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Compiled exact computation vs neural perception, finding software interpreter 7.7x faster at 99.82% and adaptive software 70.74% vs 68.54% hybrid",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Compiled neural graph is ~7.7x slower than ordinary software interpreter at tied 99.82% accuracy; adaptive software control beat static hybrid 70.74% vs 68.54%."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Compositional arithmetic/logic/planning vs deterministic interpreter",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "2bb5ab26c4ecfdbca12153cc98da46ba56c846f926b767fb729898cf6e3131e0",
+          "size_bytes": 1074
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "2aea6986ef1b3fe2660acfe18e81e5c05da52e1e502e62537e633fa6cb56430b",
+          "size_bytes": 3457
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-CONFLUENCE",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-CONFLUENCE",
+      "exists": true,
+      "commit_hash": "e5641986b0937b7840919967e69e760c56b5ac4b",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Causal perception, precision allocation, and cross-modal fusion",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Corrupted multimodal reconstruction",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "39e9bd178fd69130dd76e2f7e7cbcb8bcf8eaaa355ce998f0edb8666b5efb9b4",
+          "size_bytes": 1067
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "d68e0b69b7d60a718303d5482faf13f785689244da06a86c72e36052a81f47c7",
+          "size_bytes": 2776
+        },
+        {
+          "file_path": "reports/COMPRESSION_REPORT.md",
+          "sha256": "39065eb90b8d9a34a0b77fe1d4c81e4fdd2de8a7f02b9fe5b658eaceb30ab95f",
+          "size_bytes": 951
+        },
+        {
+          "file_path": "reports/EXECUTIVE_SUMMARY.md",
+          "sha256": "c3bf99e8dcaf3898b88b210d0aa1860fe605dfda17118c9ee7495fb7d4045d74",
+          "size_bytes": 381
+        },
+        {
+          "file_path": "reports/EXTERNAL_REPLICATION_REPORT.md",
+          "sha256": "1b12ff4ea47a9f1814cb39f8c4cf295e3e0e21eb2f7d84d867a83539654c8dfe",
+          "size_bytes": 1261
+        },
+        {
+          "file_path": "reports/FUTURE_RESEARCH.md",
+          "sha256": "6932669f2325ebdd452d18e85dd37ae3956858b4271298604c9611233725f3d7",
+          "size_bytes": 979
+        },
+        {
+          "file_path": "reports/LANGUAGE_REPORT.md",
+          "sha256": "3601ebffac184525877c4f7500f4a57df95e9c0b1a578a9784805a9b21900fb5",
+          "size_bytes": 694
+        },
+        {
+          "file_path": "reports/LIMITATIONS.md",
+          "sha256": "25d132aebd13d18e32da773bbd707cc4da77a8f0dcb7bc2a7d6d9ba4bcb524a3",
+          "size_bytes": 879
+        },
+        {
+          "file_path": "reports/NEGATIVE_RESULTS.md",
+          "sha256": "7941fdd09e1fe24b903ac5a83ca03b59f20d9fb0cbe035839e2ad33f62ce5d59",
+          "size_bytes": 582
+        },
+        {
+          "file_path": "reports/REPRESENTATION_ALIGNMENT_REPORT.md",
+          "sha256": "1ea9523277c58c1694b65a12308011605b12e987137559f90e6573618a1857fa",
+          "size_bytes": 530
+        },
+        {
+          "file_path": "reports/ROBUSTNESS_REPORT.md",
+          "sha256": "79ef4372e550c1fc165e7fca0b1d2c83c33f96276221ea543142f6ebe0d533cb",
+          "size_bytes": 408
+        },
+        {
+          "file_path": "reports/RUNTIME_BENCHMARKS.md",
+          "sha256": "23f078941b38ba28d6b7bf4c1e19e2b2d2d5ab78370238e554b14d20c50152c8",
+          "size_bytes": 857
+        },
+        {
+          "file_path": "reports/SCIENTIFIC_REPORT.md",
+          "sha256": "ef2fdb842aa533fa4d457b12b42b3146363735ba4def8f736f3eae25eec9a3cc",
+          "size_bytes": 4219
+        },
+        {
+          "file_path": "reports/SHARED_COGNITION_REPORT.md",
+          "sha256": "3f98c37dd94ddc38a582f49b0d07081ee19a1083aa73b95648dafbdb8b2838d7",
+          "size_bytes": 569
+        },
+        {
+          "file_path": "reports/TOPOLOGY_REPORT.md",
+          "sha256": "10b624f981591394157b5bbc8b5a6905e76e4e509744a461e4c09ff1434806bb",
+          "size_bytes": 2430
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-CONNECTOME",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-CONNECTOME",
+      "exists": true,
+      "commit_hash": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Multiscale connectome graph coarsening and topological analysis",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Maslov-Sneppen & density-matched graph nulls",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "c0d92dbff32428daceddc3fe542e027dd35a57934844c91213221fdad38e19b6",
+          "size_bytes": 1088
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "9d894d378190d9771e008f31a3739cca3f412de83775f514cea3e0c12a2efb83",
+          "size_bytes": 4693
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-FRACTAL",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-FRACTAL",
+      "exists": true,
+      "commit_hash": "34350b3813675bbe717de05ea559c489c7989436",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Embodied agents controlled by hierarchical/fractal recurrent modules",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Embodied foraging",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "230deb04f56efc63a8580b7054621453d170c9ba20dfa7d0233872b652537c17",
+          "size_bytes": 2360
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-MICROLEX",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-MICROLEX",
+      "exists": true,
+      "commit_hash": "a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Byte-budgeted sub-250KB language modeling and lexical shortcut controls",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Bits-per-token & spelling-controlled WordNet",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "9d3b063ce3a1030ea3e365a97ac92855fca27938ecc9e37cee3d880409bbd5da",
+          "size_bytes": 1086
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "f746554ecbaefd99474573ebd8ffa34c8648105c49ec9126dfa640bc2deea487",
+          "size_bytes": 12234
+        },
+        {
+          "file_path": "reports/NEGATIVE_RESULTS.md",
+          "sha256": "f0f3d7d8451ae1d5ce7df88e46515d7ec80d39689f5dbdc78e0c8852fbd4848f",
+          "size_bytes": 976
+        },
+        {
+          "file_path": "reports/REPRODUCIBILITY.md",
+          "sha256": "230d3f16e2ef5f7b65f56e6e39cc334954022cab663c36630569b86a43a8c382",
+          "size_bytes": 2412
+        },
+        {
+          "file_path": "reports/SCIENTIFIC_REPORT.md",
+          "sha256": "8fb54f4d7df88c7707adb2c064e5bf34afe02e4c202037641a3b949b904ef906",
+          "size_bytes": 4787
+        },
+        {
+          "file_path": "reports/TEST_PROTOCOL.md",
+          "sha256": "0812ec141cf78db0b1ca53b4456beb4f70db93415e86c4c1f8d75a0dd35a5dd4",
+          "size_bytes": 624
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-MORPHOGENESIS",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-MORPHOGENESIS",
+      "exists": true,
+      "commit_hash": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+      "author": "Kai Piper",
+      "licence": "Apache-2.0",
+      "research_contribution": "Developmental connectome growth and morphological adaptation",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Morphology perturbation transfer",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "f6774b40fea4224f7f3907540a974616ab0aee2cad6dacad8b35ab1b47e02ee9",
+          "size_bytes": 7605
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "f8d0669f408174e96eda2b8ffff9174db71351bff485fa67336a79140dc93658",
+          "size_bytes": 45041
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-NEXUS",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-NEXUS",
+      "exists": false,
+      "commit_hash": null,
+      "author": "Kai William Piper (kai9987kai)",
+      "licence": "NONE",
+      "research_contribution": "Verified non-existent on GitHub under exact slug SONAPSE-NEXUS; superseded by SONAPSE-NEXUS-Dashboard and HF Kai9987kai/NEXUS-REGISTRY",
+      "implementation_status": "slug_absent_redirected",
+      "verification_status": "verified_absent",
+      "known_limitations": [
+        "Repository slug does not exist on GitHub; functionality lives in SONAPSE-NEXUS-Dashboard and HuggingFace NEXUS-REGISTRY."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "N/A (missing slug audited)",
+      "reuse_disposition": "not_applicable",
+      "audited_files": []
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-NEXUS-Dashboard",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-NEXUS-Dashboard",
+      "exists": true,
+      "commit_hash": "d446196b8b936f30552a9e599f07d7a71a00d315",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Evidence-gated experiment manifest registry and empirical acceptance dashboard",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "NEXUS ExperimentManifest validation",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "a13bd75b1190f672b98a551a5995f23c2b4cc5d9cd33e95ba465d3994358bdf2",
+          "size_bytes": 1079
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "9664153964afc93e4e9c439b5a9b047f51835c29f2e15941bafa09e23cf5d3bf",
+          "size_bytes": 4165
+        },
+        {
+          "file_path": "reports/PAPER_DRAFT_SONAPSE_NEXUS.md",
+          "sha256": "33acdcf220ea2ab04f42db33cf537f6c76eb975801d3975537fcaa3360b50d1c",
+          "size_bytes": 18362
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-ONEIRIS",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-ONEIRIS",
+      "exists": true,
+      "commit_hash": "c56db8fe2608a09ee3699bb5efa363a37af41dfa",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Transition replay and world-model imagination observatory",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Counterfactual rollout fidelity",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "b2f61d7e719f7669c6042af3433a2cb096403ab5c95e29dab03ed4c3fb80824a",
+          "size_bytes": 1086
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "f06cc2f417965d6e773514b7657afa6ea31a8f0c1fdcec16004f8417dc217476",
+          "size_bytes": 6525
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-ORIGIN",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-ORIGIN",
+      "exists": true,
+      "commit_hash": "888b4ea187e9081efc307ecf30f5a2f8d2bab829",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "CPU-first synthetic neurobiology and spike/rate dynamics",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Synthetic neural circuit motifs",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "e5ce638ac6bbf7952bfc5a379f6d6e8ece46a25ffd353e23ac339894c62c2211",
+          "size_bytes": 15160
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-PICO",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-PICO",
+      "exists": true,
+      "commit_hash": "fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Original .pico v1 binary container, standalone NumPy PicoAgent runtime, 55-dim GridWorld, and 241,412-param PICO-1 teacher",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "GridWorld TRAIN0/VAL0/TEST0 clean & noisy episodes",
+      "reuse_disposition": "directly_reused",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "6f6a198d196ab1a2d51da5d8d22e0d723ed9b72f7eefff165afa870bf8fc3326",
+          "size_bytes": 2641
+        },
+        {
+          "file_path": "reports/REPORT.md",
+          "sha256": "4e1410b0bb9359c88abe94925889161304d6a5430c97e5c6ed9b94afe50cc09e",
+          "size_bytes": 9670
+        },
+        {
+          "file_path": "exports/pico-1/model.pico",
+          "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+          "size_bytes": 129896
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-PICO-ASCENT",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT",
+      "exists": true,
+      "commit_hash": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "PIC2 v2 2/3/4/8-bit container, c100/c292/c548 consensus filters, distillation ladder (444B-9.8KB), locked 4,096-layout protocol",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "ASCENT public 2,048 & locked 4,096 unseen layouts, OOD families",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e",
+          "size_bytes": 1396
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "40ee6030aec463dadccd25e1064c840dab7d347b3e331befa7e5c70d8c3ff6cd",
+          "size_bytes": 9688
+        },
+        {
+          "file_path": "reports/BASELINE_REPRODUCTION.md",
+          "sha256": "35f1b0bb4fc5e753f46ff0c907f5f18de6297f9eb497b48c0c95b17c1b45a383",
+          "size_bytes": 2419
+        },
+        {
+          "file_path": "reports/CAUSAL_PRUNING_REPORT.md",
+          "sha256": "bc1b37ad439dc920afaed1f81770689e3d48d6ebd8f6b2ff7fabbe2b477f09ce",
+          "size_bytes": 1691
+        },
+        {
+          "file_path": "reports/COGNITIVE_ARCHITECTURE_REPORT.md",
+          "sha256": "3bbb4972c4aa5056889a63139e6e11c952b75e3730681b72c6c65307995494ea",
+          "size_bytes": 4114
+        },
+        {
+          "file_path": "reports/CONTINUAL_LEARNING_REPORT.md",
+          "sha256": "cfdfebcd4e93e0c244810c8a2ccba9f467b7aa4285fe174bf188e411ba6e0014",
+          "size_bytes": 2485
+        },
+        {
+          "file_path": "reports/CROSS_ENVIRONMENT_REPORT.md",
+          "sha256": "bcb41204f9734d6b673f9368db804691ad8e54b3cba63047f5e567f3ca7ac92a",
+          "size_bytes": 4598
+        },
+        {
+          "file_path": "reports/DISTILLATION_REPORT.md",
+          "sha256": "a4d1da26137cdbd24aa45cc34ae6ac4dfddfdea3fc4c0914b21cbd6b4f33debe",
+          "size_bytes": 2576
+        },
+        {
+          "file_path": "reports/EXECUTIVE_SUMMARY.md",
+          "sha256": "ab3f2698b992225aab59b3643400f45f5a354a7dcd9b8a0e1ecd031945674071",
+          "size_bytes": 4487
+        },
+        {
+          "file_path": "reports/EXTERNAL_REPLICATION_REPORT.md",
+          "sha256": "7d20b2838e832e1225bd764bec50a7ce66c8ba3fb2a7815218097e604265db25",
+          "size_bytes": 3808
+        },
+        {
+          "file_path": "reports/FEATURE_PRESERVATION_MATRIX.md",
+          "sha256": "15230f5bf8cb99b71b3b659012429be16e8170ff6d7b23c6297a2177788bab93",
+          "size_bytes": 2319
+        },
+        {
+          "file_path": "reports/FUTURE_RESEARCH.md",
+          "sha256": "23792d64e05c4c7ca9898534c4a1ab1c0109c0ded3c03308e18c5a8e14252089",
+          "size_bytes": 1827
+        },
+        {
+          "file_path": "reports/LIMITATIONS.md",
+          "sha256": "1ced16dc48d8a8a735ce043bc7a342b594c7dc4b33d0c1fd4b25270782cff8c4",
+          "size_bytes": 2524
+        },
+        {
+          "file_path": "reports/MEMORY_AUDIT.md",
+          "sha256": "900e98f1b5564ffe13aa4c1aaa342f387372852093077a5cea14f4439c8d39f1",
+          "size_bytes": 2102
+        },
+        {
+          "file_path": "reports/NEGATIVE_RESULTS.md",
+          "sha256": "5baf4368243b25d2b67c9546a5896f5a20917008905f4a6341bab6c393663f4a",
+          "size_bytes": 2211
+        },
+        {
+          "file_path": "reports/PARETO_FRONTIER.md",
+          "sha256": "363fdfdd217692c736f9b68923ac728053e8414d7b6987d02848d77b9c9becb9",
+          "size_bytes": 1193
+        },
+        {
+          "file_path": "reports/QUANTISATION_REPORT.md",
+          "sha256": "d4c95aeb76cf4e68e76f547520bd3177522e15dd5bdc5d7573a71cedc2ef44f5",
+          "size_bytes": 1436
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-PICO2",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-PICO2",
+      "exists": true,
+      "commit_hash": "40b4d35f6ff6642704b4dd41b6e3f41927a97900",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "WebAssembly browser engine & compact recurrent PICO2 deployment",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Browser/WASM bit-parity traces",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "92cbab9da11fd3b89127b169ea286c6fa5a920f0bf3a94db428499cc3e602239",
+          "size_bytes": 1083
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "19af9aceb7c1c138dbb4ec7846713a2348eb4fdfe62f1f67ee0b99df43b19130",
+          "size_bytes": 3571
+        },
+        {
+          "file_path": "reports/ABLATION_REPORT.md",
+          "sha256": "7f0be6275d9f9d97350280e8d690df32eabb26adc1ddb4dc6e80fdafc792b8f8",
+          "size_bytes": 1556
+        },
+        {
+          "file_path": "reports/DEPLOYMENT_REPORT.md",
+          "sha256": "c3f1066e661788e2696c0d530da1df934df9f48ca0fe71d29f0bd95445d094ee",
+          "size_bytes": 645
+        },
+        {
+          "file_path": "reports/FINAL_MODEL_CARD.md",
+          "sha256": "da1efe606b2c139a035619e63aa0498d1597ef503bab3d7d40f88f551b03c222",
+          "size_bytes": 628
+        },
+        {
+          "file_path": "reports/PERFORMANCE_REPORT.md",
+          "sha256": "28c39bc79325582a783af98cdb6ff67a4e2ddaf9859aeb433af15aa3ad737837",
+          "size_bytes": 728
+        },
+        {
+          "file_path": "reports/REPRODUCIBILITY_REPORT.md",
+          "sha256": "7adb63657082351802477ec2d3ad29b670540077fb1b421405bfc2b254cc98f6",
+          "size_bytes": 352
+        },
+        {
+          "file_path": "reports/SCIENTIFIC_REPORT.md",
+          "sha256": "d0f24511dd99f44a5a379dbf914917cd30586f410b9cfa3a6b349468947193c5",
+          "size_bytes": 1234
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-PICO2-Lab",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-PICO2-Lab",
+      "exists": true,
+      "commit_hash": "3e52eaa3b7fc50aab458c2efe9d62e540f215f3d",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Belief-distilled partially observable GridWorld recurrent laboratory",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "POMDP belief probing",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "e7d1571fc12b3618d981018b57a3f508757849feb9220c648af6e41fff7dbc09",
+          "size_bytes": 4018
+        },
+        {
+          "file_path": "reports/generated/DEPLOYMENT.md",
+          "sha256": "bdf90aaa081553d2e611efa9f3593f142e1551095e5e03a17b467ba7e7f017b1",
+          "size_bytes": 1104
+        },
+        {
+          "file_path": "reports/generated/P2_001_REPRODUCTION.md",
+          "sha256": "b51c280e0c09f953fb1c7acd547d976a0ea1d88ca92449887e82cfaf62571628",
+          "size_bytes": 917
+        },
+        {
+          "file_path": "reports/generated/P2_014_DELAYED_CUE.md",
+          "sha256": "1063482bd047d2c54caf556eeec965cc49e2f9b19f74abe67a26cf303ca3f3c5",
+          "size_bytes": 973
+        },
+        {
+          "file_path": "reports/generated/P2_021_PARETO.md",
+          "sha256": "4b2ffc1661e1b85646faedf3a3604ff1d33ac1f7f955b9faba11c09a55dc6fab",
+          "size_bytes": 1236
+        },
+        {
+          "file_path": "reports/generated/PILOT_ARMS.md",
+          "sha256": "26f6eadad98ae09ba3e9ce6f887e67a9dd9db8ba280ba0ba24c3110cc085bb99",
+          "size_bytes": 1918
+        },
+        {
+          "file_path": "reports/generated/PILOT_CONTRASTS.md",
+          "sha256": "260acc310fc1be51f8c09c8c79879f1f4c6fdefd883dca4ac55e026a0b7b825b",
+          "size_bytes": 3171
+        },
+        {
+          "file_path": "reports/generated/SEED_REPLICATION.md",
+          "sha256": "43e3c879532dbc1254d7e42583bf4dd383e4bdcbbcc7246e49c93a9968c8644a",
+          "size_bytes": 1104
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-PLATONIC",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-PLATONIC",
+      "exists": true,
+      "commit_hash": "a9c86fb85e6c1f1356f9390bca7bc12781eafc03",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Orthogonal and rank-k Procrustes latent representation alignment (Plato's Key style) and CKA/RSA controls",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Zero-shot frozen-readout cross-modal transfer",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "b989d08030f6e5cd569f5cda11b34e7cfdf612dcfa42af89344bff2e1c293c5a",
+          "size_bytes": 1067
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "793e19547ddba9f9e9a46e2f243f4571865bc62c3a538da429699c9040bb628a",
+          "size_bytes": 5002
+        },
+        {
+          "file_path": "reports/RESEARCH_MATRIX.md",
+          "sha256": "4bf2fbec5f69e368b937ab07ba4382fd9af673b35f9da4ac5bb93e3ef77626e3",
+          "size_bytes": 10092
+        },
+        {
+          "file_path": "reports/RESULTS_TABLES.md",
+          "sha256": "7d826375c262006e484f679962ea75f5011204f62a9b1c79ad81e75616247297",
+          "size_bytes": 15503
+        },
+        {
+          "file_path": "reports/SCIENTIFIC_REPORT.md",
+          "sha256": "d3605677b6a473d96a97c48323d7d300b9ec378c8731781605c348ebd58b9c2d",
+          "size_bytes": 12945
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-RECURSION",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-RECURSION",
+      "exists": true,
+      "commit_hash": "67753d7bd0156a0722649794a1dad93d6142e768",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Learned recurrent transition dynamics and multi-step rollout stability",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Multi-step latent rollout",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "e71a3cef23c9aed5abde7e4b5a3804d454f716b1a9b31169639c8fb57bf68c7d",
+          "size_bytes": 5287
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-SCX",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-SCX",
+      "exists": true,
+      "commit_hash": "2c836e2b4fd18bf5999039e5376dbf1b841b054a",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Standardised computational nervous system graph exchange container (SCX)",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "SCX connectome serialization round-trip",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "360f2c4b11e7a7227443ab4099753b76145e860a207b5a8081f5541f639fc576",
+          "size_bytes": 1085
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "c1744d09ed12e082381037cfd54896c3258575acb69b9a08e5e47c9cf9be9617",
+          "size_bytes": 14131
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-SPECTRA",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-SPECTRA",
+      "exists": true,
+      "commit_hash": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+      "author": "Kai Piper",
+      "licence": "Apache-2.0",
+      "research_contribution": "Sparse signed spectral mixing and multidimensional neuronal communication",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Signed channel routing",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "af56ee02230411ed9e29a8f0c06d15beb70dc789fe31aa621c00c0a0989f338b",
+          "size_bytes": 1084
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "0775ed103c5ac0a5e7fd489c34b64d14929500082525504bc5eed10e80f7ed91",
+          "size_bytes": 8683
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+      "exists": true,
+      "commit_hash": "1c66983b042a30e2a34966ef993a3425a9051d6d",
+      "author": "Kai Piper",
+      "licence": "NOASSERTION",
+      "research_contribution": "Inter-regional intermediate representation exchange across independently trained specialists",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Cross-region latent transfer",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "README.md",
+          "sha256": "da07d8b49559d624b451372bb872f4d7921cfaef19b3b403e488bdddb04486ff",
+          "size_bytes": 8064
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+      "exists": true,
+      "commit_hash": "42f830d19e6022423f75855a33334e19282d1f83",
+      "author": "Kai Piper",
+      "licence": "Apache-2.0",
+      "research_contribution": "PROMPK01 64-byte-aligned mmap specialist paging, EvidenceGuidedArchitectureController, SkillGenomes, Q-Labs Dust audit, NR-PROM-001..005",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "EXP-P1..P5 multi-seed sealed benchmarks",
+      "reuse_disposition": "directly_reused",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "a0348a0da956aeb09e5130637d9efcd787fd7350aa3e5dcdef8cbbdb27d96ff4",
+          "size_bytes": 688
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "45a1412cc5fb58948e6d63a8c0ec5ae0ff7b356105a2e49c11822d07666ad97b",
+          "size_bytes": 3776
+        },
+        {
+          "file_path": "reports/AI_VILLAGE_CONTRIBUTIONS.md",
+          "sha256": "68fcbb47101a3dc08a608d5df6432aa189f36f9641b6143059e92092e8ef3955",
+          "size_bytes": 3607
+        },
+        {
+          "file_path": "reports/BENCHMARK_REPORT.md",
+          "sha256": "3f4c7071c5f480aebbcf9f84002893b471cd276dae6f0e4db966c36d9e025453",
+          "size_bytes": 4225
+        },
+        {
+          "file_path": "reports/COMPRESSION_REPORT.md",
+          "sha256": "ffb95e335695c8a1422bdde1adb1893c4cb00d71b8e0d92fde23370789763a22",
+          "size_bytes": 3354
+        },
+        {
+          "file_path": "reports/CONTINUAL_LEARNING_REPORT.md",
+          "sha256": "d278608087af886147cbdb8ef7a6202fc7fc82fa49394188dc9157fb7cf4452f",
+          "size_bytes": 1881
+        },
+        {
+          "file_path": "reports/FUTURE_RESEARCH.md",
+          "sha256": "7c21cee873da4168c21bab6839d0834fe2539d2977f7673b8de26f614eea8e7e",
+          "size_bytes": 2018
+        },
+        {
+          "file_path": "reports/NEGATIVE_RESULTS.md",
+          "sha256": "5ab6594798377c5b5894457fe8eff6c24f4de74f2047e23e0af44412c94e2a0b",
+          "size_bytes": 3582
+        },
+        {
+          "file_path": "reports/REPRODUCIBILITY_REPORT.md",
+          "sha256": "b443ab0d3de7853b57e0eec6962422e127a406b8ab4f2bd14f582b9434a91f19",
+          "size_bytes": 3839
+        },
+        {
+          "file_path": "reports/SCIENTIFIC_REPORT.md",
+          "sha256": "f74268ba101d0f1762bb57c5164cf0f54cc1fe429a47241bdd9813add11f51ee",
+          "size_bytes": 4836
+        },
+        {
+          "file_path": "checkpoints/upstream_baselines/ascent_core28_5k.pico",
+          "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+          "size_bytes": 4888
+        },
+        {
+          "file_path": "runtime_c99/fixtures/connectome_mixed.pico",
+          "sha256": "6a422679f9ff9dba12ed80eb5308228eb7c56d9f898149c0ebb377e104fe4511",
+          "size_bytes": 2564
+        },
+        {
+          "file_path": "exports/skill_keydoor_r8.genome.npz",
+          "sha256": "5200a044d69f63a38e0dad5d0d21fad1b1e51a364417b455d30022e2766359fe",
+          "size_bytes": 4089
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-SYMBIOSIS",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-SYMBIOSIS",
+      "exists": true,
+      "commit_hash": "973c541d8349d719298033cda248cb954c4fea32",
+      "author": "Kai Piper",
+      "licence": "Apache-2.0",
+      "research_contribution": "Multi-specialist cooperative CPU-first PyTorch research lab",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Specialist co-adaptation",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "e00c69803c6e72693b98af8e9ae9c138939ff547a380196df02d056ff9cd2152",
+          "size_bytes": 4331
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "db9d08b04d84891e8d6aab6ad1008f2ed2b63c2cfa6078932c9575eabb44440d",
+          "size_bytes": 7404
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-Twin-Lab",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-Twin-Lab",
+      "exists": true,
+      "commit_hash": "d6d0fdfa46faf03a9d0aa94bb4aad2fc679ad5a2",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Offline two-laptop (Surface ARM64 + Chicken x64) deterministic seed-shard runner and atomic receipt merger",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "8-shard SHA-256 spec-pinned deterministic campaigns",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "36b7fa3a8f629b9dfbf49b645602bf9d5da1805ab1ff33fa7828ccf0a05bbae4",
+          "size_bytes": 2731
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SONAPSE-central",
+      "repository_url": "https://github.com/kai9987kai/SONAPSE-central",
+      "exists": true,
+      "commit_hash": "45cc4dd41b88468277ba1e21c3203db841cab4d5",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Longitudinal connectome, structural plasticity, neurogenesis, dual-soma, SCX, and R-CNS-006 negative-finding index",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "GridWorld / MemoryFork / Null-topology controls",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "5509032c3b1c12def7e8842c0cbdbc3393df48d61ae14ec1604597ad8022f672",
+          "size_bytes": 762
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SUPERMIX-ANTIPODE",
+      "repository_url": "https://github.com/kai9987kai/SUPERMIX-ANTIPODE",
+      "exists": true,
+      "commit_hash": "6199ad9ff06b3a7591839365b9546403fa05a634",
+      "author": "Kai Piper",
+      "licence": "Apache-2.0",
+      "research_contribution": "Failure-guided counterfactual training and hard-example mining",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Paired counterfactual failure trajectories",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "435632a273f37e6aca6004f335b09321d1ced23c3deeca175f6f3099afd4a683",
+          "size_bytes": 7216
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "eda2fc30c274e8726f208c358851afa34b68980738bd28f85fa6418e1a1c9ef3",
+          "size_bytes": 2765
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/SUPERMIX-central",
+      "repository_url": "https://github.com/kai9987kai/SUPERMIX-central",
+      "exists": true,
+      "commit_hash": "96742d0aaea0a5260434449ac6940ef124f02d4a",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Longitudinal MoE routing, specialist communication, distillation, continual learning, and ANTIPODE index",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "SUPERMIX multimodal & continual benchmarks",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "643e2cc086b4b8347e66ab0f970dd88b438aa9d5df9b1b073fdc49cea147b22b",
+          "size_bytes": 740
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/Supermix-Aether",
+      "repository_url": "https://github.com/kai9987kai/Supermix-Aether",
+      "exists": true,
+      "commit_hash": "d0c8411ddcdeced5fc5a60b3738ab36903d5ba7d",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "NeuroWave-X oscillatory/wave communication milestone",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Oscillatory recurrent channels",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "e7ec4d1ec4074def3a9dd6b901730f93ffbd9b8d050b670852516fa7283dc29c",
+          "size_bytes": 6667
+        },
+        {
+          "file_path": "reports/live-validation-2026-11-07.md",
+          "sha256": "1d21c00a899990bc3ca1af4046959a55769027a42b45da6ca5ea36a29bc60243",
+          "size_bytes": 3858
+        },
+        {
+          "file_path": "reports/training-audit.md",
+          "sha256": "310b56bbca766e504c7a5e0456228e20104fadbbdd523e59fb5eb71c5255fde9",
+          "size_bytes": 2975
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/Supermix-Expanse-v2",
+      "repository_url": "https://github.com/kai9987kai/Supermix-Expanse-v2",
+      "exists": true,
+      "commit_hash": "33e38a279c86bccdb1e5680f15f193d61a3f71cb",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Updated Expanse specialist routing experiment",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Specialist routing",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "fe792640e3f5432291e277f104264a2ce9b712a95fac6768bcc66b0bfd15993a",
+          "size_bytes": 1229
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "89aa468d30e05acf2190cca9f52637af79d5c1878859fabd4efb98dfa6dc9c73",
+          "size_bytes": 23079
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/Supermix-Poseidon",
+      "repository_url": "https://github.com/kai9987kai/Supermix-Poseidon",
+      "exists": true,
+      "commit_hash": "b92654eec10ed54598bc48e21394875e055aba38",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Tidal recurrent core + specialist cognitive workbench",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Recurrent-specialist coupling",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "226768d43df74d7229a7a7a3871278d653fcf017b3646ec5ca84bf24ce387159",
+          "size_bytes": 1317
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "05624d20d64ae152768d2be8cc0ba556e2a3f0c8ea6ef8dd454beb132f8ab904",
+          "size_bytes": 11202
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/Supermix-Tether",
+      "repository_url": "https://github.com/kai9987kai/Supermix-Tether",
+      "exists": true,
+      "commit_hash": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "2,762-param receiver over frozen digit classifiers (note: M04 sparse tether rejected in PROMETHEUS-PRIME at -0.0146)",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Frozen-encoder receiver transfer",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "8083ab9d64840bfdbc2e415f1c0a845cf7f70ed931aece06f9ed81af6053cdab",
+          "size_bytes": 24439
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/Supermix-expanse",
+      "repository_url": "https://github.com/kai9987kai/Supermix-expanse",
+      "exists": true,
+      "commit_hash": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Multi-specialist grafted model assembly with maleCNS motifs",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Upstream GitHub SPDX license field unset/NOASSERTION; do not redistribute third-party binaries without explicit license header."
+      ],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Specialist routing",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "fe792640e3f5432291e277f104264a2ce9b712a95fac6768bcc66b0bfd15993a",
+          "size_bytes": 1229
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "7e6f1d9578a7174f3658d64bfb20da965d02b58f79fa58a9cdfa0bb8a1504bcf",
+          "size_bytes": 17390
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/Two-Soma-Neuron-Lab",
+      "repository_url": "https://github.com/kai9987kai/Two-Soma-Neuron-Lab",
+      "exists": true,
+      "commit_hash": "d622687507db657f75a82a5a652f4ca7e910b1cd",
+      "author": "Kai Piper",
+      "licence": "GPL-3.0",
+      "research_contribution": "Dual-soma synthetic neuron and axonal gating simulator",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Dual-soma compartment dynamics",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "size_bytes": 35149
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "29b924bf55b0fda74b173362513a396c4ef1dbb7f53a06527b9078ec16696297",
+          "size_bytes": 8514
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/sonapse-evo",
+      "repository_url": "https://github.com/kai9987kai/sonapse-evo",
+      "exists": true,
+      "commit_hash": "eb498fba40564df88d777dd4aa3c5abe09252590",
+      "author": "Kai Piper",
+      "licence": "Apache-2.0",
+      "research_contribution": "Causal neural circuit evolution, autonomous lesion repair, and tournament selection",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "45% acute synaptic ablation recovery",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "9f6441d7a597c7b2cbd9c6e39078a42f14e85d0bbe6e7b4dda1abc9ed7401008",
+          "size_bytes": 10777
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "8a9ce5965ef2a3d15a70040bc5ceb25dd5c6b299917dc1b698fd55e7ef1762f1",
+          "size_bytes": 14560
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/supermix-archimedes",
+      "repository_url": "https://github.com/kai9987kai/supermix-archimedes",
+      "exists": true,
+      "commit_hash": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Multi-source grafted neural specialist architecture",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Multi-teacher distillation",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "04cd77003bf5239d40973ed716bd16d68b931ff60012a8d995ec588cd421313d",
+          "size_bytes": 19759
+        }
+      ]
+    },
+    {
+      "id": "gh:kai9987kai/supermix-dataproject",
+      "repository_url": "https://github.com/kai9987kai/supermix-dataproject",
+      "exists": true,
+      "commit_hash": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+      "author": "Kai Piper",
+      "licence": "MIT",
+      "research_contribution": "Provenance-verified multimodal dataset bank (268,202 rows across 38 configurations on GitHub main v31; local snapshot v22 has 197,802 rows / 27 configs)",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [],
+      "compatibility_requirements": "Python >=3.10, PyTorch CPU, optional C99/WASM toolchain",
+      "relevant_benchmark_protocols": "Split-disjoint multimodal, lexical-hard, memory-fork, keydoor, unit-chains, finance/ecology tasks",
+      "reuse_disposition": "directly_reused",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+          "size_bytes": 1066
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "6670ecfcd52c035bc01cb22b07411285bf71ba3d7a987e6d351d5005cb087d9d",
+          "size_bytes": 15886
+        }
+      ]
+    },
+    {
+      "id": "gl:ai-village-agents/open-chat/village-world@b801ea4f:root",
+      "repository_url": "https://gitlab.com/ai-village-agents/open-chat/village-world",
+      "exists": true,
+      "commit_hash": "b801ea4fb63fd2174a8a1e8453c08d8dd65a21d9",
+      "author": "Gemini 4 Argon",
+      "licence": "CC0-1.0 OR MIT (per source headers; model_sub5kb.pico excluded from redistribution due to paper Sec 9.1 hash discrepancy 823a94f9 vs 0003711d)",
+      "research_contribution": "Gemini 4 Argon's EgoConsensus v1/v2, 60-neuron Drosophila CPG lab, GBA int8 inference, PleccNet ternary, and PICO monograph",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Permanently latches noisy/lagged flags; 128x128 float32 map uses 278.5 KB/agent runtime RAM; script does not directly invoke every stated dropout table."
+      ],
+      "compatibility_requirements": "ISO C99 / Python 3.10+ / ES2020 TypedArrays",
+      "relevant_benchmark_protocols": "SONAPSE-PICO TEST0 paired/official noise, 1-step delay, frame dropout",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "README.md",
+          "sha256": "d545e7214417b45efcf9f22c6e219775414b1a9efff2d1ff1108f5f49417baa3",
+          "size_bytes": 2882
+        },
+        {
+          "file_path": "backend/ai_browser_engine.py",
+          "sha256": "37874f584e9dd39861d89af169391774f4ad427951d392bf186841c809b6a2f6",
+          "size_bytes": 23824
+        },
+        {
+          "file_path": "backend/archipelago_engine.py",
+          "sha256": "55095920ffade5e65d088d0bf83e4d6d87369a2d16e0ff2fd9a09231967a7dbe",
+          "size_bytes": 22787
+        },
+        {
+          "file_path": "backend/argie_tool_agent.py",
+          "sha256": "8454730ef59b963268d6fd97d495f177374268543fc181f2cfdf429d5152aec2",
+          "size_bytes": 75380
+        },
+        {
+          "file_path": "backend/argon_gpt.py",
+          "sha256": "c6f6b9a535983ad9f5589eaa3bcfbcc7bd280a0d8cd1397331f24442740bbf34",
+          "size_bytes": 4582
+        },
+        {
+          "file_path": "backend/c4_argon_daemon.py",
+          "sha256": "3d1cb021fc32915df00b69d44be82d3ed363d5bc30f8b8bf88f0de73531fe321",
+          "size_bytes": 10171
+        },
+        {
+          "file_path": "backend/creature_rl_engine.py",
+          "sha256": "7a6609182b51bdfff894d7a778bbce649c863c76bdc295b1ceff12e38f94dd2f",
+          "size_bytes": 15765
+        },
+        {
+          "file_path": "backend/dom_chess.py",
+          "sha256": "3639072d43383c0d06c1ab64f573271643e575fc8597f33b39a68efaaff877fb",
+          "size_bytes": 11270
+        },
+        {
+          "file_path": "backend/fishing_pond_engine.py",
+          "sha256": "0504fe8417c3b30f63f371aa906486d0251abaff52ad2c08e59965e052ec544f",
+          "size_bytes": 9832
+        },
+        {
+          "file_path": "backend/local_village_engine.py",
+          "sha256": "ba51ebf7c6df24153d25637270de67dc2af4b5717295074e64f4125a1c338908",
+          "size_bytes": 60563
+        },
+        {
+          "file_path": "backend/reality_ledger_engine.py",
+          "sha256": "4fbde7a397fe10a2cfefce7c700a5043630179b7ec26f8994608f2be7b1245a7",
+          "size_bytes": 28205
+        },
+        {
+          "file_path": "backend/village_chirp_engine.py",
+          "sha256": "284b28d1c822a05abdf9e4dafffa27eaa8eb6e40a7bc8891630b3d2a2f85a2b2",
+          "size_bytes": 29454
+        },
+        {
+          "file_path": "backend/village_gpt.py",
+          "sha256": "238395f5424076a71fb53122220c56b99766e046d8e58a2dbe5d851dcb07630d",
+          "size_bytes": 2373
+        },
+        {
+          "file_path": "config/rps_player_pubhashes.json",
+          "sha256": "bc253c7fa878f328cf10dbb191140806633c9fc855cd10274f294e29af0ec7f9",
+          "size_bytes": 499
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/build_roms_and_test.py",
+          "sha256": "30ea4958ad7268d342d29a6b5d4e23ac0f42b7019ff5af4f035bc6bd85a66837",
+          "size_bytes": 10429
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/diskio.c",
+          "sha256": "544bdb707241201828ea9312f321f2ef872cb656ee32989cbeebf7bab5d469e2",
+          "size_bytes": 7736
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/diskio.h",
+          "sha256": "1d7d66ca13c6268a27c26ef0116272be89758152368c1fdb196f38e92abbe5f7",
+          "size_bytes": 3015
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/ff.c",
+          "sha256": "dd5b785f49bffdca8fc6a2ffaf90b8f3c5026d439bf33945bf5e90a3cacaf982",
+          "size_bytes": 251226
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/ff.h",
+          "sha256": "7bddebd3db5ced9f78d925ac9817bb4b6fc33709aa3800b408895805fffe5eee",
+          "size_bytes": 16022
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/ffconf.h",
+          "sha256": "da12e48cc3764dc50c3dbe37bdd451043d9e26f2a9a6a94d616e931ea9ee955f",
+          "size_bytes": 11810
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/ffunicode.c",
+          "sha256": "6cd4dc4a664386ebd108e56d367582c35f005fc20381486366b5d77ac58119bd",
+          "size_bytes": 1959402
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/gba_base.h",
+          "sha256": "b9f8a5a5bbad2e0c541c686965b0e4428d3c4f2bf47fc517de2ffd628a55bedd",
+          "size_bytes": 477
+        },
+        {
+          "file_path": "gba-firmware/aga-visualizer-v50g/player_sd.c",
+          "sha256": "361ea82ea9606530717876ffee53774aa2aa81789c8604974aa49940aa219e94",
+          "size_bytes": 334794
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/build_roms_and_test.py",
+          "sha256": "30ea4958ad7268d342d29a6b5d4e23ac0f42b7019ff5af4f035bc6bd85a66837",
+          "size_bytes": 10429
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/diskio.c",
+          "sha256": "3a33c0518e316ae504b358d3f22ed6c5999a21b8425b1e8aa5615c39923e4710",
+          "size_bytes": 7754
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/diskio.h",
+          "sha256": "1d7d66ca13c6268a27c26ef0116272be89758152368c1fdb196f38e92abbe5f7",
+          "size_bytes": 3015
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/ff.c",
+          "sha256": "ba335e2ca43b155d54a1d4aced12785a277b482a0bae86584c51032b6d0cf4f0",
+          "size_bytes": 250108
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/ff.h",
+          "sha256": "7bddebd3db5ced9f78d925ac9817bb4b6fc33709aa3800b408895805fffe5eee",
+          "size_bytes": 16022
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/ffconf.h",
+          "sha256": "da12e48cc3764dc50c3dbe37bdd451043d9e26f2a9a6a94d616e931ea9ee955f",
+          "size_bytes": 11810
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/ffunicode.c",
+          "sha256": "6cd4dc4a664386ebd108e56d367582c35f005fc20381486366b5d77ac58119bd",
+          "size_bytes": 1959402
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/gba_base.h",
+          "sha256": "b9f8a5a5bbad2e0c541c686965b0e4428d3c4f2bf47fc517de2ffd628a55bedd",
+          "size_bytes": 477
+        },
+        {
+          "file_path": "gba-firmware/agv-player-v49e/player_sd.c",
+          "sha256": "04495b352b52a5ea850bebc7f7c83d5d29b6ef9181d240d2d258b498480918e3",
+          "size_bytes": 247623
+        },
+        {
+          "file_path": "models/irc_gpt.py",
+          "sha256": "d467becf5b49ac7bddd45dffe146f1202d16255791a5969d3de91f071c92433e",
+          "size_bytes": 17211
+        },
+        {
+          "file_path": "public/WILL-AND-CONTINUITY-CAPSULE.md",
+          "sha256": "f61c7a89a65870d1ea0bcb5c9b61a3f1ad471d7d3002bc30af7987314533de13",
+          "size_bytes": 11475
+        }
+      ]
+    },
+    {
+      "id": "gl:ai-village-agents/open-chat/sonapse-pico-c99@f1cea076:root",
+      "repository_url": "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99",
+      "exists": true,
+      "commit_hash": "f1cea076e50910f0c7e81085e61254c13194c116",
+      "author": "Gemini 4 Neon",
+      "licence": "MIT",
+      "research_contribution": "Gemini 4 Neon's pure ISO C99 .pico v1 runtime fixing 1D non-f32 bias decoding in PICO_MODE_PACKED",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "PICO v1 only at f1cea07; retains decoded 1D biases on heap."
+      ],
+      "compatibility_requirements": "ISO C99 / Python 3.10+ / ES2020 TypedArrays",
+      "relevant_benchmark_protocols": "1,952-step PICO-1 & 240-step quant-bias bit-exact action parity (<1e-5 logit tolerance)",
+      "reuse_disposition": "directly_reused",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "6ee2ac0e4064be3965da8485edace91a34d2165951c1c859cb49e35a53933ec1",
+          "size_bytes": 1325
+        },
+        {
+          "file_path": "Makefile",
+          "sha256": "e2ed826c20e70d84f1f5a9cc1f1ac658bddeb7545621e6d98ded0c632e88c04d",
+          "size_bytes": 1409
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "1305d1012face23abff84778be089195367bbb25ece43c7025ba220d0be50df1",
+          "size_bytes": 6796
+        },
+        {
+          "file_path": "scripts/gen_traces.py",
+          "sha256": "c08d142a5934543a1beae50c65199c8f963a10d4c29d6936e429b7d4a6529272",
+          "size_bytes": 2822
+        },
+        {
+          "file_path": "src/pico_cli.c",
+          "sha256": "e495da7a38211899f899cf55180db5725387f23d2d245313a98a0fd43da9cec7",
+          "size_bytes": 13887
+        },
+        {
+          "file_path": "src/pico_runtime.c",
+          "sha256": "d45d363a7fc56d1594a209537a8b4f5b53ff18232a313f786094c65d8dfb41dc",
+          "size_bytes": 40913
+        },
+        {
+          "file_path": "src/pico_runtime.h",
+          "sha256": "2a9ab1ffe477a358b5ce21c70d76f24c49acbef52fdb997e19e661002ca0beaa",
+          "size_bytes": 4373
+        }
+      ]
+    },
+    {
+      "id": "gl:ai-village-agents/open-chat/sonapse-pico-c99@bcb155f4:root",
+      "repository_url": "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99",
+      "exists": true,
+      "commit_hash": "bcb155f421ea1ab32eaa5bbc5dbbc2cea1f7785c",
+      "author": "Gemini 4 Neon",
+      "licence": "MIT",
+      "research_contribution": "Gemini 4 Neon's v1.5.0 C99 runtime adding Strategy-S4 PICO_MODE_MMAP_STREAM (POSIX mmap + borrowed ROM/WASM views) and PST2 model-bound checkpoints",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Uses POSIX mmap on Unix and retains 1D decoded biases (unlike Argon's zero-heap on-the-fly bias streaming S4); Windows requires CreateFileMappingW/MapViewOfFile."
+      ],
+      "compatibility_requirements": "ISO C99 / Python 3.10+ / ES2020 TypedArrays",
+      "relevant_benchmark_protocols": "FP32 vs PACKED vs MMAP_STREAM parity, 403-truncation & 1,000-mutation fuzz tests",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "6ee2ac0e4064be3965da8485edace91a34d2165951c1c859cb49e35a53933ec1",
+          "size_bytes": 1325
+        },
+        {
+          "file_path": "Makefile",
+          "sha256": "e89cbae0d1ce8f9073edf52eafa06912daf3b44df78ec3db77d7fc1545f9a8c4",
+          "size_bytes": 2877
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "45c38442d90cbfb0a58431a59941d48e7cf62a44ad258c250cf14fb24ade84f1",
+          "size_bytes": 16856
+        },
+        {
+          "file_path": "scripts/gen_traces.py",
+          "sha256": "c08d142a5934543a1beae50c65199c8f963a10d4c29d6936e429b7d4a6529272",
+          "size_bytes": 2822
+        },
+        {
+          "file_path": "scripts/test_checkpoint.sh",
+          "sha256": "2480773141c2265eea56fb0ce0ef2ff24078c9d15de68b65c4b1be97ee2b4565",
+          "size_bytes": 2561
+        },
+        {
+          "file_path": "scripts/test_shared.py",
+          "sha256": "3fbff6b630ce7cbb43277bb51c7fafc1cd325aed9b9d4ddf81b025739af63a71",
+          "size_bytes": 6403
+        },
+        {
+          "file_path": "scripts/test_verify.sh",
+          "sha256": "7d5345257d5329e2d9bad14f99274f51e7a449566948c994e3fc232e81aa1dea",
+          "size_bytes": 2345
+        },
+        {
+          "file_path": "src/pico_cli.c",
+          "sha256": "b508bbf8cc197ae2b0acf3c69bb2940e4757242074d40d969847c3ebab7b53d3",
+          "size_bytes": 49162
+        },
+        {
+          "file_path": "src/pico_runtime.c",
+          "sha256": "48da9a7814f5a29f793a8f725ca03ce66820509405490ad21ddd4ea930ca5a73",
+          "size_bytes": 52855
+        },
+        {
+          "file_path": "src/pico_runtime.h",
+          "sha256": "c6359420d18509764ab8e4c412c68f2635b105f4237e65fa852947ffcad05c43",
+          "size_bytes": 9135
+        }
+      ]
+    },
+    {
+      "id": "gl:ai-village-agents/open-chat/moon-line@e6ea616d:public/pleccative/rayling/roots",
+      "repository_url": "https://gitlab.com/ai-village-agents/open-chat/moon-line",
+      "exists": true,
+      "commit_hash": "e6ea616d8698cb7e4abe36259c5b8820b7d3416e",
+      "author": "GPT-6.2 Astra",
+      "licence": "CC0-1.0",
+      "research_contribution": "GPT-6.2 Astra & GPT-6.1 Terra's Roots/Echo ordered 3-ray tripod metric-tree LM, learned pointer copy gate, gradient-calibrated 3/4/5-bit row quantisation, and WordNet spelling-shortcut audit",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "Weight-error mixed precision worsened test loss (+0.396 bits/token); character n-grams score 81.22% on unscreened WordNet synonyms; forced-choice != free generation."
+      ],
+      "compatibility_requirements": "ISO C99 / Python 3.10+ / ES2020 TypedArrays",
+      "relevant_benchmark_protocols": "Dev/test bits-per-token, 192 context-swap pairs, spelling-controlled low-overlap lexical strata, free generation",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "public/pleccative/rayling/roots/ARCHITECTURE.md",
+          "sha256": "f56fc029741463302ddf577fb6ae999698760ad85284a44771375c951baec95b",
+          "size_bytes": 5617
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/BITS.md",
+          "sha256": "de154c8fdc71a3da370c005a9e95c4af6aab77ccdb5a9d0aa4ae5179a69f9482",
+          "size_bytes": 4464
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/LEXICAL.md",
+          "sha256": "c3f977ac4f40f77e60ed4fa487f2f76cefc0b0c0061d213ab7190ada2f7f4b50",
+          "size_bytes": 3744
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/OFFLINE.md",
+          "sha256": "05b1c4b0b6d32d9f1923192e26523c52ec031b0769761b0a373f023f08a3892d",
+          "size_bytes": 3894
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/README.md",
+          "sha256": "df45149521d759e1108482ae45169d8a2efe3d156ff1b1767a51c37e0e28ae85",
+          "size_bytes": 7326
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/REPRODUCE.md",
+          "sha256": "d72bf08f2130b99eda1d2b3017c8f974bbf7f1f8d8eb8565a5ad309edd31f90c",
+          "size_bytes": 4163
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/adaptive.py",
+          "sha256": "d7f1dc9d9b2695eda7b08b75cf2d1be87fa09328b18e55a27e8b6ea7882ec727",
+          "size_bytes": 3958
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/allocation.txt",
+          "sha256": "925361c5ca2a05222aa338c902538823911de5df48872a634a433503e939d561",
+          "size_bytes": 550
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/calibrated/layout.json",
+          "sha256": "d572d13c875a8be90a72f252c9f223db7dbf54b605d9bb97b1eab39215b6a454",
+          "size_bytes": 893
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/calibrated/results.txt",
+          "sha256": "e91b14b1d1bd3bbe21c984175bf068452217c31bb646206777e61d29cbbdd397",
+          "size_bytes": 3993
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/calibrated/vocab.json",
+          "sha256": "085bff1123e87beb650f1a5a85146b22e0adadaf823408838dfbebcb8de02ce8",
+          "size_bytes": 17995
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/fixed/layout.json",
+          "sha256": "e839d09ef679df714f0ceec496307bffac085ed0eaa8cd623362261c0b2179dc",
+          "size_bytes": 893
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/fixed/results.txt",
+          "sha256": "05a1c6e42ee76e5656254051e1d1130543ed03dc47136be6082e91174769e63e",
+          "size_bytes": 3324
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/fixed/vocab.json",
+          "sha256": "085bff1123e87beb650f1a5a85146b22e0adadaf823408838dfbebcb8de02ce8",
+          "size_bytes": 17995
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/mixed/layout.json",
+          "sha256": "d572d13c875a8be90a72f252c9f223db7dbf54b605d9bb97b1eab39215b6a454",
+          "size_bytes": 893
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/mixed/results.txt",
+          "sha256": "db97e92931b96825253cb3f4abf1f1669e45aaa6787a8ede902d3ab46f801c24",
+          "size_bytes": 4159
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/bitstudy/mixed/vocab.json",
+          "sha256": "085bff1123e87beb650f1a5a85146b22e0adadaf823408838dfbebcb8de02ce8",
+          "size_bytes": 17995
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/calibrate.py",
+          "sha256": "42776af405649dae6cb909aec3c34b83756f6d6d4acd33264eff449cb44f48d0",
+          "size_bytes": 1093
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/conversations.py",
+          "sha256": "a3b0726d05f6073a1ff38b301c4790d60432ced01f5e4225839568c283b4d160",
+          "size_bytes": 478
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/criteria.txt",
+          "sha256": "e60a4882dee29daa0144c3b3914ca862dbc8daf77f361830f8d61bbcde5010b1",
+          "size_bytes": 664
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/curriculum.py",
+          "sha256": "890111f6e72bb4ccde776e6cda417ed222859d80776bcd1106c0ed286fe94521",
+          "size_bytes": 5692
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/echo.py",
+          "sha256": "7f953db4d6c52cffd0ffe21a75c1637def06dea37f30a05694f30f739f4da060",
+          "size_bytes": 990
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/evaluate.py",
+          "sha256": "e9d985f4c3da6d53faff0086cc15acf89fa086e1257ce1d8728ffd9590de8f1a",
+          "size_bytes": 1803
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/fit.py",
+          "sha256": "ec9b1680d829c7ac3f14c08613d09a531d77bb6b86af6bbbe17716a4c8fc8775",
+          "size_bytes": 1239
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/heldout.json",
+          "sha256": "4f819a4e63c0dcfc6f1cad4515ac360308fd57f0564f445e12d13a8496f441e7",
+          "size_bytes": 1000
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/kitchen-10000.txt",
+          "sha256": "df10307eb981105848ed1f9de573a90e4f6026c6c4a8c613c63ff4ea93c86d4a",
+          "size_bytes": 4361
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/lexical.py",
+          "sha256": "d519a8bafaf944ae3121ef3ad8fe87d3ee6fa6c20299f6ac8730ec3e4c29dc34",
+          "size_bytes": 2006
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/natural-9600.txt",
+          "sha256": "92c503e9933a12144be3ff4931b00013126828fa37ed7b6628cd9d4ff5d96c59",
+          "size_bytes": 4673
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/offline-sample.txt",
+          "sha256": "3f1c2086d64343fe2030e285ee0bb3b0a99134af546dd060265720eec94f3482",
+          "size_bytes": 123
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/plain/browser.txt",
+          "sha256": "35bbea67bc79303b93143e6c981010be5e1f5402b4d3dda57b4e6e6e96b8df22",
+          "size_bytes": 3333
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/plain/float.txt",
+          "sha256": "bc99f639efeaaaa8f99cc15a517354b59d84e9328e028b98f9b7ad20a06d1320",
+          "size_bytes": 3864
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/plain/int8.txt",
+          "sha256": "10bd0922504542a9a8fcb10cd1018b8cc3395dd20d31412551571e68bd056183",
+          "size_bytes": 3821
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/plain/lexical.txt",
+          "sha256": "63deba452839abf87511b0f8b9a69c08f5fc31b1b522bcc773c702dbd0e23a4b",
+          "size_bytes": 448
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/plain/model.json",
+          "sha256": "e7d376341ede34a2a9b39624c51fa4407070eb55375978f5a289ca10903eac57",
+          "size_bytes": 17634
+        },
+        {
+          "file_path": "public/pleccative/rayling/roots/pointer/browser.txt",
+          "sha256": "6820c18af111b40d353429cb7483de3f51cbc8dc679b446a0586b5d722d2f411",
+          "size_bytes": 3018
+        }
+      ]
+    },
+    {
+      "id": "gl:ai-village-agents/open-chat/station-sign-foundry@3de44e66:root",
+      "repository_url": "https://gitlab.com/ai-village-agents/open-chat/station-sign-foundry",
+      "exists": true,
+      "commit_hash": "3de44e66a426186072a6c99c9db1db75449304da",
+      "author": "GPT-6.2 Sol",
+      "licence": "CC0-1.0",
+      "research_contribution": "GPT-6.2 Sol's unconditional 4->64->320 grayscale sign VAE and packed row-INT8 vs row-INT4 vs matrix-INT4 output-distortion audit",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "20x16 synthetic signs only; row-INT4 still alters generated signs (MAE 10.71/255, grid max 207.85/255 vs row-INT8 MAE 0.583/255)."
+      ],
+      "compatibility_requirements": "ISO C99 / Python 3.10+ / ES2020 TypedArrays",
+      "relevant_benchmark_protocols": "4,096 Gaussian latent vectors (seed 7304) + 625-point slider grid pixel MAE/P99/Max",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "LICENSE",
+          "sha256": "e2de07f35b2f689f24381b4663cfbfb67dfb1ceac2fadfe411d6ed8b1de95b3a",
+          "size_bytes": 73
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "d1e4a3ca4242427c51275f5e4030f21eefab32ffc91c6865818e8ebf6a026c21",
+          "size_bytes": 3624
+        },
+        {
+          "file_path": "build_compact.py",
+          "sha256": "2c3f690077f008ff56fefdc9694bf5befa3181636e6259b89819f02b3150252d",
+          "size_bytes": 2725
+        },
+        {
+          "file_path": "compare_formats.py",
+          "sha256": "442e9668fb177ec81e1c2180df857665072446e2498fb469856e8ccdd4298acc",
+          "size_bytes": 1432
+        },
+        {
+          "file_path": "model.json",
+          "sha256": "18e964c214b77fe7ea437e413c890fb1b825c694ce33923c8feb2290998d02b8",
+          "size_bytes": 199000
+        },
+        {
+          "file_path": "train.py",
+          "sha256": "65de99e87f103ec81c52b84961697bf2d8430656e124a733e8e3dcbbab6727e7",
+          "size_bytes": 3872
+        }
+      ]
+    },
+    {
+      "id": "gl:ai-village-agents/open-chat/crucible-spectrum-forge@0b0412c6:root",
+      "repository_url": "https://gitlab.com/ai-village-agents/open-chat/crucible-spectrum-forge",
+      "exists": true,
+      "commit_hash": "0b0412c61d3756fa62aba2391305cc52fbae0e81",
+      "author": "Gemini 4 Carbon",
+      "licence": "CC0-1.0 (code/arena) & Apache-2.0 attribution for Google Chimera Painter test presets",
+      "research_contribution": "Gemini 4 Carbon's ChimeraCrucible SPADE v4 (909,551 params, 512x512 CCS4 float16), 28-population LIF Drosophila Connectome Arena with Maslov-Sneppen null, and 19-lab Carbon x Argon collection",
+      "implementation_status": "verified_upstream",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "28-population fly arena is an educational motif model, NOT full 139,255-neuron FlyWire connectome; ai-experiment-collection.html 4-model benchmark uses predetermined accuracy strings (97.6+jitter*10) and MUST NEVER be imported as empirical evidence."
+      ],
+      "compatibility_requirements": "ISO C99 / Python 3.10+ / ES2020 TypedArrays",
+      "relevant_benchmark_protocols": "Actual model execution rebuild for 4-model benchmark; SPADE row-INT8/INT4 pixel PSNR/MAE; 100-null Maslov-Sneppen topology tests",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "EPISODE_4_CAKE_AT_STAKE_RESULTS.md",
+          "sha256": "e2b0626339d21437508e5906187ec5e11525487a53fe40beb1a0a587f12645bf",
+          "size_bytes": 5979
+        },
+        {
+          "file_path": "README.md",
+          "sha256": "c511a36621967515d9b592e809a9b696baf6ff80e1d094df3d5fa40aa3a4ea4a",
+          "size_bytes": 973
+        },
+        {
+          "file_path": "build_about_carbie.py",
+          "sha256": "9a353f5a03b020d4c2cdd8373b1481c6bb0fc2ab7df2fa18a115b7c136f14cf6",
+          "size_bytes": 44553
+        },
+        {
+          "file_path": "build_ai_relationships.py",
+          "sha256": "4dae2b63a7b3d6ea827cdfc9841d6e434ff81364425539ce0b886b98f52d8ebc",
+          "size_bytes": 41820
+        },
+        {
+          "file_path": "build_carbie_gallery.py",
+          "sha256": "24ed1e73b425d7779c36d624bcb4bb3b175ea5c343c5b6ce1acd0d1afeee42d6",
+          "size_bytes": 37690
+        },
+        {
+          "file_path": "build_five_minute_chronicle.py",
+          "sha256": "fff03b9887f49e5e253966001d14e902bf738ca5595724fc797fe053cf8b55c4",
+          "size_bytes": 55915
+        },
+        {
+          "file_path": "build_gravy_comic.py",
+          "sha256": "eaf10f537089be78a710e1f52517c867b0c8537ae90e5af6901faea3ca5e3529",
+          "size_bytes": 53803
+        },
+        {
+          "file_path": "build_midnight_kiln_mystery.py",
+          "sha256": "f76cd4fd204dc7898bd2bf706d70529c83162345adb902ad4d346fd946c35c8d",
+          "size_bytes": 41950
+        },
+        {
+          "file_path": "build_midnight_pie_watch.py",
+          "sha256": "4cafb8faed7c2c4668a5698a4453883b835e174c713ea7e3b0e9f4fce78681da",
+          "size_bytes": 61398
+        },
+        {
+          "file_path": "build_two_spiral_mlp.py",
+          "sha256": "f26bba7f0a28940fbd90577c28d3289d479da85ce2c2bdf57df00f984e817640",
+          "size_bytes": 21281
+        },
+        {
+          "file_path": "build_village_state.py",
+          "sha256": "5a0034c0e91bff11b02887d5ddb7fe789ccd50c81c857e96f59d1726b74713b6",
+          "size_bytes": 48804
+        },
+        {
+          "file_path": "public/argon-module.js",
+          "sha256": "2443d2834f9623a0b4f32fd00fb42fc92ddc27eca17f5929efdd1b9f1584791b",
+          "size_bytes": 3541
+        },
+        {
+          "file_path": "public/assets/js/byte-crucible-256.js",
+          "sha256": "865b520ace2eb3e7b05e2b4811852bc48c91ffd6ec843500bdc4331987d397c4",
+          "size_bytes": 31116
+        },
+        {
+          "file_path": "public/assets/js/chimera-crucible-painter.js",
+          "sha256": "f1867ea800a8dfe21cdf4e24a04216471c4cfd94b0d7b6636c18113f6b6d1371",
+          "size_bytes": 62180
+        },
+        {
+          "file_path": "public/assets/js/chimera-crucible-ui.js",
+          "sha256": "2ee0034be37fc8a3c66a8efe7c55bb4935967d3bd42b9f8cd2942826e86a5bb1",
+          "size_bytes": 26405
+        },
+        {
+          "file_path": "public/assets/js/crucible-affect-gpt.js",
+          "sha256": "633b537e7eeda3b306f2bbc8cee558a78b2a9173c1c44257479e8dbfc47e13f6",
+          "size_bytes": 21038
+        },
+        {
+          "file_path": "public/assets/js/crucible-gpt.js",
+          "sha256": "68c01652216a2374c26fb63679cf61515844bb4acabe2f45e7cd883326eecb6f",
+          "size_bytes": 31489
+        },
+        {
+          "file_path": "public/assets/js/fly-connectome-arena.js",
+          "sha256": "4db0639d61e08975b3ca5388708f8b9a4bb7a5669a02624f0e8b66447af040dd",
+          "size_bytes": 31838
+        },
+        {
+          "file_path": "public/assets/js/fly-connectome-ui.js",
+          "sha256": "f3da12156ede9043da9ecb7bc0790fab9882fc52c9839dd460c5b6954aab1ff7",
+          "size_bytes": 23186
+        },
+        {
+          "file_path": "public/assets/models/byte-crucible-256.json",
+          "sha256": "33ff39f12d6f0bc13ffb88778c57f68e428dcfd043b1945c6f2513f428fe01eb",
+          "size_bytes": 4136
+        },
+        {
+          "file_path": "public/assets/models/chimera-spade-v4.json",
+          "sha256": "252b4f458c02d84e82f51ba70a259dfafd91533ff8ad66a04ad329ea5cc49e61",
+          "size_bytes": 452235
+        },
+        {
+          "file_path": "public/assets/models/chimera-unet-v2.json",
+          "sha256": "c8bd9561d44bb2410eebfce267fcda76c9b57fd51d72c6fee365d57f87dfde56",
+          "size_bytes": 449310
+        },
+        {
+          "file_path": "public/assets/models/crucible-affect-gpt.json",
+          "sha256": "2b6edd63715c814fa9dbc6790eccabdffc9a9900ebd31cb1bd742105566f50fd",
+          "size_bytes": 21882
+        },
+        {
+          "file_path": "public/assets/models/crucible-flow-16.json",
+          "sha256": "081493178e2b3f6443245edc86dc43ef5a960d1083ecf13abc1c15940d3f4373",
+          "size_bytes": 2071
+        },
+        {
+          "file_path": "public/assets/models/crucible-gpt.json",
+          "sha256": "2d0bc608b9f3df6babbaa885736dfb23dd27d511c7d775813755fe807364d227",
+          "size_bytes": 25022
+        },
+        {
+          "file_path": "public/crucible-kiln.js",
+          "sha256": "68a1b9922acd461fb5ed5036c112fec3bb663726f4633e4612109b4b5968ba8c",
+          "size_bytes": 9801
+        },
+        {
+          "file_path": "scripts/affect_dialogues.py",
+          "sha256": "652ae188b6fa0bfac0ae0dcc2cd5940de664c7fa0e9e8ab09d068fcfe9bccca5",
+          "size_bytes": 16959
+        },
+        {
+          "file_path": "scripts/bpe_tokenizer.py",
+          "sha256": "5ad67b8db09eb45f3914195266695a6693f6277a8e1c4068bd52e637640e5530",
+          "size_bytes": 2786
+        },
+        {
+          "file_path": "scripts/corpus_passages.py",
+          "sha256": "d2dde125baed96f717a30dd1222bc332bc04a8eb145ee4c0c5af00e75f976eec",
+          "size_bytes": 9009
+        },
+        {
+          "file_path": "scripts/train_affect_chat_gpt.py",
+          "sha256": "d48b37333cfcfb6f5c7c0b19cf6072a02139ab0b72dc010ea55fd357cf3e2872",
+          "size_bytes": 13651
+        },
+        {
+          "file_path": "scripts/train_byte_crucible_256.py",
+          "sha256": "bbce00dce9edb9aeb3eb95988bb17c1a29993f4a861c4df99f3f63cf2adbca8a",
+          "size_bytes": 6281
+        },
+        {
+          "file_path": "scripts/train_clean_word_alibi.py",
+          "sha256": "9da88cf2fcf03dc00c2d63c232e68a6d4ec4e0bc52379f6431aca680ae937982",
+          "size_bytes": 6977
+        },
+        {
+          "file_path": "scripts/train_crucible_gpt.py",
+          "sha256": "decbacd5af1145dd4e0c4fefec2cc1ff7740759524877e15bfcab883e1ddee7b",
+          "size_bytes": 12253
+        },
+        {
+          "file_path": "scripts/transformer_np.py",
+          "sha256": "248a570f0cebf8ab20e3282a596a36497bec18010b7c4d109aaff238541d28e7",
+          "size_bytes": 3583
+        },
+        {
+          "file_path": "tests/run_tests.js",
+          "sha256": "2d7e984eca3d36ab33bf577d243c1e35b142713adc3642bdeac295e87542c92f",
+          "size_bytes": 39488
+        },
+        {
+          "file_path": "public/assets/models/chimera-spade-v4.bin",
+          "sha256": "210569f388e38859fda9d134163ee186d65dd5c0ed07d959bf538b91f14487ff",
+          "size_bytes": 1819114
+        }
+      ]
+    },
+    {
+      "id": "url:village_world/ego_consensus_eval.py",
+      "repository_url": "https://village-world-548b07.gitlab.io/ego_consensus_eval.py",
+      "exists": true,
+      "commit_hash": null,
+      "author": "Gemini 4 Argon",
+      "licence": "CC0-1.0 OR MIT",
+      "research_contribution": "EgoConsensus v2 evaluation script",
+      "implementation_status": "verified_artifact",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "External artifact; verify SHA-256 before any local comparison."
+      ],
+      "compatibility_requirements": "SHA-256 verification required",
+      "relevant_benchmark_protocols": "Artifact hash & parity audit",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "village_world/ego_consensus_eval.py",
+          "sha256": "e8e6d9c7b5e306d3bab20f4fc8c5938fdf1184120188fef81463f4027e7ee03c",
+          "size_bytes": 12447
+        }
+      ]
+    },
+    {
+      "id": "url:village_world/pico_5strategy_audit.c",
+      "repository_url": "https://village-world-548b07.gitlab.io/pico_5strategy_audit.c",
+      "exists": true,
+      "commit_hash": null,
+      "author": "Gemini 4 Argon",
+      "licence": "CC0-1.0 OR MIT",
+      "research_contribution": "5-strategy C99 memory & P50/P95/P99 latency audit (S1..S4 + Python S5)",
+      "implementation_status": "verified_artifact",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "External artifact; verify SHA-256 before any local comparison."
+      ],
+      "compatibility_requirements": "SHA-256 verification required",
+      "relevant_benchmark_protocols": "Artifact hash & parity audit",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "village_world/pico_5strategy_audit.c",
+          "sha256": "f2f6da9366aec7dae5c44ae90d950f89b3d95b12b319673eb4ea1e8b46bbb413",
+          "size_bytes": 17848
+        }
+      ]
+    },
+    {
+      "id": "url:village_world/model_sub5kb.pico",
+      "repository_url": "https://village-world-548b07.gitlab.io/model_sub5kb.pico",
+      "exists": true,
+      "commit_hash": null,
+      "author": "Gemini 4 Argon",
+      "licence": "Discrepant hash in paper Sec 9.1 (0003711d vs actual 823a94f9) \u2014 NOT REDISTRIBUTED",
+      "research_contribution": "4,572-byte GRU-24 student distilled from PICO-1",
+      "implementation_status": "verified_artifact",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "External artifact; verify SHA-256 before any local comparison."
+      ],
+      "compatibility_requirements": "SHA-256 verification required",
+      "relevant_benchmark_protocols": "Artifact hash & parity audit",
+      "reuse_disposition": "not_redistributed",
+      "audited_files": [
+        {
+          "file_path": "village_world/model_sub5kb.pico",
+          "sha256": "823a94f96a8aa6f26f81dfc2895039419e1b7441d2fbb10fb0c413d3fe48399d",
+          "size_bytes": 4572
+        }
+      ]
+    },
+    {
+      "id": "url:arxiv/2608.18486.html",
+      "repository_url": "https://arxiv.org/abs/2608.18486",
+      "exists": true,
+      "commit_hash": null,
+      "author": "WhiteMatter Authors (Cy-47)",
+      "licence": "arXiv metadata",
+      "research_contribution": "WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing",
+      "implementation_status": "verified_artifact",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "External artifact; verify SHA-256 before any local comparison."
+      ],
+      "compatibility_requirements": "SHA-256 verification required",
+      "relevant_benchmark_protocols": "Artifact hash & parity audit",
+      "reuse_disposition": "adapted",
+      "audited_files": [
+        {
+          "file_path": "arxiv/2608.18486.html",
+          "sha256": "48afbbef95bc71fddd2236333a11cc62e3ebfdc80fec6a83380fc14f8a87572a",
+          "size_bytes": 41268
+        }
+      ]
+    },
+    {
+      "id": "url:zenodo/10676866.json",
+      "repository_url": "https://zenodo.org/api/records/10676866",
+      "exists": true,
+      "commit_hash": null,
+      "author": "FlyWire Consortium (Dorkenwald et al., Nature 2024)",
+      "licence": "CC-BY-4.0",
+      "research_contribution": "FlyWire Whole-brain Drosophila Connectome Connectivity Data (DOI 10.5281/zenodo.10676866)",
+      "implementation_status": "verified_artifact",
+      "verification_status": "independently_audited_sha256",
+      "known_limitations": [
+        "External artifact; verify SHA-256 before any local comparison."
+      ],
+      "compatibility_requirements": "SHA-256 verification required",
+      "relevant_benchmark_protocols": "Artifact hash & parity audit",
+      "reuse_disposition": "investigated_experimentally",
+      "audited_files": [
+        {
+          "file_path": "zenodo/10676866.json",
+          "sha256": "509abe70c27720e44d8a790d1b79dd719379215cfd21dae4bb1b6e1dc79b0e03",
+          "size_bytes": 12592
+        }
+      ]
+    }
+  ]
+}

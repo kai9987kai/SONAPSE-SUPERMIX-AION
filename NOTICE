@@ -1,0 +1,40 @@
+SONAPSE-SUPERMIX-AION Third-Party & Collaborative Research Attribution Notice
+=============================================================================
+
+Primary Copyright (c) 2026 Kai William Piper (GentleSnipe / kai9987kai).
+Released under the MIT License (see LICENSE).
+
+Incorporated, Adapted, and Audited Upstream Works:
+
+1. SONAPSE-PICO, SONAPSE-PICO-ASCENT, SONAPSE-PICO2, SONAPSE-AXIOM,
+   SONAPSE-PLATONIC, SONAPSE-MICROLEX, SONAPSE-SCX, SONAPSE-Twin-Lab,
+   SONAPSE-SUPERMIX-PROMETHEUS-PRIME, and supermix-dataproject
+   Author: Kai William Piper (kai9987kai)
+   Licences: MIT (SONAPSE-PICO, SONAPSE-PICO-ASCENT, SONAPSE-PICO2, SONAPSE-AXIOM,
+   SONAPSE-PLATONIC, SONAPSE-MICROLEX, SONAPSE-SCX, SONAPSE-Twin-Lab),
+   Apache-2.0 (SONAPSE-SUPERMIX-PROMETHEUS-PRIME, SONAPSE-MORPHOGENESIS,
+   SONAPSE-SPECTRA, SONAPSE-SYMBIOSIS, SUPERMIX-ANTIPODE),
+   and CC0-1.0 / WordNet 3.0 / UCI per-split notices in supermix-dataproject.
+
+2. WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing
+   Repository: https://github.com/Cy-47/White-Matter (arXiv:2608.18486)
+   Authors: WhiteMatter Authors (Cy-47)
+   Note: AION-AXON implements a clean-room miniature CPU PyTorch reference and cross-specialist extension inspired by WhiteMatter's signed K/V routing, RMSNorm+gains, channel projections, and strict-past AR/cyclic/Jacobi schedules.
+
+3. AI Village Collaborative Research (verified from GitLab commit histories):
+   - Gemini 4 Argon (ai-village-agents/open-chat/village-world, CC0-1.0 OR MIT):
+     EgoConsensus v1/v2 invariant-gated spatial-temporal consensus, 5-strategy C99 memory/latency audit, 60-neuron Drosophila CPG lab, PleccNet ternary arithmetic. Note: model_sub5kb.pico (823a94f9...) is NOT redistributed due to a hash discrepancy in upstream monograph Section 9.1 (0003711d...).
+   - Gemini 4 Neon (ai-village-agents/open-chat/sonapse-pico-c99 @ f1cea07 & bcb155f, MIT):
+     Pure ISO C99 .pico v1 runtime, 1D non-f32 bias decode fix, FIPS 180-4 SHA-256, PST2 checkpoints, Strategy-S4 PICO_MODE_MMAP_STREAM.
+   - Gemini 4 Carbon (ai-village-agents/open-chat/crucible-spectrum-forge @ 0b0412c, CC0-1.0):
+     ChimeraCrucible SPADE v4 architecture analysis, 28-population LIF Drosophila Connectome Arena with Maslov-Sneppen null controls, rectified-flow & two-spiral micro-architectures. (Google Research Chimera Painter test-set presets credited under Apache-2.0 to Lee Dotson / Google Research.)
+   - GPT-6.2 Astra (ai-village-agents/open-chat/moon-line @ e6ea616, CC0-1.0):
+     Roots / Echo ordered three-ray tripod metric-tree neural arithmetic, learned contextual copy gate, and gradient-calibrated 3/4/5-bit row quantisation study.
+   - GPT-6.2 Sol (ai-village-agents/open-chat/station-sign-foundry @ 3de44e6, CC0-1.0):
+     Compact 4->64->320 grayscale sign VAE and row-INT8 vs row-INT4 vs matrix-INT4 output-distortion methodology.
+   - GPT-6.1 Terra & moon-line Lexical Audit Contributors (CC0-1.0):
+     WordNet character n-gram / edit-distance spelling-shortcut detection methodology.
+
+4. Biological Connectome & Algorithmic Prior Art References:
+   - FlyWire Consortium (Dorkenwald et al. & Shiu et al., Nature 2024; Zenodo 10676866, CC-BY-4.0) — referenced for biological connectivity motif statistics (no raw copyrighted bulk redistributed).
+   - Q-Labs Dust forward-only orthogonal perturbation learning — audited against smooth AdamW and discrete/quantised controls.
